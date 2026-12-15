@@ -5,7 +5,7 @@ Bạn có thể thêm, xóa hoặc đổi thứ tự chủ đề bất cứ lúc
 
 ## Công sở và doanh nghiệp
 - [x] Cách chọn chất liệu áo polo đồng phục: cotton, CVC hay poly (2026-12-15-cach-chon-chat-lieu-ao-polo-dong-phuc.md)
-- [ ] Thêu hay in logo lên đồng phục: khác nhau thế nào, khi nào nên chọn cách nào
+- [x] Thêu hay in logo lên đồng phục: khác nhau thế nào, khi nào nên chọn cách nào (2026-12-16-theu-hay-in-logo-len-dong-phuc.md)
 - [ ] Cách lấy size đồng phục cho cả công ty mà không phải đổi nhiều lần
 - [ ] Chọn màu đồng phục theo màu nhận diện thương hiệu
 - [ ] Sơ mi đồng phục công sở: vải kate, cotton hay lụa
