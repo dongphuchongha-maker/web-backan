@@ -1,0 +1,8 @@
+<li class="post-card">
+  <a href="/tin-tuc/<%= p.slug %>">
+    <div class="post-card-img"><img src="<%= img(p.image, 720, 450) %>" alt="" width="720" height="450" loading="lazy" decoding="async"></div>
+    <div class="post-meta"><time datetime="<%= p.date %>"><%= formatDate(p.date) %></time><% if (p.cat) { %><span><%= p.cat.name %></span><% } %></div>
+    <h3><%= p.title %></h3>
+    <p><%= p.description %></p>
+  </a>
+</li>

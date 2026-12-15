@@ -1,0 +1,56 @@
+<%- include('partials/head') %>
+<script type="application/ld+json"><%- JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: post.title,
+  description: post.description,
+  image: img(post.image, 1200, 630),
+  datePublished: post.date,
+  dateModified: post.date,
+  inLanguage: 'vi',
+  mainEntityOfPage: canonical,
+  author: { '@type': 'Organization', name: site.name, url: site.url },
+  publisher: { '@type': 'Organization', name: site.name, logo: { '@type': 'ImageObject', url: site.url + '/img/apple-touch-icon.png' } },
+}).replace(/</g, '\\u003c') %></script>
+<main id="noi-dung">
+  <article class="article">
+    <header class="article-head">
+      <div class="wrap article-narrow">
+        <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="/tin-tuc">Tin tức</a></nav>
+        <h1><%= post.title %></h1>
+        <p class="page-lead"><%= post.description %></p>
+        <div class="post-meta"><time datetime="<%= post.date %>"><%= formatDate(post.date) %></time><span><%= post.minutes %> phút đọc</span><% if (post.cat) { %><a href="/san-pham/<%= post.cat.slug %>"><%= post.cat.name %></a><% } %></div>
+      </div>
+      <div class="wrap article-cover">
+        <img src="<%= img(post.image, 1400, 700) %>" alt="<%= post.imageAlt %>" width="1400" height="700" fetchpriority="high">
+      </div>
+    </header>
+
+    <div class="wrap article-narrow article-body">
+      <%- post.html %>
+    </div>
+
+    <aside class="wrap article-narrow" aria-labelledby="cta-title">
+      <div class="article-cta on-cham">
+        <h2 id="cta-title">Cần may đồng phục cho đơn vị của bạn?</h2>
+        <p>Gửi loại đồng phục và số lượng dự kiến, nhân viên sẽ tư vấn và báo giá qua Zalo trong giờ làm việc.</p>
+        <div class="article-cta-actions">
+          <a class="btn btn-mint" href="/bao-gia<%= post.cat ? '?loai=' + encodeURIComponent(post.cat.name) : '' %>">Nhận báo giá</a>
+          <a class="btn btn-ghost" href="<%= site.zalo.link %>" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>Hỏi qua Zalo</a>
+        </div>
+      </div>
+    </aside>
+  </article>
+
+  <% if (others.length) { %>
+  <section class="section" aria-labelledby="khac-title">
+    <div class="wrap">
+      <div class="section-head"><div class="lede"><h2 id="khac-title">Bài viết khác</h2></div><a class="btn btn-line" href="/tin-tuc">Xem tất cả</a></div>
+      <ul class="posts">
+        <% others.forEach(p => { %><%- include('partials/post-card', { p }) %><% }) %>
+      </ul>
+    </div>
+  </section>
+  <% } %>
+</main>
+<%- include('partials/footer') %>

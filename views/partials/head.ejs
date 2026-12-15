@@ -7,7 +7,7 @@
 <% if (meta.description) { %><meta name="description" content="<%= meta.description %>"><% } %>
 <% if (meta.noindex) { %><meta name="robots" content="noindex, nofollow"><% } %>
 <link rel="canonical" href="<%= canonical %>">
-<meta property="og:type" content="website">
+<meta property="og:type" content="<%= meta.type || 'website' %>">
 <meta property="og:locale" content="vi_VN">
 <meta property="og:site_name" content="<%= site.name %>">
 <meta property="og:title" content="<%= meta.title || site.name %>">
@@ -24,6 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/site.css?v=<%= v %>">
 <script src="/js/site.js?v=<%= v %>" defer></script>
+<% if (currentPath.startsWith('/tin-tuc')) { %><link rel="alternate" type="application/rss+xml" title="Tin tức <%= site.name %>" href="/tin-tuc/rss.xml"><% } %>
 <script type="application/ld+json"><%- JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'Organization',
@@ -56,6 +57,7 @@
 <%
   const nav = [
     { href: '/san-pham', label: 'Sản phẩm' },
+    { href: '/tin-tuc', label: 'Tin tức' },
     { href: '/gioi-thieu', label: 'Về chúng tôi' },
     { href: '/ho-tro', label: 'Hỗ trợ' },
     { href: '/lien-he', label: 'Cửa hàng' },

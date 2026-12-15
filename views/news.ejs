@@ -1,0 +1,25 @@
+<%- include('partials/head') %>
+<main id="noi-dung">
+  <section class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><span aria-current="page">Tin tức</span></nav>
+      <h1>Kinh nghiệm may đồng phục</h1>
+      <p class="page-lead">Chia sẻ về chất liệu, kiểu dáng, cách chọn size và bảo quản đồng phục, giúp bạn đặt may đúng ý ngay từ lần đầu.</p>
+    </div>
+  </section>
+
+  <section class="section section-flush">
+    <div class="wrap">
+      <% if (list.length) { %>
+      <ul class="posts">
+        <% list.forEach(p => { %><%- include('partials/post-card', { p }) %><% }) %>
+      </ul>
+      <% } else { %>
+      <p class="empty-note">Chưa có bài viết nào. Bạn có thể xem <a href="/san-pham">các mẫu đồng phục</a> hoặc <a href="/ho-tro">hướng dẫn đặt hàng</a>.</p>
+      <% } %>
+    </div>
+  </section>
+
+  <%- include('partials/quote-section') %>
+</main>
+<%- include('partials/footer') %>

@@ -107,7 +107,24 @@
     </div>
   </section>
 
-  <section class="section section-tint" id="cua-hang" aria-labelledby="ch-title">
+  <% if (latestPosts.length) { %>
+  <section class="section section-tint" aria-labelledby="tt-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="lede">
+          <h2 id="tt-title">Kinh nghiệm may đồng phục</h2>
+          <p>Chọn vải, chọn kiểu, chọn size và giữ áo bền màu.</p>
+        </div>
+        <a class="btn btn-line" href="/tin-tuc">Xem tất cả bài viết</a>
+      </div>
+      <ul class="posts">
+        <% latestPosts.forEach(p => { %><%- include('partials/post-card', { p }) %><% }) %>
+      </ul>
+    </div>
+  </section>
+  <% } %>
+
+  <section class="section<%= latestPosts.length ? '' : ' section-tint' %>" id="cua-hang" aria-labelledby="ch-title">
     <div class="wrap">
       <div class="section-head">
         <div class="lede"><h2 id="ch-title">Ghé cửa hàng xem vải và mẫu thật</h2><p>Mở cửa <%= site.hours %>. Gọi trước để được chuẩn bị sẵn mẫu theo ngành của bạn.</p></div>

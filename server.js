@@ -10,6 +10,7 @@ const { rateLimit } = require('express-rate-limit');
 const { site, img, quoteOptions } = require('./src/site');
 const { categories, bySlug, featured } = require('./src/catalog');
 const leads = require('./src/leads');
+const posts = require('./src/posts');
 const pkg = require('./package.json');
 
 const app = express();
@@ -17,7 +18,7 @@ const PORT = Number(process.env.PORT) || 3000;
 const isProd = process.env.NODE_ENV === 'production';
 
 app.disable('x-powered-by');
-app.set('trust proxy', 1); // Hostinger chạy sau proxy
+app.set('trust proxy', 1); // Render/Hostinger chạy sau proxy
 app.set('view engine', 'ejs');
 app.set('views', path.join(__dirname, 'views'));
 
@@ -62,7 +63,8 @@ app.use((req, res, next) => {
   res.locals.year = new Date().getFullYear();
   res.locals.currentPath = req.path;
   res.locals.canonical = site.url + (req.path === '/' ? '/' : req.path.replace(/\/+$/, ''));
-  res.locals.meta = { title: '', description: '', image: img('1673201229733-69d19c5c4a87', 1200, 630) };
+  res.locals.meta = { title: '', description: '', image: img('1673201229733-69d19c5c4a87', 1200, 630), type: 'website' };
+  res.locals.formatDate = posts.formatDate;
   next();
 });
 
@@ -76,7 +78,7 @@ app.get('/', (req, res) => {
   page(res, 'home', {
     title: `${site.name}: may đồng phục công sở, học sinh, bảo hộ, nhà hàng`,
     description: 'Tư vấn, thiết kế và may đồng phục cho doanh nghiệp, trường học, nhà máy, nhà hàng, khách sạn và cơ sở y tế. Nhận báo giá qua Zalo 0968 947 251.',
-  }, { featured: featured() });
+  }, { featured: featured(), latestPosts: posts.published().slice(0, 3) });
 });
 
 app.get('/san-pham', (req, res) => {
@@ -128,6 +130,48 @@ app.get('/lien-he', (req, res) => {
     title: `Liên hệ và cửa hàng | ${site.name}`,
     description: `Cửa hàng tại Hà Nội, TP. Hồ Chí Minh và Thái Nguyên. Hotline, Zalo ${site.hotline.display}. Mở cửa ${site.hours}.`,
   });
+});
+
+// ---------- Tin tức ----------
+app.get('/tin-tuc', (req, res) => {
+  page(res, 'news', {
+    title: `Tin tức và kinh nghiệm may đồng phục | ${site.name}`,
+    description: 'Kinh nghiệm chọn chất liệu, kiểu dáng, size và bảo quản đồng phục cho doanh nghiệp, trường học, nhà máy, nhà hàng và cơ sở y tế.',
+  }, { list: posts.published() });
+});
+
+app.get('/tin-tuc/rss.xml', (req, res) => {
+  const esc = (t) => String(t).replace(/[<>&"']/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;', "'": '&apos;' }[c]));
+  const items = posts.published().slice(0, 30).map((p) => `    <item>
+      <title>${esc(p.title)}</title>
+      <link>${site.url}/tin-tuc/${p.slug}</link>
+      <guid>${site.url}/tin-tuc/${p.slug}</guid>
+      <pubDate>${new Date(p.date + 'T07:00:00+07:00').toUTCString()}</pubDate>
+      <description>${esc(p.description)}</description>
+    </item>`).join('\n');
+  res.type('application/rss+xml').send(`<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Tin tức ${esc(site.name)}</title>
+    <link>${site.url}/tin-tuc</link>
+    <description>Kinh nghiệm may đồng phục</description>
+    <language>vi</language>
+${items}
+  </channel>
+</rss>
+`);
+});
+
+app.get('/tin-tuc/:slug', (req, res, next) => {
+  const post = posts.bySlugPublished(req.params.slug);
+  if (!post) return next();
+  const others = posts.published().filter((p) => p.slug !== post.slug).slice(0, 3);
+  page(res, 'post', {
+    title: `${post.title} | ${site.name}`,
+    description: post.description,
+    image: img(post.image, 1200, 630),
+    type: 'article',
+  }, { post, others });
 });
 
 // ---------- Báo giá ----------
@@ -223,12 +267,15 @@ app.get('/robots.txt', (req, res) => {
 });
 
 app.get('/sitemap.xml', (req, res) => {
-  const urls = ['/', '/san-pham', '/gioi-thieu', '/ho-tro', '/lien-he', '/bao-gia'];
+  const urls = ['/', '/san-pham', '/tin-tuc', '/gioi-thieu', '/ho-tro', '/lien-he', '/bao-gia'];
   categories.forEach((c) => {
     urls.push(`/san-pham/${c.slug}`);
     c.products.forEach((p) => urls.push(`/san-pham/${c.slug}/${p.slug}`));
   });
-  const body = urls.map((u) => `  <url><loc>${site.url}${u}</loc></url>`).join('\n');
+  let body = urls.map((u) => `  <url><loc>${site.url}${u}</loc></url>`).join('\n');
+  posts.published().forEach((p) => {
+    body += `\n  <url><loc>${site.url}/tin-tuc/${p.slug}</loc><lastmod>${p.date}</lastmod></url>`;
+  });
   res.type('application/xml').send(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`);
 });
 

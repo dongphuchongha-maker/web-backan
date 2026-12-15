@@ -12,12 +12,57 @@ process.env.ADMIN_USER = 'kiemtra';
 process.env.ADMIN_PASSWORD = 'matkhau-kiemtra';
 
 const app = require('../server');
-const { categories } = require('../src/catalog');
+const { categories, bySlug } = require('../src/catalog');
+const posts = require('../src/posts');
 
 let failed = 0;
 function ok(cond, msg) {
   if (cond) console.log('  ✓ ' + msg);
   else { failed++; console.log('  ✗ ' + msg); }
+}
+
+/** Kiểm tra từng file bài viết theo content/HUONG-DAN-VIET-BAI.md */
+function checkPostFiles() {
+  console.log('File bài viết:');
+  const dir = posts.POSTS_DIR;
+  const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.md')) : [];
+  const knownImages = new Set();
+  categories.forEach((c) => { knownImages.add(c.cover); c.products.forEach((p) => knownImages.add(p.image)); });
+  const validPaths = new Set(['/', '/san-pham', '/tin-tuc', '/gioi-thieu', '/ho-tro', '/lien-he', '/bao-gia']);
+  categories.forEach((c) => { validPaths.add('/san-pham/' + c.slug); c.products.forEach((p) => validPaths.add(`/san-pham/${c.slug}/${p.slug}`)); });
+  files.forEach((f) => validPaths.add('/tin-tuc/' + (f.match(posts.FILE_RE) || [])[2]));
+  const slugs = new Set();
+  const imgOk = (v) => (v.startsWith('/img/') ? fs.existsSync(path.join(__dirname, '..', 'public', v)) : knownImages.has(v));
+  const PRICE = /\d[\d.,]*\s*(đ(?![\p{L}])|đồng|vnđ|vnd|k(?![\p{L}])|nghìn|ngàn|triệu)|giá (chỉ|từ|rẻ nhất|ưu đãi)/iu;
+  files.forEach((f) => {
+    const name = 'content/tin-tuc/' + f;
+    const m = f.match(posts.FILE_RE);
+    if (!m) return ok(false, `${name}: tên file phải dạng YYYY-MM-DD-duong-dan.md`);
+    const raw = fs.readFileSync(path.join(dir, f), 'utf8');
+    const { data, body } = posts.parseFrontMatter(raw);
+    const problems = [];
+    if (slugs.has(m[2])) problems.push('trùng đường dẫn với bài khác');
+    slugs.add(m[2]);
+    if (!data.tieu_de) problems.push('thiếu tieu_de');
+    else if (data.tieu_de.length > 90) problems.push('tieu_de quá dài');
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(data.ngay || '')) problems.push('ngay phải dạng YYYY-MM-DD');
+    if (!data.mo_ta) problems.push('thiếu mo_ta');
+    else if (data.mo_ta.length > 200) problems.push('mo_ta dài quá 200 ký tự');
+    if (data.nganh && !bySlug.get(data.nganh)) problems.push('nganh không có: ' + data.nganh);
+    if (data.anh && !imgOk(String(data.anh))) problems.push('anh không tồn tại: ' + data.anh);
+    if (/<\/?[a-z][^>]*>/i.test(body)) problems.push('có thẻ HTML trong bài');
+    const price = (data.tieu_de + ' ' + data.mo_ta + ' ' + body).match(PRICE);
+    if (price) problems.push('có vẻ ghi giá: "' + price[0] + '"');
+    for (const lm of body.matchAll(/\]\((\/[^)\s#?]*)/g)) {
+      const p = lm[1].replace(/\/+$/, '') || '/';
+      if (p.startsWith('/img/')) { if (!fs.existsSync(path.join(__dirname, '..', 'public', p))) problems.push('ảnh không tồn tại: ' + p); }
+      else if (!validPaths.has(p)) problems.push('liên kết không tồn tại: ' + p);
+    }
+    const words = body.replace(/[#*>|\-\[\]()!]/g, ' ').split(/\s+/).filter(Boolean).length;
+    if (words < 300) problems.push(`bài quá ngắn (${words} chữ)`);
+    ok(!problems.length, name + (problems.length ? ': ' + problems.join('; ') : ''));
+  });
+  if (!files.length) ok(true, 'chưa có bài nào');
 }
 
 const server = app.listen(0, async () => {
@@ -34,6 +79,20 @@ const server = app.listen(0, async () => {
       const body = await r.text();
       ok(r.status === 200 && !/undefined|\[object Object\]/.test(body.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, '')), `${p} → ${r.status}`);
     }
+    console.log('Tin tức:');
+    const pub = posts.published();
+    for (const p of ['/tin-tuc', ...pub.map((x) => '/tin-tuc/' + x.slug)]) {
+      const r = await fetch(base + p);
+      const body = await r.text();
+      ok(r.status === 200 && !/undefined|\[object Object\]/.test(body.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '')), `${p} → ${r.status}`);
+    }
+    const rss = await fetch(base + '/tin-tuc/rss.xml');
+    ok(rss.status === 200 && (await rss.text()).includes('<rss'), '/tin-tuc/rss.xml');
+    const sm = await (await fetch(base + '/sitemap.xml')).text();
+    ok(pub.every((x) => sm.includes('/tin-tuc/' + x.slug)), 'sitemap có đủ bài viết');
+    ok((await fetch(base + '/tin-tuc/khong-co-bai-nay')).status === 404, 'bài không tồn tại → 404');
+    checkPostFiles();
+
     const nf = await fetch(base + '/khong-co');
     ok(nf.status === 404, '/khong-co → 404');
 

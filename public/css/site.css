@@ -449,3 +449,62 @@ p { margin: 0 0 var(--sp-2); max-width: var(--measure); text-wrap: pretty; }
   .sent-actions .btn { width: 100%; }
   .about-photos img:last-child { margin-bottom: 0; }
 }
+
+/* ---------- Tin tức (v2.2) ---------- */
+.section-flush { padding-top: var(--sp-4); }
+.posts { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-5) var(--sp-4); list-style: none; padding: 0; margin: 0; }
+.post-card a { display: block; text-decoration: none; color: inherit; }
+.post-card-img { aspect-ratio: 16 / 10; border-radius: var(--r-lg); overflow: hidden; background: var(--cotton); margin-bottom: var(--sp-2); }
+.post-card-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease); }
+.post-card a:hover .post-card-img img { transform: scale(1.04); }
+.post-card h3 { font-size: 1.1875rem; color: var(--ink); margin-bottom: .375rem; }
+.post-card a:hover h3 { color: var(--cham); text-decoration: underline; text-underline-offset: .2em; }
+.post-card p { color: var(--slate); font-size: .9375rem; margin: 0; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.post-meta { display: flex; flex-wrap: wrap; gap: .25rem 1rem; font-size: var(--fs-sm); color: var(--slate); margin-bottom: .5rem; }
+.post-meta span, .post-meta a { position: relative; }
+.post-meta a { color: var(--mint-ink); font-weight: 500; }
+.empty-note { color: var(--slate); }
+
+.article-head { padding-top: var(--sp-5); background: linear-gradient(180deg, var(--cotton) 0, #fff 70%); }
+.article-narrow { max-width: 46rem; }
+.article-head h1 { font-size: clamp(2rem, 1.4rem + 2.4vw, 3.25rem); max-width: 24ch; }
+.article-head .page-lead { margin-bottom: var(--sp-3); }
+.article-head .post-meta { margin-bottom: var(--sp-4); }
+.article-cover { max-width: 62rem; }
+.article-cover img { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; border-radius: var(--r-lg); }
+
+.article-body { padding-block: var(--sp-5) var(--sp-4); font-size: 1.0625rem; line-height: 1.75; }
+.article-body > * { max-width: none; }
+.article-body h2 { font-size: clamp(1.5rem, 1.2rem + 1vw, 1.875rem); margin-top: var(--sp-5); }
+.article-body h3 { margin-top: var(--sp-4); }
+.article-body h4 { font-size: 1.0625rem; margin-top: var(--sp-3); }
+.article-body p, .article-body li { color: #2A3247; }
+.article-body ul, .article-body ol { padding-left: 1.375rem; margin: 0 0 var(--sp-3); display: grid; gap: .5rem; }
+.article-body li::marker { color: var(--mint-ink); }
+.article-body strong { color: var(--ink); }
+.article-body blockquote { margin: var(--sp-4) 0; padding: var(--sp-2) var(--sp-3); border-left: 4px solid var(--mint); background: var(--cotton); border-radius: 0 var(--r-sm) var(--r-sm) 0; }
+.article-body blockquote p:last-child { margin: 0; }
+.article-body figure { margin: var(--sp-4) 0; }
+.article-body figure img { width: 100%; border-radius: var(--r-lg); }
+.article-body figcaption { font-size: var(--fs-sm); color: var(--slate); margin-top: .5rem; }
+.article-body table { width: 100%; border-collapse: collapse; margin: var(--sp-3) 0 var(--sp-4); font-size: .9375rem; display: block; overflow-x: auto; }
+.article-body th, .article-body td { text-align: left; padding: .625rem .75rem; border-bottom: 1px solid var(--seam); vertical-align: top; }
+.article-body th { color: var(--cham); font-weight: 600; background: var(--cotton); }
+.article-body hr { border: 0; border-top: 1px solid var(--seam); margin: var(--sp-5) 0; }
+
+.article-cta { background: var(--cham); color: #fff; border-radius: var(--r-lg); padding: var(--sp-4); margin-bottom: var(--sp-6); }
+.article-cta h2 { color: #fff; font-size: var(--fs-3); }
+.article-cta p { color: var(--on-cham-muted); }
+.article-cta-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: var(--sp-3); }
+
+@media (max-width: 1024px) {
+  .posts { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .posts { grid-template-columns: 1fr; gap: var(--sp-4); }
+  .article-cover { width: 100%; }
+  .article-cover img { border-radius: 0; aspect-ratio: 16 / 10; }
+  .article-body { font-size: 1rem; }
+  .article-body th, .article-body td { min-width: 8.5rem; }
+  .article-cta { padding: var(--sp-3); }
+}

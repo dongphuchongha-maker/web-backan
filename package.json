@@ -1,6 +1,6 @@
 {
   "name": "dongphuc-backan",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Website Đồng phục Bắc Kạn: giới thiệu, danh mục đồng phục và nhận yêu cầu báo giá",
   "main": "server.js",
   "private": true,
@@ -18,6 +18,7 @@
     "ejs": "^7.0.2",
     "express": "^5.3.0",
     "express-rate-limit": "^8.7.6",
-    "helmet": "^8.3.1"
+    "helmet": "^8.3.1",
+    "marked": "^18.4.2"
   }
 }

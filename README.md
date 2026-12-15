@@ -26,6 +26,7 @@ npm run check
 | `/san-pham` | Tất cả mẫu, chia theo 4 ngành |
 | `/san-pham/<ngành>` | Trang ngành (công sở, học sinh, bảo hộ, nhà hàng – y tế) |
 | `/san-pham/<ngành>/<mẫu>` | Trang chi tiết từng mẫu |
+| `/tin-tuc`, `/tin-tuc/<bài>` | Bài viết kinh nghiệm, kèm `/tin-tuc/rss.xml` |
 | `/gioi-thieu` | Về chúng tôi |
 | `/ho-tro` | Quy trình, size, thanh toán, bảo hành, bảo quản |
 | `/lien-he` | 3 cửa hàng và thông tin liên hệ |
@@ -39,6 +40,18 @@ npm run check
 - **Ngành và mẫu đồng phục** (tên, mô tả, chất liệu, ảnh): `src/catalog.js`
 - **Chữ trên các trang**: thư mục `views/`
 - **Màu sắc, kiểu chữ**: `public/css/site.css` (các biến ở đầu file)
+
+### Viết bài cho mục Tin tức
+
+Mỗi bài là một file trong `content/tin-tuc/`. Cách đặt tên file, các khóa ở đầu bài và những điều không được viết nằm trong [content/HUONG-DAN-VIET-BAI.md](content/HUONG-DAN-VIET-BAI.md).
+
+Viết trên GitHub: vào thư mục `content/tin-tuc`, bấm **Add file > Create new file**, đặt tên như `2026-12-20-ten-bai.md`, chép phần đầu của một bài có sẵn rồi viết nội dung, bấm **Commit changes**. Khoảng 1–2 phút sau bài hiện trên website.
+
+- Ẩn bài: thêm dòng `nhap: true` ở phần đầu bài.
+- Hẹn ngày đăng: ghi `ngay:` là một ngày ở tương lai. Bài tự hiện từ ngày đó.
+- `npm run check` kiểm tra từng bài: thiếu thông tin, liên kết hỏng, ảnh không có, lỡ ghi giá tiền.
+
+**AI viết bài hằng ngày:** một tác vụ hẹn giờ của Claude Code đọc `content/chu-de.md`, viết bài theo hướng dẫn trên và gửi lên GitHub thành yêu cầu duyệt (Pull Request). Bạn đọc rồi bấm **Merge** để đăng, hoặc **Close** để bỏ. Thêm, bớt chủ đề trong `content/chu-de.md`.
 
 ### Thay ảnh tạm bằng ảnh thật
 
@@ -142,6 +155,9 @@ server.js            Máy chủ Express, các đường dẫn
 src/site.js          Thông tin công ty
 src/catalog.js       Ngành và mẫu đồng phục
 src/leads.js         Kiểm tra và lưu yêu cầu báo giá
+src/posts.js         Đọc bài viết mục Tin tức
+content/tin-tuc/     Các bài viết (Markdown)
+content/chu-de.md    Danh sách chủ đề cho AI viết bài
 views/               Giao diện các trang (EJS)
 public/css/site.css  Toàn bộ kiểu dáng
 public/js/site.js    Menu điện thoại, form báo giá, chép sang Zalo
