@@ -6,8 +6,8 @@
 const site = {
   name: 'Đồng phục Bắc Kạn',
   tagline: 'May đồng phục theo yêu cầu',
-  url: (process.env.SITE_URL || 'https://dongphuctaibackan.id.vn').replace(/\/+$/, ''),
-  domain: 'dongphuctaibackan.id.vn',
+  url: (process.env.SITE_URL || 'https://dongphuc-backan.onrender.com').replace(/\/+$/, ''),
+  domain: new URL(process.env.SITE_URL || 'https://dongphuc-backan.onrender.com').host,
   hotline: { display: '0968 947 251', tel: '0968947251' },
   zalo: { display: '0968 947 251', link: 'https://zalo.me/0968947251' },
   cskh: { display: '0208 2483 666', tel: '02082483666' },

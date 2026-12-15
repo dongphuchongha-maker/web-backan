@@ -101,7 +101,7 @@ File `render.yaml` đã cấu hình sẵn gói **Free**, máy chủ Singapore, t
 1. Đăng nhập https://dashboard.render.com bằng tài khoản GitHub.
 2. Chọn **New > Blueprint**, chọn repository `web-backan`, rồi bấm **Apply**.
 3. Mật khẩu trang quản trị do Render tự tạo. Xem trong **Environment > ADMIN_PASSWORD**. Tên đăng nhập là `quantri`.
-4. Vào **Settings > Custom Domains**, thêm `dongphuctaibackan.id.vn`. Sau đó khai báo bản ghi DNS mà Render đưa ra tại nơi bạn mua tên miền.
+4. Địa chỉ hiện tại: https://dongphuc-backan.onrender.com. Khi có tên miền riêng: vào **Settings > Custom Domains** để thêm tên miền, khai báo bản ghi DNS mà Render đưa ra (A `@` → `216.24.57.1`, CNAME `www` → `dongphuc-backan.onrender.com`), rồi đổi `SITE_URL` trong `render.yaml` và push.
 
 Giới hạn của gói miễn phí:
 - Nếu 15 phút không có ai truy cập, website tạm ngủ. Người vào sau đó phải chờ khoảng 1 phút để website chạy lại.
@@ -133,7 +133,7 @@ Sau khi chạy, mở `https://dongphuctaibackan.id.vn/healthz`. Nếu thấy ch�
 
 ### Gửi website cho Google
 
-Vào https://search.google.com/search-console, thêm tên miền, rồi gửi sitemap `https://dongphuctaibackan.id.vn/sitemap.xml`.
+Vào https://search.google.com/search-console, thêm tên miền, rồi gửi sitemap `https://dongphuc-backan.onrender.com/sitemap.xml` (chọn kiểu "Tiền tố URL").
 
 ## Cấu trúc thư mục
 
