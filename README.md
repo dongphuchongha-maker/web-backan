@@ -94,6 +94,20 @@ git remote add origin https://github.com/TEN-TAI-KHOAN/dongphuc-backan.git
 git push -u origin main
 ```
 
+## Deploy miễn phí trên Render (đang dùng)
+
+File `render.yaml` đã cấu hình sẵn gói **Free**, máy chủ Singapore, tự deploy lại mỗi khi `git push`.
+
+1. Đăng nhập https://dashboard.render.com bằng tài khoản GitHub.
+2. Chọn **New > Blueprint**, chọn repository `web-backan`, rồi bấm **Apply**.
+3. Mật khẩu trang quản trị do Render tự tạo. Xem trong **Environment > ADMIN_PASSWORD**. Tên đăng nhập là `quantri`.
+4. Vào **Settings > Custom Domains**, thêm `dongphuctaibackan.id.vn`. Sau đó khai báo bản ghi DNS mà Render đưa ra tại nơi bạn mua tên miền.
+
+Giới hạn của gói miễn phí:
+- Nếu 15 phút không có ai truy cập, website tạm ngủ. Người vào sau đó phải chờ khoảng 1 phút để website chạy lại.
+- Dữ liệu trong `/quan-tri` bị xóa mỗi khi website ngủ hoặc deploy lại. Kênh nhận báo giá chính vẫn là tin nhắn Zalo khách gửi.
+- Khi cần chạy ổn định, nâng lên gói Starter (7 USD/tháng) hoặc chuyển sang Hostinger theo hướng dẫn dưới.
+
 ## Deploy lên Hostinger
 
 Cần gói hosting có hỗ trợ **Node.js**, ví dụ Business hoặc Cloud. Gói Premium và Single không chạy được Node.js.
