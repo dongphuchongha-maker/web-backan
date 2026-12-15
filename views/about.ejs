@@ -1,0 +1,64 @@
+<%- include('partials/head') %>
+<main id="noi-dung">
+  <section class="page-hero">
+    <div class="wrap about-hero">
+      <div>
+        <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><span aria-current="page">Về chúng tôi</span></nav>
+        <h1>Đồng hành cùng tập thể của bạn, từ mẫu vải đầu tiên</h1>
+        <p class="page-lead"><%= site.name %> thiết kế và may đồng phục theo yêu cầu cho doanh nghiệp, trường học, nhà máy, nhà hàng, khách sạn và cơ sở y tế trên toàn quốc. Chúng tôi muốn là đối tác lâu dài của khách hàng, không chỉ là nơi nhận may.</p>
+      </div>
+      <div class="about-photos">
+        <img src="<%= img('1770196009760-bead9eb10514', 700, 860) %>" alt="Nhân viên kiểm tra vải tại xưởng" width="700" height="860" fetchpriority="high">
+        <img src="<%= img('1742535038295-57e2a54809b3', 600, 460) %>" alt="Công nhân gấp vải tại xưởng may" width="600" height="460" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tint" aria-labelledby="tn-title">
+    <div class="wrap split-2">
+      <div>
+        <h2 id="tn-title">Tầm nhìn</h2>
+        <p>Trở thành xưởng may đồng phục cao cấp được doanh nghiệp, tổ chức và thương hiệu lớn tin chọn, đủ năng lực cho những dự án quy mô lớn và yêu cầu khắt khe.</p>
+      </div>
+      <div>
+        <h2>Sứ mệnh</h2>
+        <p>Mang đến giải pháp đồng phục trọn gói, từ tư vấn, thiết kế, chọn chất liệu, sản xuất đến giao hàng, giúp khách hàng tiết kiệm thời gian và chi phí mà vẫn có bộ đồng phục đẹp, bền, dễ chịu khi mặc.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="gt-title">
+    <div class="wrap">
+      <div class="section-head"><div class="lede"><h2 id="gt-title">Giá trị chúng tôi theo đuổi</h2><p>Sáu điều định hướng cách chúng tôi làm việc với từng đơn hàng.</p></div></div>
+      <ul class="values">
+        <li><h3>Chất lượng là nền tảng</h3><p>Kiểm soát từ khâu chọn vải, thiết kế mẫu đến từng đường may.</p></li>
+        <li><h3>Uy tín tạo niềm tin</h3><p>Báo giá minh bạch, quy trình rõ ràng, giữ đúng tiến độ đã hẹn.</p></li>
+        <li><h3>Khách hàng là trọng tâm</h3><p>Lắng nghe mục tiêu và hình ảnh thương hiệu để đưa ra giải pháp phù hợp.</p></li>
+        <li><h3>Chuyên nghiệp ở mọi khâu</h3><p>Chuẩn hóa từ tiếp nhận yêu cầu, thiết kế mẫu, sản xuất đến giao hàng.</p></li>
+        <li><h3>Sáng tạo và cải tiến</h3><p>Cập nhật xu hướng, form dáng và chất liệu mới cho đồng phục.</p></li>
+        <li><h3>Phát triển bền vững</h3><p>Hài hòa lợi ích của khách hàng, đối tác và đội ngũ nhân sự.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-tint" aria-labelledby="qt-title">
+    <div class="wrap process-grid process-compact">
+      <div>
+        <h2 id="qt-title">Cách chúng tôi làm việc</h2>
+        <p>Mỗi đơn hàng có một người phụ trách, theo sát từ lúc bạn gửi yêu cầu đến khi nhận hàng.</p>
+        <a class="btn btn-line" href="/ho-tro">Xem chi tiết hỗ trợ</a>
+      </div>
+      <%- include('partials/steps') %>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="ch-title">
+    <div class="wrap">
+      <div class="section-head"><div class="lede"><h2 id="ch-title">Cửa hàng</h2><p>Mở cửa <%= site.hours %>.</p></div></div>
+      <%- include('partials/stores') %>
+    </div>
+  </section>
+
+  <%- include('partials/quote-section') %>
+</main>
+<%- include('partials/footer') %>

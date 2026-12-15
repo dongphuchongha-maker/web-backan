@@ -1,0 +1,121 @@
+<%- include('partials/head') %>
+<main id="noi-dung">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-kicker"><i aria-hidden="true"></i>Xưởng may đồng phục theo yêu cầu</span>
+        <h1 id="hero-title">Đồng phục đẹp cho cả tập thể, giao đúng hẹn</h1>
+        <p class="hero-lead">Tư vấn, thiết kế và may đồng phục cho doanh nghiệp, trường học, nhà máy, nhà hàng và cơ sở y tế. Gửi yêu cầu, chúng tôi báo giá qua Zalo trong giờ làm việc.</p>
+        <div class="hero-actions">
+          <a class="btn btn-dark" href="/bao-gia">Nhận báo giá</a>
+          <a class="btn btn-line" href="tel:<%= site.hotline.tel %>"><svg aria-hidden="true"><use href="#i-phone"/></svg><%= site.hotline.display %></a>
+        </div>
+        <div class="hero-proof">
+          <div><strong>3 cửa hàng</strong>Hà Nội, TP.HCM, Thái Nguyên</div>
+          <div><strong>Thêu, in logo</strong>Theo nhận diện đơn vị</div>
+          <div><strong>Giao toàn quốc</strong>Đúng tiến độ đã hẹn</div>
+        </div>
+      </div>
+
+      <div class="mosaic">
+        <figure><img src="<%= img('1673201229733-69d19c5c4a87', 900, 1100) %>" alt="Thợ may đang may vải xanh chàm trên máy may" width="900" height="1100" fetchpriority="high"></figure>
+        <figure><img src="<%= img('1772351721253-1008627c8c50', 640, 520) %>" alt="Máy thêu công nghiệp với nhiều cuộn chỉ" width="640" height="520"></figure>
+        <figure><img src="<%= img('1542044801-30d3e45ae49a', 640, 520) %>" alt="Các cuộn chỉ may nhiều màu" width="640" height="520"></figure>
+        <div class="mosaic-note">
+          <span aria-hidden="true"><svg><use href="#i-needle"/></svg></span>
+          <p><strong>Duyệt mẫu trước khi may</strong>Bạn xem mẫu thật rồi mới sản xuất hàng loạt</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="san-pham" aria-labelledby="sp-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="lede">
+          <h2 id="sp-title">Đồng phục cho từng ngành nghề</h2>
+          <p>Mỗi ngành có yêu cầu riêng về chất vải, kiểu dáng và độ bền. Chọn ngành của bạn để xem mẫu.</p>
+        </div>
+        <a class="btn btn-line" href="/san-pham">Xem tất cả mẫu</a>
+      </div>
+      <div class="cats">
+        <% categories.forEach(c => { %>
+        <a class="cat" href="/san-pham/<%= c.slug %>">
+          <img src="<%= img(c.cover, 700, 900) %>" alt="" width="700" height="900" loading="lazy" decoding="async">
+          <h3><%= c.name %></h3>
+          <p><%= c.short %></p>
+          <span class="cat-go">Xem mẫu<span><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></span>
+        </a>
+        <% }) %>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tint" aria-labelledby="dv-title">
+    <div class="wrap">
+      <h2 id="dv-title" class="visually-hidden">Dịch vụ</h2>
+      <div class="services">
+        <div class="service"><span class="service-icon"><svg aria-hidden="true"><use href="#i-layers"/></svg></span><h3>Tư vấn chất liệu</h3><p>Gợi ý loại vải hợp môi trường làm việc và ngân sách.</p></div>
+        <div class="service"><span class="service-icon"><svg aria-hidden="true"><use href="#i-pen"/></svg></span><h3>Thiết kế mẫu</h3><p>Lên mẫu theo màu và logo của đơn vị, chỉnh đến khi ưng ý.</p></div>
+        <div class="service"><span class="service-icon"><svg aria-hidden="true"><use href="#i-needle"/></svg></span><h3>Thêu và in logo</h3><p>Thêu vi tính, in chuyển nhiệt, in lụa sắc nét, bền màu.</p></div>
+        <div class="service"><span class="service-icon"><svg aria-hidden="true"><use href="#i-truck"/></svg></span><h3>Giao hàng toàn quốc</h3><p>Đóng gói theo từng người, giao tận nơi đúng hẹn.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="nb-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="lede">
+          <h2 id="nb-title">Mẫu được đặt nhiều</h2>
+          <p>Mọi mẫu đều đổi được màu vải, kiểu cổ và vị trí logo.</p>
+        </div>
+        <a class="btn btn-line" href="/bao-gia">Hỏi giá theo mẫu</a>
+      </div>
+      <ul class="products">
+        <% featured.forEach(p => { %><%- include('partials/product-card', { p, cat: p.category, showCat: true }) %><% }) %>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-tint" id="quy-trinh" aria-labelledby="qt-title">
+    <div class="wrap process-grid">
+      <div class="process-photo"><img src="<%= img('1772351721310-0aa6b2d5ee49', 800, 1000) %>" alt="Công nhân may tại xưởng" width="800" height="1000" loading="lazy" decoding="async"></div>
+      <div>
+        <h2 id="qt-title">Đặt đồng phục trong 5 bước</h2>
+        <p>Bạn duyệt mẫu trước khi xưởng may hàng loạt, nên không có bất ngờ khi nhận hàng.</p>
+        <%- include('partials/steps') %>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="vct-title">
+    <div class="wrap">
+      <div class="commit on-cham">
+        <div>
+          <h2 id="vct-title">Đồng phục là hình ảnh của cả tập thể</h2>
+          <p>Vì vậy mỗi bộ phải đẹp, bền và dễ chịu khi mặc cả ngày. Đó là điều chúng tôi cam kết với từng đơn hàng.</p>
+          <ul class="commit-list">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><h3>Chất lượng từ khâu chọn vải</h3><p>Kiểm soát từ vải, rập mẫu đến từng đường may trước khi giao.</p></div></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><h3>Báo giá rõ ràng</h3><p>Chi tiết theo chất liệu và số lượng, thống nhất tiến độ bằng văn bản.</p></div></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><h3>Một đầu mối, trọn gói</h3><p>Một người phụ trách đơn của bạn từ tư vấn đến khi giao hàng.</p></div></li>
+          </ul>
+          <a class="btn btn-mint" href="/gioi-thieu">Tìm hiểu về chúng tôi</a>
+        </div>
+        <div class="commit-photo"><img src="<%= img('1578353022142-09264fd64295', 800, 800) %>" alt="Kéo, thước dây và cuộn chỉ trên bàn may" width="800" height="800" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tint" id="cua-hang" aria-labelledby="ch-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="lede"><h2 id="ch-title">Ghé cửa hàng xem vải và mẫu thật</h2><p>Mở cửa <%= site.hours %>. Gọi trước để được chuẩn bị sẵn mẫu theo ngành của bạn.</p></div>
+      </div>
+      <%- include('partials/stores') %>
+    </div>
+  </section>
+
+  <%- include('partials/quote-section') %>
+</main>
+<%- include('partials/footer') %>

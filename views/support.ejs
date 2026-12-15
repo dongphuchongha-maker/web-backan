@@ -1,0 +1,61 @@
+<%- include('partials/head') %>
+<main id="noi-dung">
+  <section class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><span aria-current="page">Hỗ trợ</span></nav>
+      <h1>Hỗ trợ đặt hàng</h1>
+      <p class="page-lead">Những điều bạn cần biết trước khi đặt may đồng phục. Nếu cần hỏi thêm, gọi <a href="tel:<%= site.hotline.tel %>"><%= site.hotline.display %></a> hoặc nhắn Zalo.</p>
+      <nav class="chips" aria-label="Mục trên trang">
+        <a class="chip" href="#quy-trinh">Quy trình đặt hàng</a>
+        <a class="chip" href="#chon-size">Chọn size</a>
+        <a class="chip" href="#thanh-toan">Thanh toán, vận chuyển</a>
+        <a class="chip" href="#bao-hanh">Bảo hành</a>
+        <a class="chip" href="#bao-quan">Bảo quản</a>
+      </nav>
+    </div>
+  </section>
+
+  <div class="wrap prose-wrap">
+    <section class="prose" id="quy-trinh" aria-labelledby="h-qt">
+      <h2 id="h-qt">Quy trình đặt hàng</h2>
+      <%- include('partials/steps') %>
+    </section>
+
+    <section class="prose" id="chon-size" aria-labelledby="h-size">
+      <h2 id="h-size">Chọn size</h2>
+      <p>Mỗi mẫu có bảng size riêng theo form áo. Nhân viên sẽ gửi bảng size chi tiết kèm báo giá.</p>
+      <ul>
+        <li>Đơn vị có thể gửi danh sách chiều cao, cân nặng của từng người để chúng tôi gợi ý size.</li>
+        <li>Với vest, sơ mi cao cấp và đồng phục lễ tân, chúng tôi nhận đo trực tiếp tại cửa hàng.</li>
+        <li>Nên đặt dư một số bộ ở các size phổ biến cho nhân sự mới.</li>
+      </ul>
+    </section>
+
+    <section class="prose" id="thanh-toan" aria-labelledby="h-tt">
+      <h2 id="h-tt">Thanh toán và vận chuyển</h2>
+      <p>Hình thức thanh toán, mức đặt cọc và thời gian giao hàng được ghi rõ trong báo giá và hợp đồng của từng đơn.</p>
+      <ul>
+        <li>Giao hàng toàn quốc. Hàng được đóng gói theo từng người hoặc từng phòng ban nếu bạn yêu cầu.</li>
+        <li>Đơn tại Hà Nội, TP. Hồ Chí Minh và Thái Nguyên có thể nhận trực tiếp tại cửa hàng.</li>
+      </ul>
+    </section>
+
+    <section class="prose" id="bao-hanh" aria-labelledby="h-bh">
+      <h2 id="h-bh">Bảo hành</h2>
+      <p>Chúng tôi bảo hành đường may và lỗi sản xuất. Thời hạn và điều kiện bảo hành cụ thể được ghi trong báo giá của từng đơn. Nếu phát hiện lỗi, hãy chụp ảnh và gửi qua Zalo <a href="<%= site.zalo.link %>" target="_blank" rel="noopener"><%= site.zalo.display %></a>.</p>
+    </section>
+
+    <section class="prose" id="bao-quan" aria-labelledby="h-bq">
+      <h2 id="h-bq">Giặt và bảo quản</h2>
+      <ul>
+        <li>Lộn trái áo khi giặt, nhất là áo có thêu hoặc in logo.</li>
+        <li>Giặt riêng áo màu đậm trong vài lần giặt đầu.</li>
+        <li>Không dùng thuốc tẩy; phơi nơi thoáng, tránh nắng gắt kéo dài.</li>
+        <li>Ủi ở nhiệt độ vừa phải, không ủi trực tiếp lên hình in.</li>
+      </ul>
+    </section>
+  </div>
+
+  <%- include('partials/quote-section') %>
+</main>
+<%- include('partials/footer') %>

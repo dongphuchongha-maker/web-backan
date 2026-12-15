@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Yêu cầu báo giá | Quản trị</title>
+<link rel="stylesheet" href="/css/site.css?v=<%= v %>">
+</head>
+<body class="admin">
+<main class="wrap section-tight">
+  <div class="section-head">
+    <div class="lede"><h1>Yêu cầu báo giá</h1><p><%= rows.length %> yêu cầu, mới nhất ở trên.</p></div>
+    <a class="btn btn-dark" href="/quan-tri/bao-gia.csv">Tải file Excel (CSV)</a>
+  </div>
+  <% if (!rows.length) { %>
+    <p>Chưa có yêu cầu nào.</p>
+  <% } else { %>
+  <div class="table-wrap">
+    <table class="admin-table">
+      <thead><tr><th>Mã</th><th>Thời gian</th><th>Khách</th><th>Liên hệ</th><th>Yêu cầu</th><th>Ghi chú</th></tr></thead>
+      <tbody>
+      <% rows.forEach(r => { %>
+        <tr>
+          <td><%= r.ma %></td>
+          <td><%= new Date(r.thoiGian).toLocaleString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh' }) %></td>
+          <td><strong><%= r.ten %></strong><% if (r.donvi) { %><br><%= r.donvi %><% } %></td>
+          <td><a href="tel:<%= r.sdt %>"><%= r.sdt %></a><br><a href="https://zalo.me/<%= r.sdt %>" target="_blank" rel="noopener">Nhắn Zalo</a></td>
+          <td><%= r.loai %><br><%= r.soluong %><% if (r.mau) { %><br>Mẫu: <%= r.mau %><% } %></td>
+          <td class="note"><%= r.ghichu %></td>
+        </tr>
+      <% }) %>
+      </tbody>
+    </table>
+  </div>
+  <% } %>
+</main>
+</body>
+</html>

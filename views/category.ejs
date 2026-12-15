@@ -1,0 +1,51 @@
+<%- include('partials/head') %>
+<main id="noi-dung">
+  <section class="cat-hero on-cham">
+    <img src="<%= img(cat.cover, 1600, 700) %>" alt="<%= cat.coverAlt %>" width="1600" height="700" fetchpriority="high">
+    <div class="wrap cat-hero-inner">
+      <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="/san-pham">Sản phẩm</a><span aria-hidden="true">/</span><span aria-current="page"><%= cat.name %></span></nav>
+      <h1><%= cat.title %></h1>
+      <p class="page-lead"><%= cat.intro %></p>
+      <div class="hero-actions">
+        <a class="btn btn-mint" href="/bao-gia?loai=<%= encodeURIComponent(cat.name) %>">Nhận báo giá</a>
+        <a class="btn btn-ghost" href="<%= site.zalo.link %>" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>Hỏi qua Zalo</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="ds-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="lede">
+          <h2 id="ds-title"><%= cat.products.length %> mẫu gợi ý</h2>
+          <p>Chọn một mẫu để xem chất liệu, hoặc gửi ảnh mẫu bạn có sẵn để chúng tôi may theo.</p>
+        </div>
+      </div>
+      <ul class="products">
+        <% cat.products.forEach(p => { %><%- include('partials/product-card', { p, cat, showCat: false }) %><% }) %>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-tint" aria-labelledby="qt-title">
+    <div class="wrap process-grid process-compact">
+      <div>
+        <h2 id="qt-title">Đặt may trong 5 bước</h2>
+        <p>Bạn duyệt mẫu trước khi xưởng may hàng loạt.</p>
+      </div>
+      <%- include('partials/steps') %>
+    </div>
+  </section>
+
+  <%- include('partials/quote-section', { form: { loai: cat.name } }) %>
+
+  <nav class="wrap other-cats" aria-label="Ngành khác">
+    <h2>Xem ngành khác</h2>
+    <ul>
+      <% categories.filter(c => c !== cat).forEach(c => { %>
+      <li><a href="/san-pham/<%= c.slug %>"><img src="<%= img(c.cover, 160, 160) %>" alt="" width="80" height="80" loading="lazy"><span><%= c.name %></span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <% }) %>
+    </ul>
+  </nav>
+</main>
+<%- include('partials/footer') %>

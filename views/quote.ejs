@@ -1,0 +1,20 @@
+<%- include('partials/head') %>
+<main id="noi-dung">
+  <section class="quote quote-page on-cham" aria-labelledby="bg-title">
+    <div class="wrap quote-grid">
+      <div class="quote-intro">
+        <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><span aria-current="page">Nhận báo giá</span></nav>
+        <h1 id="bg-title">Nhận báo giá đồng phục</h1>
+        <p>Cho chúng tôi biết loại đồng phục và số lượng dự kiến. Sau khi gửi, bạn bấm một nút để chuyển nội dung sang Zalo, nhân viên sẽ tư vấn và báo giá chi tiết trong giờ làm việc.</p>
+        <ul class="contact-lines">
+          <li><a href="<%= site.zalo.link %>" target="_blank" rel="noopener"><span class="ic"><svg aria-hidden="true"><use href="#i-chat"/></svg></span><span><strong>Zalo <%= site.zalo.display %></strong><small>Nhắn tin, gửi ảnh mẫu bạn thích</small></span></a></li>
+          <li><a href="tel:<%= site.hotline.tel %>"><span class="ic"><svg aria-hidden="true"><use href="#i-phone"/></svg></span><span><strong>Hotline <%= site.hotline.display %></strong><small>Từ <%= site.hours %></small></span></a></li>
+        </ul>
+      </div>
+      <div>
+        <%- include('partials/quote-form', { form, errors, formError }) %>
+      </div>
+    </div>
+  </section>
+</main>
+<%- include('partials/footer') %>

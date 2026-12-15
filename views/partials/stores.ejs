@@ -1,0 +1,9 @@
+<ul class="stores">
+  <% site.stores.forEach(s => { %>
+  <li class="store">
+    <div class="store-city"><%= s.city %></div>
+    <address><%= s.address %></address>
+    <div class="store-meta"><span><%= site.hours %></span><a href="<%= s.mapUrl %>" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Chỉ đường</a></div>
+  </li>
+  <% }) %>
+</ul>

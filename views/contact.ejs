@@ -1,0 +1,25 @@
+<%- include('partials/head') %>
+<main id="noi-dung">
+  <section class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><span aria-current="page">Cửa hàng và liên hệ</span></nav>
+      <h1>Cửa hàng và liên hệ</h1>
+      <p class="page-lead">Ghé cửa hàng để xem vải và mẫu thật, hoặc liên hệ trực tiếp. Mở cửa <%= site.hours %>.</p>
+    </div>
+  </section>
+
+  <section class="section section-tight" aria-label="Danh sách cửa hàng">
+    <div class="wrap">
+      <%- include('partials/stores') %>
+      <ul class="contact-cards">
+        <li><a href="tel:<%= site.hotline.tel %>"><svg aria-hidden="true"><use href="#i-phone"/></svg><span><small>Hotline</small><%= site.hotline.display %></span></a></li>
+        <li><a href="<%= site.zalo.link %>" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg><span><small>Zalo</small><%= site.zalo.display %></span></a></li>
+        <li><a href="tel:<%= site.cskh.tel %>"><svg aria-hidden="true"><use href="#i-phone"/></svg><span><small>Chăm sóc khách hàng</small><%= site.cskh.display %></span></a></li>
+        <li><a href="mailto:<%= site.email %>"><svg aria-hidden="true"><use href="#i-mail"/></svg><span><small>Email</small><%= site.email %></span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <%- include('partials/quote-section') %>
+</main>
+<%- include('partials/footer') %>

@@ -1,0 +1,74 @@
+<%
+  const f = (typeof form !== 'undefined' && form) || {};
+  const e = (typeof errors !== 'undefined' && errors) || {};
+  const fe = (typeof formError !== 'undefined' && formError) || '';
+  const attrs = (name) => e[name] ? `aria-invalid="true" aria-describedby="${name}-err"` : '';
+%>
+<form class="form-card" action="/bao-gia" method="post" data-quote-form novalidate>
+  <h3>Yêu cầu báo giá</h3>
+  <p>Mất khoảng 1 phút. Các mục có dấu * là bắt buộc.</p>
+  <div class="form-status" data-state="error" role="alert" data-form-error<% if (!fe) { %> hidden<% } %>><%= fe %></div>
+  <div class="form-grid">
+    <div class="field">
+      <label for="ten">Họ và tên <span class="req" aria-hidden="true">*</span></label>
+      <input id="ten" name="ten" autocomplete="name" required maxlength="80" value="<%= f.ten || '' %>" <%- attrs('ten') %>>
+      <span class="field-error" id="ten-err" data-error-for="ten"><%= e.ten || '' %></span>
+    </div>
+    <div class="field">
+      <label for="sdt">Số điện thoại / Zalo <span class="req" aria-hidden="true">*</span></label>
+      <input id="sdt" name="sdt" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20" value="<%= f.sdt || '' %>" <%- attrs('sdt') %>>
+      <span class="field-error" id="sdt-err" data-error-for="sdt"><%= e.sdt || '' %></span>
+    </div>
+    <div class="field field-full">
+      <label for="donvi">Tên công ty, trường hoặc đơn vị</label>
+      <input id="donvi" name="donvi" autocomplete="organization" maxlength="120" value="<%= f.donvi || '' %>">
+    </div>
+    <div class="field">
+      <label for="loai">Loại đồng phục <span class="req" aria-hidden="true">*</span></label>
+      <select id="loai" name="loai" required <%- attrs('loai') %>>
+        <option value="">Chọn một loại</option>
+        <% quoteOptions.loai.forEach(o => { %><option<% if (f.loai === o) { %> selected<% } %>><%= o %></option><% }) %>
+      </select>
+      <span class="field-error" id="loai-err" data-error-for="loai"><%= e.loai || '' %></span>
+    </div>
+    <div class="field">
+      <label for="soluong">Số lượng dự kiến <span class="req" aria-hidden="true">*</span></label>
+      <select id="soluong" name="soluong" required <%- attrs('soluong') %>>
+        <option value="">Chọn khoảng</option>
+        <% quoteOptions.soluong.forEach(o => { %><option<% if (f.soluong === o) { %> selected<% } %>><%= o %></option><% }) %>
+      </select>
+      <span class="field-error" id="soluong-err" data-error-for="soluong"><%= e.soluong || '' %></span>
+    </div>
+    <% if (f.mau) { %>
+    <div class="field field-full">
+      <label for="mau">Mẫu bạn quan tâm</label>
+      <input id="mau" name="mau" maxlength="120" value="<%= f.mau %>">
+    </div>
+    <% } %>
+    <div class="field field-full">
+      <label for="ghichu">Mô tả thêm</label>
+      <textarea id="ghichu" name="ghichu" maxlength="1000" aria-describedby="ghichu-hint"><%= f.ghichu || '' %></textarea>
+      <span class="hint" id="ghichu-hint">Màu sắc, chất liệu mong muốn, ngày cần nhận hàng…</span>
+    </div>
+    <div class="hp" aria-hidden="true">
+      <label for="website">Để trống ô này</label>
+      <input id="website" name="website" tabindex="-1" autocomplete="off">
+    </div>
+  </div>
+  <div class="form-foot">
+    <p class="form-note">Thông tin chỉ dùng để liên hệ báo giá cho bạn.</p>
+    <button class="btn btn-dark" type="submit" data-submit>Gửi yêu cầu báo giá</button>
+  </div>
+</form>
+
+<div class="form-card sent-card" data-quote-sent hidden tabindex="-1">
+  <span class="sent-icon" aria-hidden="true"><svg><use href="#i-check"/></svg></span>
+  <h3>Đã nhận yêu cầu <span data-sent-code></span></h3>
+  <p>Bước cuối: gửi nội dung này qua Zalo để nhân viên báo giá cho bạn nhanh nhất. Bấm nút bên dưới, nội dung sẽ được chép sẵn, bạn chỉ cần dán vào Zalo và gửi.</p>
+  <pre class="zalo-text" data-zalo-text></pre>
+  <div class="sent-actions">
+    <a class="btn btn-zalo" href="<%= site.zalo.link %>" target="_blank" rel="noopener" data-open-zalo><svg aria-hidden="true"><use href="#i-chat"/></svg>Chép nội dung và mở Zalo</a>
+    <button class="btn btn-line" type="button" data-copy><svg aria-hidden="true"><use href="#i-copy"/></svg>Chỉ chép nội dung</button>
+  </div>
+  <p class="form-note" role="status" data-copy-status></p>
+</div>

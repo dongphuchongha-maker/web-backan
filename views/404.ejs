@@ -1,0 +1,19 @@
+<%- include('partials/head') %>
+<main id="noi-dung">
+  <section class="section">
+    <div class="wrap narrow center">
+      <% if (typeof serverError !== 'undefined' && serverError) { %>
+      <h1>Có lỗi xảy ra</h1>
+      <p class="page-lead">Máy chủ đang gặp sự cố. Bạn thử tải lại trang sau ít phút, hoặc gọi <a href="tel:<%= site.hotline.tel %>"><%= site.hotline.display %></a> để được hỗ trợ ngay.</p>
+      <% } else { %>
+      <h1>Không tìm thấy trang này</h1>
+      <p class="page-lead">Đường dẫn có thể đã đổi hoặc gõ nhầm. Bạn có thể xem các mẫu đồng phục hoặc quay về trang chủ.</p>
+      <% } %>
+      <div class="hero-actions center-row">
+        <a class="btn btn-dark" href="/san-pham">Xem mẫu đồng phục</a>
+        <a class="btn btn-line" href="/">Về trang chủ</a>
+      </div>
+    </div>
+  </section>
+</main>
+<%- include('partials/footer') %>

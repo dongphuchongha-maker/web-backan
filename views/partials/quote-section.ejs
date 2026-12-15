@@ -1,0 +1,16 @@
+<section class="quote on-cham" id="bao-gia" aria-labelledby="bg-title">
+  <div class="wrap quote-grid">
+    <div class="quote-intro">
+      <h2 id="bg-title">Nhận báo giá cho đơn đồng phục của bạn</h2>
+      <p>Cho chúng tôi biết loại đồng phục và số lượng dự kiến. Nhân viên sẽ liên hệ qua Zalo để tư vấn và gửi báo giá chi tiết.</p>
+      <ul class="contact-lines">
+        <li><a href="<%= site.zalo.link %>" target="_blank" rel="noopener"><span class="ic"><svg aria-hidden="true"><use href="#i-chat"/></svg></span><span><strong>Zalo <%= site.zalo.display %></strong><small>Nhắn tin, gửi ảnh mẫu bạn thích</small></span></a></li>
+        <li><a href="tel:<%= site.hotline.tel %>"><span class="ic"><svg aria-hidden="true"><use href="#i-phone"/></svg></span><span><strong>Hotline <%= site.hotline.display %></strong><small>CSKH <%= site.cskh.display %>, từ <%= site.hours %></small></span></a></li>
+        <li><a href="mailto:<%= site.email %>"><span class="ic"><svg aria-hidden="true"><use href="#i-mail"/></svg></span><span><strong><%= site.email %></strong><small>Gửi file logo, hồ sơ thầu</small></span></a></li>
+      </ul>
+    </div>
+    <div>
+      <%- include('quote-form', { form: (typeof form !== 'undefined' ? form : {}), errors: {}, formError: '' }) %>
+    </div>
+  </div>
+</section>

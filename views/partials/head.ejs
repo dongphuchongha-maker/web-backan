@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><%= meta.title || site.name %></title>
+<% if (meta.description) { %><meta name="description" content="<%= meta.description %>"><% } %>
+<% if (meta.noindex) { %><meta name="robots" content="noindex, nofollow"><% } %>
+<link rel="canonical" href="<%= canonical %>">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="<%= site.name %>">
+<meta property="og:title" content="<%= meta.title || site.name %>">
+<% if (meta.description) { %><meta property="og:description" content="<%= meta.description %>"><% } %>
+<meta property="og:url" content="<%= canonical %>">
+<meta property="og:image" content="<%= meta.image %>">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14224A">
+<link rel="icon" type="image/png" sizes="64x64" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css?v=<%= v %>">
+<script src="/js/site.js?v=<%= v %>" defer></script>
+<script type="application/ld+json"><%- JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: site.name,
+  url: site.url,
+  logo: site.url + '/img/apple-touch-icon.png',
+  email: site.email,
+  telephone: '+84' + site.hotline.tel.slice(1),
+  contactPoint: [{ '@type': 'ContactPoint', telephone: '+84' + site.hotline.tel.slice(1), contactType: 'sales', availableLanguage: 'vi' }],
+  department: site.stores.map(s => ({
+    '@type': 'ClothingStore',
+    name: site.name + ' ' + s.city,
+    address: { '@type': 'PostalAddress', streetAddress: s.address, addressRegion: s.region, addressCountry: 'VN' },
+    telephone: '+84' + site.hotline.tel.slice(1),
+    openingHours: site.hoursSchema,
+  })),
+}).replace(/</g, '\\u003c') %></script>
+</head>
+<body>
+<%- include('icons') %>
+<a class="skip-link" href="#noi-dung">Bỏ qua, tới nội dung chính</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>Cửa hàng tại Hà Nội, TP. Hồ Chí Minh và Thái Nguyên</span>
+    <span class="topbar-links"><a href="mailto:<%= site.email %>"><%= site.email %></a><a href="tel:<%= site.cskh.tel %>">CSKH <%= site.cskh.display %></a></span>
+  </div>
+</div>
+
+<%
+  const nav = [
+    { href: '/san-pham', label: 'Sản phẩm' },
+    { href: '/gioi-thieu', label: 'Về chúng tôi' },
+    { href: '/ho-tro', label: 'Hỗ trợ' },
+    { href: '/lien-he', label: 'Cửa hàng' },
+  ];
+%>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="<%= site.name %>, về trang chủ">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name"><%= site.name %><small><%= site.tagline %></small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-chinh" aria-label="Mở menu"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
+    <nav class="main-nav" id="menu-chinh" aria-label="Menu chính">
+      <ul>
+        <% nav.forEach(n => { const active = currentPath === n.href || currentPath.startsWith(n.href + '/'); %>
+        <li><a href="<%= n.href %>"<% if (active) { %> aria-current="page"<% } %>><%= n.label %></a></li>
+        <% }) %>
+        <li class="nav-phone"><a href="tel:<%= site.hotline.tel %>"><svg aria-hidden="true"><use href="#i-phone"/></svg><%= site.hotline.display %></a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-dark header-cta" href="/bao-gia">Nhận báo giá</a>
+  </div>
+</header>

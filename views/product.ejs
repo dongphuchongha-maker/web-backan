@@ -1,0 +1,40 @@
+<%- include('partials/head') %>
+<main id="noi-dung">
+  <section class="section product-page">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="/san-pham/<%= cat.slug %>"><%= cat.name %></a><span aria-hidden="true">/</span><span aria-current="page"><%= product.name %></span></nav>
+      <div class="pd-grid">
+        <div class="pd-photo"><img src="<%= img(product.image, 1000, 1250) %>" alt="<%= product.alt %>" width="1000" height="1250" fetchpriority="high"></div>
+        <div class="pd-info">
+          <a class="pd-cat" href="/san-pham/<%= cat.slug %>"><%= cat.name %></a>
+          <h1><%= product.name %></h1>
+          <p class="page-lead"><%= product.desc %>.</p>
+          <dl class="pd-specs">
+            <div><dt>Chất liệu gợi ý</dt><dd><%= product.materials %></dd></div>
+            <div><dt>Màu sắc</dt><dd>Theo bảng màu vải hoặc theo màu nhận diện của đơn vị</dd></div>
+            <div><dt>Logo</dt><dd>Thêu vi tính, in chuyển nhiệt hoặc in lụa</dd></div>
+            <div><dt>Size</dt><dd>Đủ size nam, nữ, trẻ em; nhận may theo số đo</dd></div>
+            <div><dt>Giá</dt><dd>Báo giá theo chất liệu và số lượng</dd></div>
+          </dl>
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="/bao-gia?loai=<%= encodeURIComponent(cat.name) %>&amp;mau=<%= encodeURIComponent(product.name) %>">Nhận báo giá mẫu này</a>
+            <a class="btn btn-line" href="<%= site.zalo.link %>" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>Hỏi qua Zalo</a>
+          </div>
+          <p class="pd-note">Ảnh minh họa. Nhân viên sẽ gửi ảnh mẫu thật và mẫu vải khi tư vấn.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <% if (related.length) { %>
+  <section class="section section-tint" aria-labelledby="lq-title">
+    <div class="wrap">
+      <div class="section-head"><div class="lede"><h2 id="lq-title">Mẫu cùng ngành</h2></div><a class="btn btn-line" href="/san-pham/<%= cat.slug %>">Xem tất cả</a></div>
+      <ul class="products">
+        <% related.forEach(p => { %><%- include('partials/product-card', { p, cat, showCat: false }) %><% }) %>
+      </ul>
+    </div>
+  </section>
+  <% } %>
+</main>
+<%- include('partials/footer') %>

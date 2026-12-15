@@ -1,0 +1,43 @@
+<footer class="site-footer on-cham">
+  <div class="wrap footer-grid">
+    <div class="footer-about">
+      <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span><span class="brand-name"><%= site.name %><small><%= site.tagline %></small></span></a>
+      <p>Tư vấn, thiết kế và may đồng phục cho doanh nghiệp, trường học, nhà máy, nhà hàng và cơ sở y tế.</p>
+    </div>
+    <div>
+      <h2>Sản phẩm</h2>
+      <ul>
+        <% categories.forEach(c => { %><li><a href="/san-pham/<%= c.slug %>"><%= c.name %></a></li><% }) %>
+      </ul>
+    </div>
+    <div>
+      <h2>Hỗ trợ</h2>
+      <ul>
+        <li><a href="/ho-tro#quy-trinh">Quy trình đặt hàng</a></li>
+        <li><a href="/ho-tro#chon-size">Chọn size</a></li>
+        <li><a href="/ho-tro#thanh-toan">Thanh toán, vận chuyển</a></li>
+        <li><a href="/ho-tro#bao-hanh">Bảo hành</a></li>
+        <li><a href="/gioi-thieu">Về chúng tôi</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Liên hệ</h2>
+      <ul>
+        <li><a href="tel:<%= site.hotline.tel %>">Hotline, Zalo <%= site.hotline.display %></a></li>
+        <li><a href="tel:<%= site.cskh.tel %>">CSKH <%= site.cskh.display %></a></li>
+        <li><a href="mailto:<%= site.email %>"><%= site.email %></a></li>
+        <li>Giờ làm việc <%= site.hours %></li>
+        <li><a href="/lien-he">Địa chỉ 3 cửa hàng</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom"><span>© <%= year %> <%= site.name %></span><span><%= site.domain %></span></div>
+</footer>
+
+<nav class="action-bar" aria-label="Liên hệ nhanh">
+  <a class="btn btn-line" href="tel:<%= site.hotline.tel %>"><svg aria-hidden="true"><use href="#i-phone"/></svg>Gọi</a>
+  <a class="btn btn-zalo" href="<%= site.zalo.link %>" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>Zalo</a>
+  <a class="btn btn-dark" href="/bao-gia">Báo giá</a>
+</nav>
+</body>
+</html>

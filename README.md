@@ -1,0 +1,146 @@
+# Website Đồng phục Bắc Kạn
+
+Website giới thiệu, danh mục đồng phục và nhận yêu cầu báo giá qua Zalo.
+Viết bằng Node.js (Express + EJS), không cần cơ sở dữ liệu.
+
+## Chạy thử trên máy
+
+Cần Node.js 18.18 trở lên.
+
+```powershell
+npm install
+npm start
+```
+
+Mở http://localhost:3000. Kiểm tra nhanh toàn bộ trang và form:
+
+```powershell
+npm run check
+```
+
+## Các trang
+
+| Đường dẫn | Nội dung |
+|---|---|
+| `/` | Trang chủ |
+| `/san-pham` | Tất cả mẫu, chia theo 4 ngành |
+| `/san-pham/<ngành>` | Trang ngành (công sở, học sinh, bảo hộ, nhà hàng – y tế) |
+| `/san-pham/<ngành>/<mẫu>` | Trang chi tiết từng mẫu |
+| `/gioi-thieu` | Về chúng tôi |
+| `/ho-tro` | Quy trình, size, thanh toán, bảo hành, bảo quản |
+| `/lien-he` | 3 cửa hàng và thông tin liên hệ |
+| `/bao-gia` | Form nhận báo giá |
+| `/quan-tri` | Xem các yêu cầu báo giá (cần đăng nhập) |
+| `/sitemap.xml`, `/robots.txt` | Cho Google |
+
+## Sửa nội dung
+
+- **Thông tin công ty** (hotline, Zalo, email, giờ làm việc, địa chỉ cửa hàng): `src/site.js`
+- **Ngành và mẫu đồng phục** (tên, mô tả, chất liệu, ảnh): `src/catalog.js`
+- **Chữ trên các trang**: thư mục `views/`
+- **Màu sắc, kiểu chữ**: `public/css/site.css` (các biến ở đầu file)
+
+### Thay ảnh tạm bằng ảnh thật
+
+Ảnh hiện tại lấy tạm từ Unsplash (miễn phí, được phép dùng thương mại).
+Để dùng ảnh của bạn:
+
+1. Chép ảnh vào `public/img/`, ví dụ `public/img/ao-polo-xanh.jpg`. Nên dùng ảnh dọc tỉ lệ 4:5, rộng khoảng 1000px, dung lượng dưới 300 KB.
+2. Trong `src/catalog.js`, đổi `image: '1720514496268-...'` thành `image: '/img/ao-polo-xanh.jpg'`.
+3. Sửa `alt` cho đúng nội dung ảnh, giúp Google và người khiếm thị hiểu ảnh.
+
+Ảnh ở trang chủ và trang giới thiệu nằm trong `views/home.ejs` và `views/about.ejs`. Tìm `img('...')` và đổi theo cách trên.
+
+Khi đã thay hết ảnh Unsplash, có thể xóa `https://images.unsplash.com` trong phần `img-src` của `server.js`.
+
+## Form báo giá và Zalo
+
+Zalo không cho website tự gửi tin nhắn vào số cá nhân. Website làm như sau:
+
+1. Khách điền form. Máy chủ kiểm tra dữ liệu, lưu lại, tạo **mã yêu cầu** (ví dụ `BG4K2QF3A`).
+2. Màn hình hiện nội dung đã soạn sẵn và nút **"Chép nội dung và mở Zalo"**. Nút này mở chat với 0968 947 251, khách chỉ cần dán và gửi.
+3. Nếu khách không gửi qua Zalo, bạn vẫn xem được yêu cầu ở `/quan-tri` và gọi lại cho khách.
+
+Muốn nhận thông báo tự động qua Zalo thì phải có Zalo Official Account đã xác thực doanh nghiệp. Đây là phần nâng cấp sau.
+
+Form có chặn spam: giới hạn 8 lần gửi mỗi 15 phút cho mỗi người, và có ô bẫy ẩn để lọc bot.
+
+## Trang quản trị
+
+Đặt hai biến môi trường `ADMIN_USER` và `ADMIN_PASSWORD`. Sau đó vào `/quan-tri` và đăng nhập bằng hai giá trị này.
+Tại đây bạn xem danh sách yêu cầu, bấm gọi hoặc nhắn Zalo cho khách, và tải file CSV để mở bằng Excel.
+Nếu không đặt hai biến này, trang quản trị sẽ tắt.
+
+Yêu cầu báo giá được lưu trong file `yeu-cau-bao-gia.jsonl`, nằm ở thư mục `STORAGE_DIR` (mặc định là `storage/`). **Nên tải CSV định kỳ để lưu dự phòng.**
+
+## Đưa lên GitHub
+
+1. Vào https://github.com/new, tạo repository tên `dongphuc-backan` và chọn **Private**.
+2. Trong thư mục dự án, chạy lần lượt các lệnh sau (thay `TEN-TAI-KHOAN` bằng tên GitHub của bạn):
+
+```powershell
+git add .
+```
+
+```powershell
+git commit -m "Website Đồng phục Bắc Kạn"
+```
+
+```powershell
+git remote add origin https://github.com/TEN-TAI-KHOAN/dongphuc-backan.git
+```
+
+```powershell
+git push -u origin main
+```
+
+## Deploy lên Hostinger
+
+Cần gói hosting có hỗ trợ **Node.js**, ví dụ Business hoặc Cloud. Gói Premium và Single không chạy được Node.js.
+
+1. Vào **hPanel**, thêm website mới, chọn loại **Node.js app** (Hostinger có thể đặt tên mục hơi khác).
+2. Chọn **Import from GitHub**, cấp quyền cho Hostinger, rồi chọn repository `dongphuc-backan`, nhánh `main`.
+3. Cấu hình build:
+   - Framework: **Express** (hoặc "Other")
+   - Node version: **20** hoặc **22**
+   - Entry file: `server.js`
+   - Build command: `npm install`
+   - Start command: `npm start`
+4. Thêm **Environment variables**:
+   - `NODE_ENV` = `production`
+   - `SITE_URL` = `https://dongphuctaibackan.id.vn`
+   - `ADMIN_USER` = tên đăng nhập bạn chọn
+   - `ADMIN_PASSWORD` = một mật khẩu mạnh
+   - `STORAGE_DIR` = một thư mục nằm ngoài thư mục code, nếu Hostinger cho phép. Như vậy dữ liệu báo giá không mất khi deploy lại.
+5. Bấm **Deploy**. Sau đó gắn tên miền `dongphuctaibackan.id.vn` vào website và bật **SSL** (miễn phí).
+6. Từ lần sau, mỗi lần bạn `git push`, Hostinger sẽ deploy lại (nếu bật tự động deploy). Nếu không, bấm Redeploy trong hPanel.
+
+Sau khi chạy, mở `https://dongphuctaibackan.id.vn/healthz`. Nếu thấy chữ `ok` là máy chủ đang chạy.
+
+### Gửi website cho Google
+
+Vào https://search.google.com/search-console, thêm tên miền, rồi gửi sitemap `https://dongphuctaibackan.id.vn/sitemap.xml`.
+
+## Cấu trúc thư mục
+
+```
+server.js            Máy chủ Express, các đường dẫn
+src/site.js          Thông tin công ty
+src/catalog.js       Ngành và mẫu đồng phục
+src/leads.js         Kiểm tra và lưu yêu cầu báo giá
+views/               Giao diện các trang (EJS)
+public/css/site.css  Toàn bộ kiểu dáng
+public/js/site.js    Menu điện thoại, form báo giá, chép sang Zalo
+public/img/          Logo, favicon, ảnh của bạn
+scripts/check.js     Kiểm tra tự động
+design/DESIGN.md     Nguyên tắc thiết kế
+```
+
+## Nội dung cần bạn xác nhận
+
+Các nội dung sau được viết dựa trên trang tham khảo và kiến thức chung về ngành may. Bạn nên rà lại cho đúng thực tế:
+
+- Chất liệu gợi ý của từng mẫu (`src/catalog.js`).
+- Phần size, thanh toán, bảo hành ở `/ho-tro`.
+- Câu "Đủ size nam, nữ, trẻ em; nhận may theo số đo" ở trang chi tiết mẫu (`views/product.ejs`).
+- Logo đang dùng là file `logo hồng hà new.png`.

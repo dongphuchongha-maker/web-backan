@@ -1,0 +1,20 @@
+<%- include('partials/head') %>
+<main id="noi-dung">
+  <section class="quote quote-page on-cham">
+    <div class="wrap narrow">
+      <div class="form-card sent-card" data-sent-static>
+        <span class="sent-icon" aria-hidden="true"><svg><use href="#i-check"/></svg></span>
+        <h1 class="sent-title">Đã nhận yêu cầu<% if (record.ma) { %> <%= record.ma %><% } %></h1>
+        <p>Bước cuối: gửi nội dung này qua Zalo để nhân viên báo giá cho bạn nhanh nhất. Bấm nút bên dưới, nội dung sẽ được chép sẵn, bạn chỉ cần dán vào Zalo và gửi.</p>
+        <pre class="zalo-text" data-zalo-text><%= zaloText %></pre>
+        <div class="sent-actions">
+          <a class="btn btn-zalo" href="<%= site.zalo.link %>" target="_blank" rel="noopener" data-open-zalo><svg aria-hidden="true"><use href="#i-chat"/></svg>Chép nội dung và mở Zalo</a>
+          <button class="btn btn-line" type="button" data-copy><svg aria-hidden="true"><use href="#i-copy"/></svg>Chỉ chép nội dung</button>
+        </div>
+        <p class="form-note" role="status" data-copy-status></p>
+        <p><a href="/">Về trang chủ</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+<%- include('partials/footer') %>

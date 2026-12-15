@@ -1,0 +1,33 @@
+<%- include('partials/head') %>
+<main id="noi-dung">
+  <section class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><span aria-current="page">Sản phẩm</span></nav>
+      <h1>Mẫu đồng phục</h1>
+      <p class="page-lead">Các mẫu dưới đây là gợi ý ban đầu. Mỗi mẫu đổi được màu vải, kiểu cổ, kiểu tay và vị trí thêu in logo theo yêu cầu của đơn vị bạn.</p>
+      <nav class="chips" aria-label="Chọn ngành">
+        <% categories.forEach(c => { %><a class="chip" href="#<%= c.slug %>"><%= c.name %></a><% }) %>
+      </nav>
+    </div>
+  </section>
+
+  <% categories.forEach((c, i) => { %>
+  <section class="section<%= i % 2 ? ' section-tint' : '' %>" id="<%= c.slug %>" aria-labelledby="t-<%= c.slug %>">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="lede">
+          <h2 id="t-<%= c.slug %>"><%= c.title %></h2>
+          <p><%= c.intro %></p>
+        </div>
+        <a class="btn btn-line" href="/san-pham/<%= c.slug %>">Xem trang <%= c.name.toLowerCase() %></a>
+      </div>
+      <ul class="products">
+        <% c.products.slice(0, 4).forEach(p => { %><%- include('partials/product-card', { p, cat: c, showCat: false }) %><% }) %>
+      </ul>
+    </div>
+  </section>
+  <% }) %>
+
+  <%- include('partials/quote-section') %>
+</main>
+<%- include('partials/footer') %>

@@ -1,0 +1,8 @@
+<li class="product">
+  <a href="/san-pham/<%= cat.slug %>/<%= p.slug %>">
+    <div class="product-img"><img src="<%= img(p.image, 600, 750) %>" alt="<%= p.alt %>" width="600" height="750" loading="lazy" decoding="async"></div>
+    <% if (typeof showCat !== 'undefined' && showCat) { %><div class="product-cat"><%= cat.name %></div><% } %>
+    <h3><%= p.name %></h3>
+    <p><%= p.desc %></p>
+  </a>
+</li>
