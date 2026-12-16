@@ -3,7 +3,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
-const { quoteOptions, site } = require('./site');
+const { quoteOptions, chatOptions, site } = require('./site');
 
 const STORAGE_DIR = path.resolve(process.env.STORAGE_DIR || path.join(__dirname, '..', 'storage'));
 const LEADS_FILE = path.join(STORAGE_DIR, 'yeu-cau-bao-gia.jsonl');
@@ -45,6 +45,36 @@ function validate(body) {
   return { data, errors };
 }
 
+/** Chuẩn hoá số điện thoại Việt Nam; trả '' nếu sai. */
+function chuanSdt(v) {
+  const digits = String(v || '').replace(/[\s.\-()]/g, '').replace(/^\+?84/, '0');
+  return /^0\d{9,10}$/.test(digits) ? digits : '';
+}
+
+/**
+ * Kiểm tra dữ liệu từ khung chat: chỉ bắt buộc số điện thoại.
+ */
+function validateChat(body) {
+  const data = {
+    nguon: 'Khung chat',
+    ten: clean(body.ten, 80),
+    sdt: clean(body.sdt, 20),
+    loai: clean(body.loai, 60),
+    soluong: clean(body.soluong, 40),
+    ghichu: clean(body.tinnhan, 1000),
+    mau: clean(body.tieude, 150),
+    trang: clean(body.trang, 200),
+  };
+  const errors = {};
+  const sdt = chuanSdt(data.sdt);
+  if (!sdt) errors.sdt = 'Số điện thoại chưa đúng. Nhập 10 số, ví dụ 0968 947 251.';
+  else data.sdt = sdt;
+  if (!chatOptions.loai.includes(data.loai)) data.loai = '';
+  if (!chatOptions.soluong.includes(data.soluong)) data.soluong = '';
+  if (!/^\/(?!\/)[\w\-\/%.?=&]*$/.test(data.trang)) data.trang = '';
+  return { data, errors };
+}
+
 /** Nội dung tin nhắn để khách dán vào Zalo. */
 function zaloText(d) {
   const lines = [
@@ -83,7 +113,7 @@ function list() {
 }
 
 function toCsv(rows) {
-  const cols = ['ma', 'thoiGian', 'ten', 'sdt', 'donvi', 'loai', 'soluong', 'mau', 'ghichu'];
+  const cols = ['ma', 'thoiGian', 'nguon', 'ten', 'sdt', 'donvi', 'loai', 'soluong', 'mau', 'ghichu', 'trang'];
   const esc = (v) => {
     let s = String(v ?? '');
     if (/^[=+\-@]/.test(s)) s = "'" + s; // chặn công thức khi mở bằng Excel
@@ -92,4 +122,4 @@ function toCsv(rows) {
   return '﻿' + [cols.join(','), ...rows.map((r) => cols.map((c) => esc(r[c])).join(','))].join('\r\n');
 }
 
-module.exports = { validate, save, list, toCsv, zaloText, STORAGE_DIR };
+module.exports = { validate, validateChat, chuanSdt, save, list, toCsv, zaloText, STORAGE_DIR };

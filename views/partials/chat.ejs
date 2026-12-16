@@ -1,0 +1,33 @@
+<%# Khung chat tư vấn: kịch bản hỏi loại áo, số lượng, rồi xin SĐT Zalo. Khách gửi SĐT thì website gửi mail về chủ shop. Chạy bằng public/js/chat.js; không có JavaScript thì ẩn. %>
+<div class="chat" data-chat hidden
+  data-loai="<%= JSON.stringify(chatOptions.loai) %>"
+  data-soluong="<%= JSON.stringify(chatOptions.soluong) %>"
+  data-zalo="<%= site.zalo.link %>" data-zalo-display="<%= site.zalo.display %>" data-hours="<%= site.hours %>">
+  <p class="chat-teaser" data-chat-teaser hidden>
+    <button type="button" class="chat-teaser-text" data-chat-open>Cho em xin SĐT Zalo, em gửi mẫu kèm bảng giá để anh/chị tham khảo nhé ạ.</button>
+    <button type="button" class="chat-teaser-x" data-chat-teaser-close aria-label="Ẩn lời nhắn">×</button>
+  </p>
+  <button type="button" class="chat-launcher" data-chat-open aria-expanded="false" aria-controls="khung-chat">
+    <svg aria-hidden="true"><use href="#i-chat"/></svg><span class="chat-launcher-label">Tư vấn</span><span class="chat-dot" aria-hidden="true"></span>
+  </button>
+  <section class="chat-panel" id="khung-chat" role="dialog" aria-modal="false" aria-labelledby="khung-chat-ten" data-chat-panel hidden>
+    <header class="chat-head">
+      <span class="chat-avatar" aria-hidden="true"><span class="brand-mark"></span></span>
+      <div class="chat-who">
+        <strong id="khung-chat-ten">Tư vấn <%= site.name %></strong>
+        <small><span class="chat-dot" aria-hidden="true"></span>Trả lời qua Zalo · <%= site.hours %></small>
+      </div>
+      <button type="button" class="chat-close" data-chat-close aria-label="Đóng khung chat">×</button>
+    </header>
+    <div class="chat-log" data-chat-log role="log" aria-live="polite" aria-relevant="additions"></div>
+    <div class="chat-chips" data-chat-chips></div>
+    <form class="chat-input" data-chat-form novalidate>
+      <label class="visually-hidden" for="chat-nhap">Tin nhắn</label>
+      <input id="chat-nhap" name="nhap" type="text" autocomplete="off" maxlength="500" placeholder="Nhập tin nhắn…" data-chat-input>
+      <input class="visually-hidden" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit" class="chat-send" aria-label="Gửi"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </form>
+    <p class="chat-foot">Hoặc nhắn thẳng <a href="<%= site.zalo.link %>" target="_blank" rel="noopener">Zalo <%= site.zalo.display %></a></p>
+  </section>
+</div>
+<script src="/js/chat.js?v=<%= v %>" defer></script>

@@ -22,12 +22,12 @@
       <tbody>
       <% rows.forEach(r => { %>
         <tr>
-          <td><%= r.ma %></td>
+          <td><%= r.ma %><br><small><%= r.nguon || 'Form báo giá' %></small></td>
           <td><%= new Date(r.thoiGian).toLocaleString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh' }) %></td>
-          <td><strong><%= r.ten %></strong><% if (r.donvi) { %><br><%= r.donvi %><% } %></td>
+          <td><strong><%= r.ten || '(chưa cho tên)' %></strong><% if (r.donvi) { %><br><%= r.donvi %><% } %></td>
           <td><a href="tel:<%= r.sdt %>"><%= r.sdt %></a><br><a href="https://zalo.me/<%= r.sdt %>" target="_blank" rel="noopener">Nhắn Zalo</a></td>
           <td><%= r.loai %><br><%= r.soluong %><% if (r.mau) { %><br>Mẫu: <%= r.mau %><% } %></td>
-          <td class="note"><%= r.ghichu %></td>
+          <td class="note"><%= r.ghichu %><% if (r.trang) { %><br><small>Trang: <a href="<%= r.trang %>"><%= r.trang %></a></small><% } %></td>
         </tr>
       <% }) %>
       </tbody>

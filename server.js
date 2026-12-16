@@ -7,10 +7,11 @@ const helmet = require('helmet');
 const compression = require('compression');
 const { rateLimit } = require('express-rate-limit');
 
-const { site, img, quoteOptions } = require('./src/site');
+const { site, img, quoteOptions, chatOptions } = require('./src/site');
 const { categories, bySlug, featured, tieuBieu } = require('./src/catalog');
 const mau = require('./src/mau');
 const leads = require('./src/leads');
+const mail = require('./src/mail');
 const posts = require('./src/posts');
 const pkg = require('./package.json');
 
@@ -60,6 +61,7 @@ app.use((req, res, next) => {
   res.locals.img = img;
   res.locals.categories = categories;
   res.locals.quoteOptions = quoteOptions;
+  res.locals.chatOptions = chatOptions;
   res.locals.v = pkg.version;
   res.locals.year = new Date().getFullYear();
   res.locals.currentPath = req.path;
@@ -228,6 +230,7 @@ function handleQuote(body) {
   const { data, errors } = leads.validate(body);
   if (Object.keys(errors).length) return { data, errors };
   const record = leads.save(data);
+  mail.baoKhachMoi(record);
   return { record, zaloText: leads.zaloText(record) };
 }
 
@@ -260,6 +263,27 @@ app.post('/api/bao-gia', quoteLimiter, (req, res) => {
   if (result.spam) return res.json({ ok: true, ma: '', zaloText: '' });
   if (result.errors) return res.status(422).json({ ok: false, errors: result.errors });
   res.json({ ok: true, ma: result.record.ma, zaloText: result.zaloText });
+});
+
+// ---------- Khung chat: khách để lại SĐT ----------
+const chatLimiter = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  limit: 6,
+  standardHeaders: 'draft-7',
+  legacyHeaders: false,
+  handler(req, res) {
+    res.status(429).json({ ok: false, message: 'Bạn đã gửi nhiều lần trong thời gian ngắn. Hãy nhắn Zalo ' + site.zalo.display + ' nhé.' });
+  },
+});
+
+app.post('/api/chat', chatLimiter, (req, res) => {
+  const body = req.body || {};
+  if (body.website) return res.json({ ok: true, ma: '' }); // ô bẫy bot
+  const { data, errors } = leads.validateChat(body);
+  if (Object.keys(errors).length) return res.status(422).json({ ok: false, errors });
+  const record = leads.save(data);
+  mail.baoKhachMoi(record);
+  res.json({ ok: true, ma: record.ma });
 });
 
 // ---------- Quản trị: xem yêu cầu báo giá ----------

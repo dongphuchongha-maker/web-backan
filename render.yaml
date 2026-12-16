@@ -20,6 +20,11 @@ services:
       # Mã xác minh Google Search Console, dán vào giữa hai dấu ngoặc kép
       - key: GOOGLE_SITE_VERIFICATION
         value: ""
+      # Gửi mail khi khách để lại SĐT (README, mục Khung chat). Điền trên Render > Environment.
+      - key: MAIL_WEBHOOK_URL
+        sync: false
+      - key: MAIL_WEBHOOK_SECRET
+        sync: false
       - key: ADMIN_USER
         value: quantri
       - key: ADMIN_PASSWORD

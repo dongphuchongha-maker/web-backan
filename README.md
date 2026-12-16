@@ -108,6 +108,33 @@ Muốn nhận thông báo tự động qua Zalo thì phải có Zalo Official Ac
 
 Form có chặn spam: giới hạn 8 lần gửi mỗi 15 phút cho mỗi người, và có ô bẫy ẩn để lọc bot.
 
+## Khung chat tư vấn và mail báo khách mới
+
+Góc dưới bên phải mọi trang có nút **Tư vấn**. Khung chat chạy theo kịch bản có sẵn, không dùng AI và không tốn phí:
+
+1. Hỏi khách cần may loại nào và khoảng bao nhiêu áo. Khách bấm nút chọn nhanh hoặc tự gõ.
+2. Xin số điện thoại Zalo. Khách gõ số vào bất kỳ lúc nào cũng được nhận.
+3. Website lưu yêu cầu (xem ở `/quan-tri`, cột nguồn ghi "Khung chat") và **gửi mail về Gmail của bạn**. Mail có số điện thoại, nút nhắn Zalo, loại áo, số lượng, lời khách nhắn và trang khách đang xem.
+
+Form báo giá cũng gửi mail như vậy. Bản Render miễn phí xoá file lưu trữ mỗi khi khởi động lại, nên **mail là bản lưu chắc chắn nhất**.
+
+Câu chữ và nút chọn nằm trong `public/js/chat.js` và `chatOptions` trong `src/site.js`.
+
+### Cài gửi mail bằng Google Apps Script (làm một lần)
+
+Mail được gửi bằng chính Gmail của bạn, về chính hộp thư đó. Không cần ghi địa chỉ mail vào website.
+
+1. Mở `rieng-tu/apps-script-gui-mail.gs` (chỉ có trên máy này, đã có sẵn mã bí mật). Nếu mất file này, dùng `scripts/apps-script-gui-mail.gs` và tự đặt một mã bí mật dài.
+2. Vào https://script.google.com bằng Gmail muốn nhận thông báo. Bấm **Dự án mới**, xoá mã có sẵn, dán toàn bộ file vào, bấm Lưu.
+3. Chọn hàm `thuGuiMail` ở thanh trên, bấm **Chạy**, cho phép quyền gửi mail. Hộp thư sẽ nhận mail thử.
+4. Bấm **Triển khai** > **Tùy chọn triển khai mới** > biểu tượng bánh răng > **Ứng dụng web**. Chọn *Thực thi với tư cách: Tôi* và *Người có quyền truy cập: Bất kỳ ai*. Bấm Triển khai, chép **URL ứng dụng web** (kết thúc bằng `/exec`).
+5. Trên Render: dịch vụ `dongphuc-backan` > **Environment** > thêm 2 biến rồi lưu:
+   - `MAIL_WEBHOOK_URL`: URL vừa chép
+   - `MAIL_WEBHOOK_SECRET`: mã trong `rieng-tu/MA-BI-MAT-RENDER.txt`
+6. Render tự khởi động lại. Vào website, để lại một số điện thoại thử trong khung chat, mail sẽ tới sau vài giây.
+
+Nếu sửa mã Apps Script, phải **Triển khai > Quản lý triển khai > sửa > Phiên bản mới** thì mới có hiệu lực. Gmail thường cho gửi khoảng 100 mail mỗi ngày bằng cách này. Không gửi được mail thì yêu cầu vẫn được lưu, và lỗi ghi trong Logs của Render (dòng bắt đầu bằng `[mail]`).
+
 ## Trang quản trị
 
 Đặt hai biến môi trường `ADMIN_USER` và `ADMIN_PASSWORD`. Sau đó vào `/quan-tri` và đăng nhập bằng hai giá trị này.

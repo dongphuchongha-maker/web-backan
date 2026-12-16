@@ -4,6 +4,7 @@
  * Chạy: npm run check
  */
 const fs = require('node:fs');
+const http = require('node:http');
 const os = require('node:os');
 const path = require('node:path');
 
@@ -79,8 +80,28 @@ function checkPostFiles() {
   if (!files.length) ok(true, 'chưa có bài nào');
 }
 
+// Máy nhận mail giả, thay cho Google Apps Script khi kiểm tra
+const mailNhan = [];
+const fakeMail = http.createServer((req, res) => {
+  let b = '';
+  req.on('data', (c) => { b += c; });
+  req.on('end', () => {
+    const j = JSON.parse(b);
+    mailNhan.push(j);
+    res.setHeader('Content-Type', 'application/json');
+    res.end(JSON.stringify(j.ma === 'ma-kiem-tra' ? { ok: true } : { ok: false, loi: 'sai ma' }));
+  });
+});
+const doiMail = async (cond) => {
+  for (let i = 0; i < 40 && !mailNhan.some(cond); i++) await new Promise((r) => setTimeout(r, 50));
+  return mailNhan.find(cond);
+};
+
 const server = app.listen(0, async () => {
   const base = `http://127.0.0.1:${server.address().port}`;
+  await new Promise((r) => fakeMail.listen(0, '127.0.0.1', r));
+  process.env.MAIL_WEBHOOK_URL = `http://127.0.0.1:${fakeMail.address().port}/exec`;
+  process.env.MAIL_WEBHOOK_SECRET = 'ma-kiem-tra';
   try {
     console.log('Trang:');
     const pages = ['/', '/san-pham', '/gioi-thieu', '/ho-tro', '/lien-he', '/bao-gia', '/bao-gia?loai=B%E1%BA%A3o%20h%E1%BB%99%20lao%20%C4%91%E1%BB%99ng&mau=Th%E1%BB%AD', '/robots.txt', '/sitemap.xml', '/healthz'];
@@ -132,12 +153,41 @@ const server = app.listen(0, async () => {
     const spam = await fetch(base + '/api/bao-gia', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ website: 'http://spam', ten: 'Bot', sdt: '0900000000', loai: 'Khác', soluong: 'Dưới 50 bộ' }) });
     ok((await spam.json()).ok, 'bot điền ô bẫy → trả ok nhưng không lưu');
 
+    const mailForm = await doiMail((m) => m.noiDung.includes('Nguyễn Văn Kiểm'));
+    ok(mailForm && mailForm.tieuDe.includes('0968 947 251') && mailForm.noiDung.includes('Màu cam'), 'gửi form báo giá → có mail báo về chủ shop');
+
+    console.log('Khung chat:');
+    const home = await (await fetch(base + '/')).text();
+    ok(home.includes('data-chat') && home.includes('/js/chat.js'), 'mọi trang có khung chat');
+    ok((await fetch(base + '/js/chat.js')).status === 200, '/js/chat.js → 200');
+    const cBad = await fetch(base + '/api/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ sdt: '12345' }) });
+    ok(cBad.status === 422 && (await cBad.json()).errors.sdt, 'SĐT sai → 422');
+    const cGood = await fetch(base + '/api/chat', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ sdt: '0987.654.321', loai: 'Áo khoác', soluong: '50 – 200 bộ', tinnhan: 'Cần màu đen, in logo sau lưng', trang: '/mau-dong-phuc/dong-phuc-ao-khoac', tieude: 'Áo khoác gió đen phối đỏ', website: '' }),
+    });
+    const cGoodJ = await cGood.json();
+    ok(cGood.ok && cGoodJ.ok && cGoodJ.ma, 'SĐT đúng → lưu, trả mã');
+    const mailChat = await doiMail((m) => m.noiDung.includes(cGoodJ.ma));
+    ok(mailChat && mailChat.ma === 'ma-kiem-tra' && mailChat.tieuDe.includes('0987 654 321') && mailChat.tieuDe.includes('Áo khoác')
+      && mailChat.noiDung.includes('zalo.me/0987654321') && mailChat.noiDung.includes('in logo sau lưng') && mailChat.noiDung.includes('/mau-dong-phuc/dong-phuc-ao-khoac'),
+      'có mail kèm SĐT, loại áo, lời nhắn, trang khách đang xem');
+    const truoc = mailNhan.length;
+    const cSpam = await fetch(base + '/api/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ sdt: '0900000000', website: 'x' }) });
+    await new Promise((r) => setTimeout(r, 300));
+    ok((await cSpam.json()).ok && mailNhan.length === truoc, 'bot điền ô bẫy → không lưu, không gửi mail');
+    process.env.MAIL_WEBHOOK_SECRET = 'sai';
+    let tuChoi = false;
+    try { await require('../src/mail').send('x', 'y'); } catch { tuChoi = true; }
+    process.env.MAIL_WEBHOOK_SECRET = 'ma-kiem-tra';
+    ok(tuChoi, 'sai mã bí mật → Apps Script từ chối, website ghi lỗi');
+
     console.log('Quản trị:');
     ok((await fetch(base + '/quan-tri')).status === 401, 'chưa đăng nhập → 401');
     const auth = { Authorization: 'Basic ' + Buffer.from('kiemtra:matkhau-kiemtra').toString('base64') };
     const adm = await fetch(base + '/quan-tri', { headers: auth });
     const admHtml = await adm.text();
-    ok(adm.status === 200 && admHtml.includes('Nguyễn Văn Kiểm') && admHtml.includes('Trần Thị Form') && !admHtml.includes('>Bot<'), 'đăng nhập → thấy 2 yêu cầu thật, không có bot');
+    ok(adm.status === 200 && admHtml.includes('Nguyễn Văn Kiểm') && admHtml.includes('Trần Thị Form') && admHtml.includes('Khung chat') && admHtml.includes('0987654321') && !admHtml.includes('>Bot<'), 'đăng nhập → thấy yêu cầu từ form và khung chat, không có bot');
     const csv = await fetch(base + '/quan-tri/bao-gia.csv', { headers: auth });
     ok(csv.status === 200 && (await csv.text()).includes('Nguyễn Văn Kiểm'), 'tải CSV');
 
@@ -150,6 +200,7 @@ const server = app.listen(0, async () => {
     console.error(e);
   } finally {
     server.close();
+    fakeMail.close();
     fs.rmSync(process.env.STORAGE_DIR, { recursive: true, force: true });
     console.log(failed ? `\n${failed} mục KHÔNG đạt` : '\nTất cả đều đạt');
     process.exit(failed ? 1 : 0);

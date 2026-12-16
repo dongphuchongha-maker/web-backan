@@ -6,3 +6,6 @@ storage/
 *.log
 .DS_Store
 Thumbs.db
+
+# Mã bí mật gửi mail, chỉ nằm trên máy này
+rieng-tu/

@@ -58,4 +58,10 @@ const quoteOptions = {
   soluong: ['Dưới 50 bộ', '50 – 200 bộ', '200 – 500 bộ', 'Trên 500 bộ'],
 };
 
-module.exports = { site, img, quoteOptions };
+/** Lựa chọn nhanh trong khung chat tư vấn (góc dưới bên phải mọi trang). */
+const chatOptions = {
+  loai: ['Áo polo', 'Áo phông', 'Sơ mi', 'Áo khoác', 'Áo lớp, học sinh', 'Bảo hộ lao động', 'Nhà hàng, khách sạn', 'Spa, y tế', 'Loại khác'],
+  soluong: [...quoteOptions.soluong, 'Chưa biết'],
+};
+
+module.exports = { site, img, quoteOptions, chatOptions };
