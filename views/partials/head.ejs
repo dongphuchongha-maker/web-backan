@@ -13,7 +13,7 @@
 <meta property="og:title" content="<%= meta.title || site.name %>">
 <% if (meta.description) { %><meta property="og:description" content="<%= meta.description %>"><% } %>
 <meta property="og:url" content="<%= canonical %>">
-<meta property="og:image" content="<%= meta.image %>">
+<meta property="og:image" content="<%= meta.image && meta.image.startsWith('/') ? site.url + meta.image : meta.image %>">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#14224A">
 <link rel="icon" type="image/png" sizes="64x64" href="/img/favicon.png">

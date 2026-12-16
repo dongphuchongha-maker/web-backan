@@ -1,13 +1,14 @@
 {
   "name": "dongphuc-backan",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Website Đồng phục Bắc Kạn: giới thiệu, danh mục đồng phục và nhận yêu cầu báo giá",
   "main": "server.js",
   "private": true,
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js",
-    "check": "node scripts/check.js"
+    "check": "node scripts/check.js",
+    "anh": "node scripts/them-anh.js"
   },
   "engines": {
     "node": ">=18.18"

@@ -16,6 +16,19 @@ const { bySlug } = require('./catalog');
 
 const POSTS_DIR = path.join(__dirname, '..', 'content', 'tin-tuc');
 const FILE_RE = /^(\d{4}-\d{2}-\d{2})-([a-z0-9]+(?:-[a-z0-9]+)*)\.md$/;
+const KHO_JSON = path.join(__dirname, '..', 'content', 'kho-anh.json');
+
+/** Kích thước ảnh trong kho ảnh tự chụp (content/kho-anh.json), theo đường dẫn. */
+let khoCache = null;
+function khoAnh() {
+  if (khoCache && process.env.NODE_ENV === 'production') return khoCache;
+  const map = new Map();
+  try {
+    for (const a of JSON.parse(fs.readFileSync(KHO_JSON, 'utf8')).anh || []) map.set(a.anh, a);
+  } catch { /* chưa có kho ảnh */ }
+  khoCache = map;
+  return map;
+}
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -49,7 +62,10 @@ const md = new Marked({
       const src = safeImg(href);
       if (!src) return '';
       const cap = title ? `<figcaption>${esc(title)}</figcaption>` : '';
-      return `<figure><img src="${esc(src)}" alt="${esc(text)}" loading="lazy" decoding="async">${cap}</figure>`;
+      const k = khoAnh().get(src);
+      const size = k ? ` width="${k.rong}" height="${k.cao}"` : '';
+      const doc = k && k.cao > k.rong ? ' class="doc"' : '';
+      return `<figure${doc}><img src="${esc(src)}" alt="${esc(text)}"${size} loading="lazy" decoding="async">${cap}</figure>`;
     },
     // Tiêu đề trong bài bắt đầu từ cấp 2, vì tiêu đề bài đã là cấp 1.
     heading({ tokens, depth }) {
@@ -161,4 +177,4 @@ function formatDate(iso) {
   return `${Number(d)}/${Number(m)}/${y}`;
 }
 
-module.exports = { published, bySlugPublished, formatDate, parseFrontMatter, POSTS_DIR, FILE_RE };
+module.exports = { khoAnh, KHO_JSON, published, bySlugPublished, formatDate, parseFrontMatter, POSTS_DIR, FILE_RE };

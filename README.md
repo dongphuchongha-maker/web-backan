@@ -53,6 +53,26 @@ Viết trên GitHub: vào thư mục `content/tin-tuc`, bấm **Add file > Creat
 
 **AI viết bài hằng ngày:** một tác vụ hẹn giờ của Claude Code đọc `content/chu-de.md`, viết bài theo hướng dẫn trên và gửi lên GitHub thành yêu cầu duyệt (Pull Request). Bạn đọc rồi bấm **Merge** để đăng, hoặc **Close** để bỏ. Thêm, bớt chủ đề trong `content/chu-de.md`.
 
+### Kho ảnh tự chụp cho bài viết
+
+AI viết bài lấy ảnh bìa và ảnh trong bài từ kho ảnh `public/img/kho/`, danh sách nằm ở `content/kho-anh.json`.
+
+Thêm ảnh mới (chỉ chạy trên máy Windows):
+
+1. Xếp ảnh vào các thư mục con, **mỗi mẫu một thư mục, tên thư mục là mô tả mẫu**, ví dụ `ÁO BẾP\áo bếp đỏ phối đen cộc tay`.
+2. Chạy lệnh:
+
+   ```powershell
+   npm run anh -- "C:\Users\ADMIN\Downloads\TỔNG HỢP CÁC LOẠI ĐỒNG PHỤC TỰ CHỤP" --bo-qua "khoác aha,l&t,grap,kangaroo,kfc,mixue,tp bank,vib,vinanphone,điện máy xanh,wisecom,antan,vitatree"
+   ```
+
+   - Mỗi mẫu lấy tối đa 4 ảnh (đổi bằng `--toi-da 6`). Ảnh được xoay đúng chiều, thu nhỏ còn cạnh dài 1600 px và xóa thông tin GPS trong ảnh.
+   - Thư mục `feedback` luôn bị bỏ qua. `--bo-qua` bỏ thêm các thư mục có tên chứa những chữ đó (ở đây là áo in logo thương hiệu lớn hoặc tên khách hàng).
+   - Ảnh đã có trong kho thì không thêm lại, nên chạy lại nhiều lần vẫn an toàn.
+3. Chạy `npm run check`, rồi commit và push để đưa ảnh lên GitHub.
+
+Bỏ một ảnh khỏi kho: xóa file ảnh trong `public/img/kho/` và xóa mục tương ứng trong `content/kho-anh.json`.
+
 ### Thay ảnh tạm bằng ảnh thật
 
 Ảnh hiện tại lấy tạm từ Unsplash (miễn phí, được phép dùng thương mại).

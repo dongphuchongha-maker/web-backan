@@ -22,6 +22,15 @@ function ok(cond, msg) {
 }
 
 /** Kiểm tra từng file bài viết theo content/HUONG-DAN-VIET-BAI.md */
+function checkKhoAnh() {
+  if (!fs.existsSync(posts.KHO_JSON)) return;
+  console.log('Kho ảnh:');
+  let list;
+  try { list = JSON.parse(fs.readFileSync(posts.KHO_JSON, 'utf8')).anh; } catch (e) { return ok(false, 'content/kho-anh.json không đọc được: ' + e.message); }
+  const bad = list.filter((a) => !a.anh || !a.anh.startsWith('/img/kho/') || !fs.existsSync(path.join(__dirname, '..', 'public', a.anh)) || !a.mo_ta || !bySlug.get(a.nganh) || !(a.rong > 0 && a.cao > 0));
+  ok(!bad.length, `${list.length} ảnh đều có file, mô tả, ngành và kích thước` + (bad.length ? ': lỗi ' + bad.slice(0, 5).map((a) => a.anh).join(', ') : ''));
+}
+
 function checkPostFiles() {
   console.log('File bài viết:');
   const dir = posts.POSTS_DIR;
@@ -91,6 +100,7 @@ const server = app.listen(0, async () => {
     const sm = await (await fetch(base + '/sitemap.xml')).text();
     ok(pub.every((x) => sm.includes('/tin-tuc/' + x.slug)), 'sitemap có đủ bài viết');
     ok((await fetch(base + '/tin-tuc/khong-co-bai-nay')).status === 404, 'bài không tồn tại → 404');
+    checkKhoAnh();
     checkPostFiles();
 
     const nf = await fetch(base + '/khong-co');

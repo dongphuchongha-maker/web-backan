@@ -508,3 +508,8 @@ p { margin: 0 0 var(--sp-2); max-width: var(--measure); text-wrap: pretty; }
   .article-body th, .article-body td { min-width: 8.5rem; }
   .article-cta { padding: var(--sp-3); }
 }
+
+/* Kho ảnh tự chụp (v2.3): phần lớn là ảnh dọc có người mẫu */
+.article-cover img, .post-card-img img { object-position: 50% 22%; }
+.article-body figure img { height: auto; }
+.article-body figure.doc { max-width: 26rem; margin-inline: auto; }

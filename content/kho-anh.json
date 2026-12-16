@@ -1,0 +1,3229 @@
+{
+  "ghi_chu": "Kho ảnh tự chụp của xưởng. Tạo bằng: npm run anh -- \"<thư mục ảnh>\". Dùng trong bài: anh: <đường dẫn>, anh_mo_ta: <mo_ta>.",
+  "anh": [
+    {
+      "anh": "/img/kho/bao-ho/ao-bao-ho-lao-dong-xanh-ya-phoi-xam-1.jpg",
+      "mo_ta": "Áo bảo hộ lao động xanh YA phối xám",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1054,
+      "cao": 1600,
+      "ma": "f32e77e3471e9e5a"
+    },
+    {
+      "anh": "/img/kho/bao-ho/ao-bao-ho-lao-dong-xanh-ya-phoi-xam-2.jpg",
+      "mo_ta": "Áo bảo hộ lao động xanh YA phối xám",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1179,
+      "cao": 1253,
+      "ma": "4da8bb78e70d0d91"
+    },
+    {
+      "anh": "/img/kho/bao-ho/ao-bao-ho-lao-dong-xanh-ya-phoi-xam-3.jpg",
+      "mo_ta": "Áo bảo hộ lao động xanh YA phối xám",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1109,
+      "cao": 1481,
+      "ma": "8dd116479a543c76"
+    },
+    {
+      "anh": "/img/kho/bao-ho/ao-bao-ho-lao-dong-xanh-ya-phoi-xam-4.jpg",
+      "mo_ta": "Áo bảo hộ lao động xanh YA phối xám",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1095,
+      "cao": 1570,
+      "ma": "29150ba84c5a3755"
+    },
+    {
+      "anh": "/img/kho/bao-ho/bao-ho-1.jpg",
+      "mo_ta": "Đồng phục bảo hộ",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1054,
+      "cao": 1600,
+      "ma": "90e3e0d501ca4433"
+    },
+    {
+      "anh": "/img/kho/bao-ho/bao-ho-2.jpg",
+      "mo_ta": "Đồng phục bảo hộ",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1117,
+      "cao": 1332,
+      "ma": "86c0d44b8819e24b"
+    },
+    {
+      "anh": "/img/kho/bao-ho/bao-ho-3.jpg",
+      "mo_ta": "Đồng phục bảo hộ",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1095,
+      "cao": 1570,
+      "ma": "6c97c0f6155abb3c"
+    },
+    {
+      "anh": "/img/kho/bao-ho/bao-ho-4.jpg",
+      "mo_ta": "Đồng phục bảo hộ",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1109,
+      "cao": 1481,
+      "ma": "a501be53ae926346"
+    },
+    {
+      "anh": "/img/kho/bao-ho/bo-bao-ho-lao-dong-mau-xam-phoi-vang-quan-co-2-tui-1.jpg",
+      "mo_ta": "Bộ bảo hộ lao động màu xám phối vàng, quần có 2 túi hộp",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1131,
+      "cao": 1494,
+      "ma": "6888385ff202f599"
+    },
+    {
+      "anh": "/img/kho/bao-ho/bo-bao-ho-lao-dong-mau-xam-phoi-vang-quan-co-2-tui-2.jpg",
+      "mo_ta": "Bộ bảo hộ lao động màu xám phối vàng, quần có 2 túi hộp",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1108,
+      "cao": 1487,
+      "ma": "7514d8b094edeadd"
+    },
+    {
+      "anh": "/img/kho/bao-ho/bo-bao-ho-lao-dong-mau-xam-phoi-vang-quan-co-2-tui-3.jpg",
+      "mo_ta": "Bộ bảo hộ lao động màu xám phối vàng, quần có 2 túi hộp",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1179,
+      "cao": 1465,
+      "ma": "d6fc3166704f55c1"
+    },
+    {
+      "anh": "/img/kho/bao-ho/bo-bao-ho-lao-dong-mau-xam-phoi-vang-quan-co-2-tui-4.jpg",
+      "mo_ta": "Bộ bảo hộ lao động màu xám phối vàng, quần có 2 túi hộp",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1103,
+      "cao": 1475,
+      "ma": "34392a858662a0ac"
+    },
+    {
+      "anh": "/img/kho/bao-ho/dong-phuc-bao-ho-xanh-doan-phoi-ghi-xam-1.jpg",
+      "mo_ta": "Đồng phục bảo hộ xanh đoàn phối ghi xám",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1027,
+      "cao": 754,
+      "ma": "a24048ccd7721e05"
+    },
+    {
+      "anh": "/img/kho/bao-ho/dong-phuc-bao-ho-xanh-doan-phoi-ghi-xam-2.jpg",
+      "mo_ta": "Đồng phục bảo hộ xanh đoàn phối ghi xám",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1068,
+      "cao": 1339,
+      "ma": "66da0e49b2d88476"
+    },
+    {
+      "anh": "/img/kho/bao-ho/dong-phuc-bao-ho-xanh-doan-phoi-ghi-xam-3.jpg",
+      "mo_ta": "Đồng phục bảo hộ xanh đoàn phối ghi xám",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1125,
+      "cao": 1394,
+      "ma": "62e70eca39b8db38"
+    },
+    {
+      "anh": "/img/kho/bao-ho/dong-phuc-bao-ho-xanh-doan-phoi-ghi-xam-4.jpg",
+      "mo_ta": "Đồng phục bảo hộ xanh đoàn phối ghi xám",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1053,
+      "cao": 1534,
+      "ma": "8263cfd61204c2eb"
+    },
+    {
+      "anh": "/img/kho/bao-ho/dong-phuc-gile-bao-ho-xanh-den-1.jpg",
+      "mo_ta": "Đồng phục gile bảo hộ xanh đen",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1030,
+      "cao": 1271,
+      "ma": "576e099208e5f68d"
+    },
+    {
+      "anh": "/img/kho/bao-ho/dong-phuc-gile-bao-ho-xanh-den-2.jpg",
+      "mo_ta": "Đồng phục gile bảo hộ xanh đen",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1090,
+      "cao": 1545,
+      "ma": "a66fc28c64a66aaf"
+    },
+    {
+      "anh": "/img/kho/bao-ho/dong-phuc-gile-bao-ho-xanh-den-3.jpg",
+      "mo_ta": "Đồng phục gile bảo hộ xanh đen",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1098,
+      "cao": 1319,
+      "ma": "ef2b4b3eb9162199"
+    },
+    {
+      "anh": "/img/kho/bao-ho/dong-phuc-gile-bao-ho-xanh-den-4.jpg",
+      "mo_ta": "Đồng phục gile bảo hộ xanh đen",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1108,
+      "cao": 1407,
+      "ma": "13a8c7051bdda045"
+    },
+    {
+      "anh": "/img/kho/bao-ho/dong-phuc-gile-bao-ho-xanh-doan-1.jpg",
+      "mo_ta": "Đồng phục gile bảo hộ xanh đoàn",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1179,
+      "cao": 1567,
+      "ma": "68f8bfe9c9ad6d8b"
+    },
+    {
+      "anh": "/img/kho/bao-ho/dong-phuc-gile-bao-ho-xanh-doan-2.jpg",
+      "mo_ta": "Đồng phục gile bảo hộ xanh đoàn",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1056,
+      "cao": 956,
+      "ma": "080a73473d5c650a"
+    },
+    {
+      "anh": "/img/kho/bao-ho/dong-phuc-gile-bao-ho-xanh-doan-3.jpg",
+      "mo_ta": "Đồng phục gile bảo hộ xanh đoàn",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1098,
+      "cao": 968,
+      "ma": "9ec7f83cb5dffc4a"
+    },
+    {
+      "anh": "/img/kho/bao-ho/dong-phuc-gile-bao-ho-xanh-doan-4.jpg",
+      "mo_ta": "Đồng phục gile bảo hộ xanh đoàn",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1179,
+      "cao": 1215,
+      "ma": "20c11461920871fc"
+    },
+    {
+      "anh": "/img/kho/bao-ho/dong-phuc-gile-luoi-bao-ho-mau-long-chuot-1.jpg",
+      "mo_ta": "Đồng phục gile lưới bảo hộ màu lông chuột",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1117,
+      "cao": 1456,
+      "ma": "0c989d13bdc35aea"
+    },
+    {
+      "anh": "/img/kho/bao-ho/dong-phuc-gile-luoi-bao-ho-mau-long-chuot-2.jpg",
+      "mo_ta": "Đồng phục gile lưới bảo hộ màu lông chuột",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1117,
+      "cao": 1332,
+      "ma": "0f0c0f4fa3d40dc9"
+    },
+    {
+      "anh": "/img/kho/bao-ho/dong-phuc-gile-luoi-bao-ho-mau-long-chuot-3.jpg",
+      "mo_ta": "Đồng phục gile lưới bảo hộ màu lông chuột",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1085,
+      "cao": 1428,
+      "ma": "a3999b8b2b7cb0ff"
+    },
+    {
+      "anh": "/img/kho/bao-ho/dong-phuc-gile-luoi-bao-ho-mau-long-chuot-4.jpg",
+      "mo_ta": "Đồng phục gile lưới bảo hộ màu lông chuột",
+      "nganh": "bao-ho-lao-dong",
+      "rong": 1124,
+      "cao": 1431,
+      "ma": "9be6a7ac6b53b2ff"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-bo-chay-khong-co-1.jpg",
+      "mo_ta": "Áo bò cháy không cổ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 980,
+      "cao": 1307,
+      "ma": "360782b7d34ce56b"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-bo-chay-khong-co-2.jpg",
+      "mo_ta": "Áo bò cháy không cổ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1048,
+      "cao": 1393,
+      "ma": "e4cad720f51ba3ba"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-bo-chay-khong-co-3.jpg",
+      "mo_ta": "Áo bò cháy không cổ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1070,
+      "cao": 1427,
+      "ma": "e31e6d2a7f166945"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-bo-chay-khong-co-4.jpg",
+      "mo_ta": "Áo bò cháy không cổ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1044,
+      "cao": 1434,
+      "ma": "252898c764644243"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-cotton-100-oversize-tay-lo-dang-rong-mau-do-do-1.jpg",
+      "mo_ta": "Áo cotton 100% oversize tay lỡ dáng rộng màu đỏ đô phối màu be và né màu be",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1060,
+      "cao": 1430,
+      "ma": "84046ae6b0af2a4c"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-cotton-100-oversize-tay-lo-dang-rong-mau-do-do-2.jpg",
+      "mo_ta": "Áo cotton 100% oversize tay lỡ dáng rộng màu đỏ đô phối màu be và né màu be",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1027,
+      "cao": 1334,
+      "ma": "0d86af95123457fd"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-cotton-100-oversize-tay-lo-dang-rong-mau-do-do-3.jpg",
+      "mo_ta": "Áo cotton 100% oversize tay lỡ dáng rộng màu đỏ đô phối màu be và né màu be",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1092,
+      "cao": 1298,
+      "ma": "8c68685558046430"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-cotton-100-oversize-tay-lo-dang-rong-mau-do-do-4.jpg",
+      "mo_ta": "Áo cotton 100% oversize tay lỡ dáng rộng màu đỏ đô phối màu be và né màu be",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1125,
+      "cao": 1082,
+      "ma": "a20d4cf684cc3b0f"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-khoac-gio-do-phoi-den-va-trang-1.jpg",
+      "mo_ta": "Áo khoác gió đỏ phối đen và trắng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1179,
+      "cao": 1564,
+      "ma": "0745ee9377c0c77a"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-khoac-gio-do-phoi-den-va-trang-2.jpg",
+      "mo_ta": "Áo khoác gió đỏ phối đen và trắng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1179,
+      "cao": 1544,
+      "ma": "7c6b9de681e379f8"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-khoac-gio-do-phoi-den-va-trang-3.jpg",
+      "mo_ta": "Áo khoác gió đỏ phối đen và trắng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1103,
+      "cao": 1547,
+      "ma": "41c2eeb4ee83aa98"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-khoac-gio-do-phoi-den-va-trang-4.jpg",
+      "mo_ta": "Áo khoác gió đỏ phối đen và trắng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1099,
+      "cao": 1484,
+      "ma": "f6021e6c26ffb6c1"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-khong-co-vai-cotton-mau-vang-1.jpg",
+      "mo_ta": "Áo không cổ vải cotton màu vàng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1077,
+      "cao": 1189,
+      "ma": "728eaf809f38789f"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-khong-co-vai-cotton-mau-vang-2.jpg",
+      "mo_ta": "Áo không cổ vải cotton màu vàng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1071,
+      "cao": 1069,
+      "ma": "ddb28d8cb6cdc2bd"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-khong-co-vai-cotton-mau-vang-3.jpg",
+      "mo_ta": "Áo không cổ vải cotton màu vàng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1056,
+      "cao": 1157,
+      "ma": "cd8061223baf3441"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-khong-co-vai-cotton-mau-vang-4.jpg",
+      "mo_ta": "Áo không cổ vải cotton màu vàng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1068,
+      "cao": 1046,
+      "ma": "9d9d13bf6d483b6a"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-khong-co-vai-cotton-tc-mau-den-1.jpg",
+      "mo_ta": "Áo không cổ vải cotton TC màu đen",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1044,
+      "cao": 1106,
+      "ma": "1b36f7bf92964219"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-khong-co-vai-cotton-tc-mau-den-2.jpg",
+      "mo_ta": "Áo không cổ vải cotton TC màu đen",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1075,
+      "cao": 1225,
+      "ma": "8a57778c15c0b8e9"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-khong-co-vai-cotton-tc-mau-den-3.jpg",
+      "mo_ta": "Áo không cổ vải cotton TC màu đen",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1060,
+      "cao": 1178,
+      "ma": "6a30a8ccc6b3a652"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-khong-co-vai-cotton-tc-mau-den-4.jpg",
+      "mo_ta": "Áo không cổ vải cotton TC màu đen",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1049,
+      "cao": 1147,
+      "ma": "47728f6bfef0cf29"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-khong-co-vai-poly-vang-ao-croptop-1.jpg",
+      "mo_ta": "Áo không cổ vải poly vàng. Áo Croptop",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1059,
+      "cao": 1600,
+      "ma": "223eaaeca832be4e"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-khong-co-vai-poly-vang-ao-croptop-2.jpg",
+      "mo_ta": "Áo không cổ vải poly vàng. Áo Croptop",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1339,
+      "cao": 1600,
+      "ma": "e2a8c14049669cbb"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-khong-co-vai-poly-vang-ao-croptop-3.jpg",
+      "mo_ta": "Áo không cổ vải poly vàng. Áo Croptop",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1177,
+      "cao": 1600,
+      "ma": "0483d877565b2cc6"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-khong-co-vai-poly-vang-ao-croptop-4.jpg",
+      "mo_ta": "Áo không cổ vải poly vàng. Áo Croptop",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1567,
+      "cao": 1600,
+      "ma": "9f957d6218e5025f"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-kieu-bong-chay-vien-xam-ghi-1.jpg",
+      "mo_ta": "Áo kiểu bóng chày viền xám ghi",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1015,
+      "cao": 1583,
+      "ma": "094b99a3cb1e1ed8"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-kieu-bong-chay-vien-xam-ghi-2.jpg",
+      "mo_ta": "Áo kiểu bóng chày viền xám ghi",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1056,
+      "cao": 1589,
+      "ma": "1eda883263384c21"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-kieu-bong-chay-vien-xam-ghi-3.jpg",
+      "mo_ta": "Áo kiểu bóng chày viền xám ghi",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1039,
+      "cao": 1394,
+      "ma": "f670b2f118273b16"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-kieu-bong-chay-vien-xam-ghi-4.jpg",
+      "mo_ta": "Áo kiểu bóng chày viền xám ghi",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1049,
+      "cao": 1591,
+      "ma": "bc9fa8754bac9e88"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-ko-co-cotton-mau-cam-1.jpg",
+      "mo_ta": "Áo không cổ cotton màu cam",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1084,
+      "cao": 1459,
+      "ma": "da50b1e84112ef7f"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-ko-co-cotton-mau-cam-2.jpg",
+      "mo_ta": "Áo không cổ cotton màu cam",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1046,
+      "cao": 1544,
+      "ma": "9fb6869aa485cdf1"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-ko-co-cotton-mau-cam-3.jpg",
+      "mo_ta": "Áo không cổ cotton màu cam",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1055,
+      "cao": 1462,
+      "ma": "1f677fa765bb53c4"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-ko-co-cotton-mau-cam-4.jpg",
+      "mo_ta": "Áo không cổ cotton màu cam",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1050,
+      "cao": 1446,
+      "ma": "3e79277ba0dabfa0"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-ko-co-poly-vang-phoi-tim-than-1.jpg",
+      "mo_ta": "Áo không cổ poly vàng phối tím than",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1087,
+      "cao": 1162,
+      "ma": "32847dfa51c1ab60"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-ko-co-poly-vang-phoi-tim-than-2.jpg",
+      "mo_ta": "Áo không cổ poly vàng phối tím than",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1043,
+      "cao": 1355,
+      "ma": "020afa7b359b9664"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-ko-co-poly-vang-phoi-tim-than-3.jpg",
+      "mo_ta": "Áo không cổ poly vàng phối tím than",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1027,
+      "cao": 1109,
+      "ma": "155e36c1e99fb313"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-ko-co-poly-vang-phoi-tim-than-4.jpg",
+      "mo_ta": "Áo không cổ poly vàng phối tím than",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1200,
+      "cao": 1600,
+      "ma": "c75816b6c9b79447"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-phong-den-free-size-1.jpg",
+      "mo_ta": "Áo phông đen free size",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 948,
+      "cao": 1337,
+      "ma": "91da3adbd6301cd5"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-phong-den-free-size-2.jpg",
+      "mo_ta": "Áo phông đen free size",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 997,
+      "cao": 1322,
+      "ma": "d7d554c5e022253d"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-phong-den-free-size-3.jpg",
+      "mo_ta": "Áo phông đen free size",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 872,
+      "cao": 1299,
+      "ma": "76a51b2c961a4a10"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-phong-den-free-size-4.jpg",
+      "mo_ta": "Áo phông đen free size",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 992,
+      "cao": 1331,
+      "ma": "5985c883bda594d1"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-phong-den-freesize-1.jpg",
+      "mo_ta": "Áo phông đen freesize",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1107,
+      "cao": 1516,
+      "ma": "7bb77995cae5b1b9"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-phong-den-freesize-2.jpg",
+      "mo_ta": "Áo phông đen freesize",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1091,
+      "cao": 1586,
+      "ma": "892b64cc98bb00d0"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-phong-den-freesize-3.jpg",
+      "mo_ta": "Áo phông đen freesize",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1179,
+      "cao": 1451,
+      "ma": "7c5ac01686b407bd"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-phong-den-freesize-4.jpg",
+      "mo_ta": "Áo phông đen freesize",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1179,
+      "cao": 1456,
+      "ma": "77beb15a97fb9c12"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-phong-ko-co-do-do-1.jpg",
+      "mo_ta": "Áo phông không cổ đỏ đô",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1055,
+      "cao": 1310,
+      "ma": "0fa9fb39f7b851c4"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-phong-ko-co-do-do-2.jpg",
+      "mo_ta": "Áo phông không cổ đỏ đô",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1074,
+      "cao": 1204,
+      "ma": "5c91f428880b211e"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-phong-ko-co-do-do-3.jpg",
+      "mo_ta": "Áo phông không cổ đỏ đô",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1125,
+      "cao": 1510,
+      "ma": "1f4430ec71d675ad"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-phong-ko-co-do-do-4.jpg",
+      "mo_ta": "Áo phông không cổ đỏ đô",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1084,
+      "cao": 1343,
+      "ma": "dd4c3ba72c3b898e"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-phong-xanh-doan-freesize-1.jpg",
+      "mo_ta": "Áo phông xanh đoàn freesize",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1106,
+      "cao": 852,
+      "ma": "4deb4e181929a045"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-phong-xanh-doan-freesize-2.jpg",
+      "mo_ta": "Áo phông xanh đoàn freesize",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1084,
+      "cao": 856,
+      "ma": "8f6e3df00e4b455b"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-phong-xanh-doan-freesize-3.jpg",
+      "mo_ta": "Áo phông xanh đoàn freesize",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1157,
+      "cao": 854,
+      "ma": "4b887f986532234c"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-phong-xanh-doan-freesize-4.jpg",
+      "mo_ta": "Áo phông xanh đoàn freesize",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1179,
+      "cao": 1443,
+      "ma": "50b9e093c1383681"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-polo-1.jpg",
+      "mo_ta": "Áo polo",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1179,
+      "cao": 1196,
+      "ma": "03c35b9b0302c54b"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-polo-2.jpg",
+      "mo_ta": "Áo polo",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1078,
+      "cao": 1535,
+      "ma": "5d55ca805a86788b"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-polo-3.jpg",
+      "mo_ta": "Áo polo",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1184,
+      "cao": 1600,
+      "ma": "c3b83bc8335fc063"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-polo-4.jpg",
+      "mo_ta": "Áo polo",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1097,
+      "cao": 1344,
+      "ma": "a916f7e6001ae493"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-poly-khong-co-mau-be-1.jpg",
+      "mo_ta": "Áo poly không cổ màu be",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1059,
+      "cao": 1592,
+      "ma": "f731a7f348ef916b"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-poly-khong-co-mau-be-2.jpg",
+      "mo_ta": "Áo poly không cổ màu be",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1125,
+      "cao": 1440,
+      "ma": "3c86c6a8fe48716c"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-poly-khong-co-mau-be-3.jpg",
+      "mo_ta": "Áo poly không cổ màu be",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1090,
+      "cao": 1097,
+      "ma": "cfcd01c61dbf3f16"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-poly-khong-co-mau-be-4.jpg",
+      "mo_ta": "Áo poly không cổ màu be",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1097,
+      "cao": 1192,
+      "ma": "42756488a05af3d1"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-poly-khong-co-mau-be-ao-so-mi-coc-tay-co-tau-ma-1.jpg",
+      "mo_ta": "Áo poly không cổ màu be, áo sơ mi cộc tay cổ tàu màu be",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1075,
+      "cao": 1415,
+      "ma": "9eda9041b4990037"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-poly-khong-co-mau-be-ao-so-mi-coc-tay-co-tau-ma-2.jpg",
+      "mo_ta": "Áo poly không cổ màu be, áo sơ mi cộc tay cổ tàu màu be",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1084,
+      "cao": 1400,
+      "ma": "58b8944c232bc1a1"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-poly-khong-co-mau-be-ao-so-mi-coc-tay-co-tau-ma-3.jpg",
+      "mo_ta": "Áo poly không cổ màu be, áo sơ mi cộc tay cổ tàu màu be",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1046,
+      "cao": 1400,
+      "ma": "8ad42018f4c1370b"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-poly-khong-co-mau-be-ao-so-mi-coc-tay-co-tau-ma-4.jpg",
+      "mo_ta": "Áo poly không cổ màu be, áo sơ mi cộc tay cổ tàu màu be",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1069,
+      "cao": 1408,
+      "ma": "9c08f048b6de9787"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-poly-trang-khong-co-1.jpg",
+      "mo_ta": "Áo poly trắng không cổ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1040,
+      "cao": 1285,
+      "ma": "2af793f8e468964b"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-poly-trang-khong-co-2.jpg",
+      "mo_ta": "Áo poly trắng không cổ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1071,
+      "cao": 1203,
+      "ma": "862d043fb30b3121"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-poly-trang-khong-co-3.jpg",
+      "mo_ta": "Áo poly trắng không cổ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1069,
+      "cao": 1280,
+      "ma": "eb4731433c3eb002"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-poly-trang-khong-co-4.jpg",
+      "mo_ta": "Áo poly trắng không cổ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1093,
+      "cao": 1061,
+      "ma": "54056c98d102be4c"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-poly-trang-khong-co-dang-rong-tay-lo-1.jpg",
+      "mo_ta": "Áo poly trắng không cổ dáng rộng tay lỡ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1179,
+      "cao": 1451,
+      "ma": "1bb3aeb6763c217a"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-poly-trang-khong-co-dang-rong-tay-lo-2.jpg",
+      "mo_ta": "Áo poly trắng không cổ dáng rộng tay lỡ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1179,
+      "cao": 1318,
+      "ma": "c2477742bc6df21a"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-poly-trang-khong-co-dang-rong-tay-lo-3.jpg",
+      "mo_ta": "Áo poly trắng không cổ dáng rộng tay lỡ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1179,
+      "cao": 1403,
+      "ma": "9754631680ac7c16"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-poly-trang-khong-co-dang-rong-tay-lo-4.jpg",
+      "mo_ta": "Áo poly trắng không cổ dáng rộng tay lỡ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1179,
+      "cao": 1351,
+      "ma": "48d807887ec58574"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-poly-trang-khong-co-theu-logo-nguc-1.jpg",
+      "mo_ta": "Áo poly trắng không cổ thêu logo ngực",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1179,
+      "cao": 1307,
+      "ma": "8ca82e23594d0223"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-poly-trang-khong-co-theu-logo-nguc-2.jpg",
+      "mo_ta": "Áo poly trắng không cổ thêu logo ngực",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1179,
+      "cao": 806,
+      "ma": "c76366bc94e24ec6"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-poly-trang-khong-co-theu-logo-nguc-3.jpg",
+      "mo_ta": "Áo poly trắng không cổ thêu logo ngực",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1020,
+      "cao": 1422,
+      "ma": "0a0d8d4d3bc88b44"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-poly-trang-khong-co-theu-logo-nguc-4.jpg",
+      "mo_ta": "Áo poly trắng không cổ thêu logo ngực",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1109,
+      "cao": 1247,
+      "ma": "ad9c71b5e71443ef"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-dai-tay-cam-ke-trang-1.jpg",
+      "mo_ta": "Áo sơ mi dài tay cam kẻ trắng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1108,
+      "cao": 1600,
+      "ma": "6d48415c86e786ed"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-dai-tay-cam-ke-trang-2.jpg",
+      "mo_ta": "Áo sơ mi dài tay cam kẻ trắng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1128,
+      "cao": 1396,
+      "ma": "82f1ddb828b54eac"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-dai-tay-cam-ke-trang-3.jpg",
+      "mo_ta": "Áo sơ mi dài tay cam kẻ trắng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1091,
+      "cao": 1478,
+      "ma": "23d3fab7e39ade62"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-dai-tay-cam-ke-trang-4.jpg",
+      "mo_ta": "Áo sơ mi dài tay cam kẻ trắng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 805,
+      "cao": 1024,
+      "ma": "8e53d6f08b080144"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-ke-cam-trang-ao-theu-logo-nguc-1.jpg",
+      "mo_ta": "Áo sơ mi kẻ cam trắng (ÁO THÊU LOGO NGỰC)",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 926,
+      "cao": 1424,
+      "ma": "84362381502e8490"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-ke-cam-trang-ao-theu-logo-nguc-2.jpg",
+      "mo_ta": "Áo sơ mi kẻ cam trắng (ÁO THÊU LOGO NGỰC)",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1069,
+      "cao": 1474,
+      "ma": "736e77416867f6d1"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-ke-cam-trang-ao-theu-logo-nguc-3.jpg",
+      "mo_ta": "Áo sơ mi kẻ cam trắng (ÁO THÊU LOGO NGỰC)",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1018,
+      "cao": 1465,
+      "ma": "a814a91b53188a70"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-ke-cam-trang-ao-theu-logo-nguc-4.jpg",
+      "mo_ta": "Áo sơ mi kẻ cam trắng (ÁO THÊU LOGO NGỰC)",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1069,
+      "cao": 1475,
+      "ma": "96a8462b3d9b46d0"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-ke-dai-tay-theu-logo-nguc-1.jpg",
+      "mo_ta": "Áo sơ mi kẻ dài tay thêu logo ngực",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1077,
+      "cao": 1097,
+      "ma": "a20efb2072f5334c"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-ke-dai-tay-theu-logo-nguc-2.jpg",
+      "mo_ta": "Áo sơ mi kẻ dài tay thêu logo ngực",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1047,
+      "cao": 1065,
+      "ma": "db8975f15aa39dcd"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-ke-dai-tay-theu-logo-nguc-3.jpg",
+      "mo_ta": "Áo sơ mi kẻ dài tay thêu logo ngực",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1044,
+      "cao": 976,
+      "ma": "106479d6c01b6b3e"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-ke-dai-tay-theu-logo-nguc-4.jpg",
+      "mo_ta": "Áo sơ mi kẻ dài tay thêu logo ngực",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1525,
+      "cao": 1600,
+      "ma": "e6976836ec2f90f3"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-nu-coc-tay-vai-kate-bong-ao-co-may-li-1.jpg",
+      "mo_ta": "Áo sơ mi nữ cộc tay vải kate bóng áo có may li",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1066,
+      "cao": 1106,
+      "ma": "e9c52dfe9423a418"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-nu-coc-tay-vai-kate-bong-ao-co-may-li-2.jpg",
+      "mo_ta": "Áo sơ mi nữ cộc tay vải kate bóng áo có may li",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1055,
+      "cao": 1056,
+      "ma": "f20ad92a2dea9c02"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-nu-coc-tay-vai-kate-bong-ao-co-may-li-3.jpg",
+      "mo_ta": "Áo sơ mi nữ cộc tay vải kate bóng áo có may li",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1009,
+      "cao": 993,
+      "ma": "ab7cf14a3f29a123"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-nu-coc-tay-vai-kate-bong-ao-co-may-li-4.jpg",
+      "mo_ta": "Áo sơ mi nữ cộc tay vải kate bóng áo có may li",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1083,
+      "cao": 1525,
+      "ma": "94a18a2620879f3d"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-nu-coc-tay-vai-kate-bong-ao-co-may-li-qua-1.jpg",
+      "mo_ta": "Áo sơ mi nữ cộc tay vải kate bóng áo có may li + quần giả váy",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1006,
+      "cao": 1365,
+      "ma": "773efab91b2fc523"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-nu-coc-tay-vai-kate-bong-ao-co-may-li-qua-2.jpg",
+      "mo_ta": "Áo sơ mi nữ cộc tay vải kate bóng áo có may li + quần giả váy",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1020,
+      "cao": 1453,
+      "ma": "ed83f95554d64b44"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-nu-coc-tay-vai-kate-bong-ao-co-may-li-qua-3.jpg",
+      "mo_ta": "Áo sơ mi nữ cộc tay vải kate bóng áo có may li + quần giả váy",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1014,
+      "cao": 1452,
+      "ma": "660edab26e75889f"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-nu-coc-tay-vai-kate-bong-ao-co-may-li-qua-4.jpg",
+      "mo_ta": "Áo sơ mi nữ cộc tay vải kate bóng áo có may li + quần giả váy",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1066,
+      "cao": 1449,
+      "ma": "520ba615f32eaf8c"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-trang-dai-tay-vai-kate-bong-1.jpg",
+      "mo_ta": "Áo sơ mi trắng dài tay vải kate bóng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1351,
+      "cao": 1600,
+      "ma": "a2fa0cb9fea5a67b"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-trang-dai-tay-vai-kate-bong-2.jpg",
+      "mo_ta": "Áo sơ mi trắng dài tay vải kate bóng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1267,
+      "cao": 1600,
+      "ma": "f98fc2e6d4259e50"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-trang-dai-tay-vai-kate-bong-3.jpg",
+      "mo_ta": "Áo sơ mi trắng dài tay vải kate bóng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1286,
+      "cao": 1600,
+      "ma": "bc1adc03ff5da836"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-trang-dai-tay-vai-kate-bong-4.jpg",
+      "mo_ta": "Áo sơ mi trắng dài tay vải kate bóng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1452,
+      "cao": 1600,
+      "ma": "830b0e19bd224af3"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-trang-kate-bong-phoi-trang-ke-den-co-ca-v-1.jpg",
+      "mo_ta": "Áo sơ mi trắng kate bóng phối trắng kẻ đen, có cà vạt kẻ và nẹp giữ cà vạt",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1231,
+      "cao": 1600,
+      "ma": "0504c8b6f79a3ae1"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-trang-kate-bong-phoi-trang-ke-den-co-ca-v-2.jpg",
+      "mo_ta": "Áo sơ mi trắng kate bóng phối trắng kẻ đen, có cà vạt kẻ và nẹp giữ cà vạt",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1283,
+      "cao": 1600,
+      "ma": "3e08a25b52f8aefa"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-trang-kate-bong-phoi-trang-ke-den-co-ca-v-3.jpg",
+      "mo_ta": "Áo sơ mi trắng kate bóng phối trắng kẻ đen, có cà vạt kẻ và nẹp giữ cà vạt",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1600,
+      "cao": 1294,
+      "ma": "3e6e9f1e19308a8d"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-trang-kate-bong-phoi-trang-ke-den-co-ca-v-4.jpg",
+      "mo_ta": "Áo sơ mi trắng kate bóng phối trắng kẻ đen, có cà vạt kẻ và nẹp giữ cà vạt",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1371,
+      "cao": 1600,
+      "ma": "692103017798dad0"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-trang-vai-kate-ca-phe-muoi-1.jpg",
+      "mo_ta": "Áo sơ mi trắng vải kate cà phê muối",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1016,
+      "cao": 1427,
+      "ma": "9fc5d1a096158dd3"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-trang-vai-kate-ca-phe-muoi-2.jpg",
+      "mo_ta": "Áo sơ mi trắng vải kate cà phê muối",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 870,
+      "cao": 1460,
+      "ma": "65f93d2e1a1e29ac"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-trang-vai-kate-ca-phe-muoi-3.jpg",
+      "mo_ta": "Áo sơ mi trắng vải kate cà phê muối",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1069,
+      "cao": 1397,
+      "ma": "4c1f39370441c877"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-trang-vai-kate-ca-phe-muoi-4.jpg",
+      "mo_ta": "Áo sơ mi trắng vải kate cà phê muối",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1039,
+      "cao": 1309,
+      "ma": "c449896e14263e89"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-vai-kate-ao-may-tui-nguc-va-theu-logo-va-1.jpg",
+      "mo_ta": "Áo sơ mi vải Kate. Áo may túi ngực và thêu logo và măng sét tay,Logo bông sen",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1009,
+      "cao": 1449,
+      "ma": "64e3a614d9ab8f8d"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-vai-kate-ao-may-tui-nguc-va-theu-logo-va-2.jpg",
+      "mo_ta": "Áo sơ mi vải Kate. Áo may túi ngực và thêu logo và măng sét tay,Logo bông sen",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 962,
+      "cao": 1459,
+      "ma": "d9b2c89125d4d4ff"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-vai-kate-ao-may-tui-nguc-va-theu-logo-va-3.jpg",
+      "mo_ta": "Áo sơ mi vải Kate. Áo may túi ngực và thêu logo và măng sét tay,Logo bông sen",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 995,
+      "cao": 1431,
+      "ma": "1e9d023929aa8c1b"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-vai-kate-ao-may-tui-nguc-va-theu-logo-va-4.jpg",
+      "mo_ta": "Áo sơ mi vải Kate. Áo may túi ngực và thêu logo và măng sét tay,Logo bông sen",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1200,
+      "cao": 1600,
+      "ma": "85ec99e9a74dae17"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-vai-kate-mau-vang-theu-logo-1.jpg",
+      "mo_ta": "Áo sơ mi vải Kate màu vàng. Thêu logo",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1070,
+      "cao": 1429,
+      "ma": "c631f0ef8773088b"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-vai-kate-mau-vang-theu-logo-2.jpg",
+      "mo_ta": "Áo sơ mi vải Kate màu vàng. Thêu logo",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1062,
+      "cao": 1579,
+      "ma": "3ff1c64433c7fdf6"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-vai-kate-mau-vang-theu-logo-3.jpg",
+      "mo_ta": "Áo sơ mi vải Kate màu vàng. Thêu logo",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1049,
+      "cao": 1524,
+      "ma": "ede227dc1830741f"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-vai-kate-mau-vang-theu-logo-4.jpg",
+      "mo_ta": "Áo sơ mi vải Kate màu vàng. Thêu logo",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1109,
+      "cao": 1131,
+      "ma": "83bd03ff748debf9"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-vai-kate-mau-xanh-1.jpg",
+      "mo_ta": "Áo sơ mi vải Kate màu xanh",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1011,
+      "cao": 1126,
+      "ma": "f6b164160e73b361"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-vai-kate-mau-xanh-2.jpg",
+      "mo_ta": "Áo sơ mi vải Kate màu xanh",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1018,
+      "cao": 1148,
+      "ma": "f074aaaacfde2803"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-vai-kate-mau-xanh-3.jpg",
+      "mo_ta": "Áo sơ mi vải Kate màu xanh",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1046,
+      "cao": 1178,
+      "ma": "95310141661cb6e9"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-so-mi-vai-kate-mau-xanh-4.jpg",
+      "mo_ta": "Áo sơ mi vải Kate màu xanh",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1052,
+      "cao": 1167,
+      "ma": "a8954d80caba48b8"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-thun-lanh-den-ko-co-ao-thun-lanh-xanh-ya-ko-co-1.jpg",
+      "mo_ta": "Áo thun lạnh đen không cổ, áo thun lạnh xanh YA không cổ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1077,
+      "cao": 1326,
+      "ma": "c43e271ae5eef780"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-thun-lanh-den-ko-co-ao-thun-lanh-xanh-ya-ko-co-2.jpg",
+      "mo_ta": "Áo thun lạnh đen không cổ, áo thun lạnh xanh YA không cổ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1071,
+      "cao": 1271,
+      "ma": "c38d7b0910671508"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-thun-lanh-den-ko-co-ao-thun-lanh-xanh-ya-ko-co-3.jpg",
+      "mo_ta": "Áo thun lạnh đen không cổ, áo thun lạnh xanh YA không cổ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1085,
+      "cao": 1409,
+      "ma": "dac93736ba9be560"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-thun-lanh-den-ko-co-ao-thun-lanh-xanh-ya-ko-co-4.jpg",
+      "mo_ta": "Áo thun lạnh đen không cổ, áo thun lạnh xanh YA không cổ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1051,
+      "cao": 1198,
+      "ma": "b73e74e2e527aa74"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-thun-trang-ko-co-in-truoc-sau-1.jpg",
+      "mo_ta": "ÁO THUN TRẮNG không CỔ IN TRƯỚC SAU",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1063,
+      "cao": 1376,
+      "ma": "933bedc59ee4b277"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-thun-trang-ko-co-in-truoc-sau-2.jpg",
+      "mo_ta": "ÁO THUN TRẮNG không CỔ IN TRƯỚC SAU",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1005,
+      "cao": 1329,
+      "ma": "362df631159143de"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-thun-trang-ko-co-in-truoc-sau-3.jpg",
+      "mo_ta": "ÁO THUN TRẮNG không CỔ IN TRƯỚC SAU",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 989,
+      "cao": 1305,
+      "ma": "4cae671232401654"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-thun-trang-ko-co-in-truoc-sau-4.jpg",
+      "mo_ta": "ÁO THUN TRẮNG không CỔ IN TRƯỚC SAU",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1029,
+      "cao": 1412,
+      "ma": "510119ddc5611b8e"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-xanh-oversize-1.jpg",
+      "mo_ta": "Áo xanh oversize",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1157,
+      "cao": 854,
+      "ma": "3bcc416efce8feb3"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-xanh-oversize-2.jpg",
+      "mo_ta": "Áo xanh oversize",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1179,
+      "cao": 1443,
+      "ma": "853db383ffa95eb9"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-xanh-oversize-3.jpg",
+      "mo_ta": "Áo xanh oversize",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1106,
+      "cao": 852,
+      "ma": "f3dd5133c60cc6c9"
+    },
+    {
+      "anh": "/img/kho/cong-so/ao-xanh-oversize-4.jpg",
+      "mo_ta": "Áo xanh oversize",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1084,
+      "cao": 856,
+      "ma": "aded36f858151aad"
+    },
+    {
+      "anh": "/img/kho/cong-so/bo-so-mi-vang-dai-tay-chan-vay-xanh-den-khong-in-g-1.jpg",
+      "mo_ta": "Bộ sơ mi vàng dài tay + chân váy xanh đen không in gì",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1163,
+      "cao": 1600,
+      "ma": "f8611d9dd5b7005a"
+    },
+    {
+      "anh": "/img/kho/cong-so/bo-so-mi-vang-dai-tay-chan-vay-xanh-den-khong-in-g-2.jpg",
+      "mo_ta": "Bộ sơ mi vàng dài tay + chân váy xanh đen không in gì",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1191,
+      "cao": 1600,
+      "ma": "54f35c7a5b21bc51"
+    },
+    {
+      "anh": "/img/kho/cong-so/bo-so-mi-vang-dai-tay-chan-vay-xanh-den-khong-in-g-3.jpg",
+      "mo_ta": "Bộ sơ mi vàng dài tay + chân váy xanh đen không in gì",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1271,
+      "cao": 1600,
+      "ma": "4ce11733f943abf9"
+    },
+    {
+      "anh": "/img/kho/cong-so/bo-so-mi-vang-dai-tay-chan-vay-xanh-den-khong-in-g-4.jpg",
+      "mo_ta": "Bộ sơ mi vàng dài tay + chân váy xanh đen không in gì",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 855,
+      "cao": 1600,
+      "ma": "abe2aa28a2e93cff"
+    },
+    {
+      "anh": "/img/kho/cong-so/dong-phuc-ao-khoac-xanh-ya-phoi-xanh-doan-1.jpg",
+      "mo_ta": "Đồng phục áo khoác xanh ya phối xanh đoàn",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1132,
+      "cao": 1492,
+      "ma": "e5fce4d4bc64e5ec"
+    },
+    {
+      "anh": "/img/kho/cong-so/dong-phuc-ao-khoac-xanh-ya-phoi-xanh-doan-2.jpg",
+      "mo_ta": "Đồng phục áo khoác xanh ya phối xanh đoàn",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1119,
+      "cao": 1237,
+      "ma": "7044614b5dc79b57"
+    },
+    {
+      "anh": "/img/kho/cong-so/dong-phuc-ao-khoac-xanh-ya-phoi-xanh-doan-3.jpg",
+      "mo_ta": "Đồng phục áo khoác xanh ya phối xanh đoàn",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1129,
+      "cao": 1290,
+      "ma": "9e5866c06bc87b62"
+    },
+    {
+      "anh": "/img/kho/cong-so/dong-phuc-ao-khoac-xanh-ya-phoi-xanh-doan-4.jpg",
+      "mo_ta": "Đồng phục áo khoác xanh ya phối xanh đoàn",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1131,
+      "cao": 1226,
+      "ma": "1cf503aa9f2a1743"
+    },
+    {
+      "anh": "/img/kho/cong-so/dong-phuc-so-mi-do-do-theu-logo-nguc-1.jpg",
+      "mo_ta": "Đồng phục sơ mi đỏ đô thêu logo ngực",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1080,
+      "cao": 1443,
+      "ma": "c8761484a6672618"
+    },
+    {
+      "anh": "/img/kho/cong-so/dong-phuc-so-mi-do-do-theu-logo-nguc-2.jpg",
+      "mo_ta": "Đồng phục sơ mi đỏ đô thêu logo ngực",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1060,
+      "cao": 1426,
+      "ma": "85f039f2c64b773f"
+    },
+    {
+      "anh": "/img/kho/cong-so/dong-phuc-so-mi-do-do-theu-logo-nguc-3.jpg",
+      "mo_ta": "Đồng phục sơ mi đỏ đô thêu logo ngực",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1131,
+      "cao": 1307,
+      "ma": "c95f954d652b04f7"
+    },
+    {
+      "anh": "/img/kho/cong-so/dong-phuc-so-mi-do-do-theu-logo-nguc-4.jpg",
+      "mo_ta": "Đồng phục sơ mi đỏ đô thêu logo ngực",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1071,
+      "cao": 1346,
+      "ma": "a2c33a49dae30443"
+    },
+    {
+      "anh": "/img/kho/cong-so/dong-phuc-so-mi-mau-be-ngan-tay-1.jpg",
+      "mo_ta": "Đồng phục sơ mi màu be ngắn tay",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1101,
+      "cao": 1523,
+      "ma": "31507e86fbd5cfeb"
+    },
+    {
+      "anh": "/img/kho/cong-so/dong-phuc-so-mi-mau-be-ngan-tay-2.jpg",
+      "mo_ta": "Đồng phục sơ mi màu be ngắn tay",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1023,
+      "cao": 1600,
+      "ma": "89fc95ae750258d0"
+    },
+    {
+      "anh": "/img/kho/cong-so/dong-phuc-so-mi-mau-be-ngan-tay-3.jpg",
+      "mo_ta": "Đồng phục sơ mi màu be ngắn tay",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1119,
+      "cao": 1566,
+      "ma": "b87a2a5d7b2bccd6"
+    },
+    {
+      "anh": "/img/kho/cong-so/dong-phuc-so-mi-mau-be-ngan-tay-4.jpg",
+      "mo_ta": "Đồng phục sơ mi màu be ngắn tay",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1096,
+      "cao": 1224,
+      "ma": "62cd1aae8b67c7c0"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-cam-den-1.jpg",
+      "mo_ta": "Đồng phục polo cam đen",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1250,
+      "cao": 1250,
+      "ma": "1fe7731ade43ad13"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-cam-den-2.jpg",
+      "mo_ta": "Đồng phục polo cam đen",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1250,
+      "cao": 1250,
+      "ma": "a1883ebd7ce4f983"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-cam-den-3.jpg",
+      "mo_ta": "Đồng phục polo cam đen",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1250,
+      "cao": 1250,
+      "ma": "ec1796b7ce2eb5f6"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-cam-den-4.jpg",
+      "mo_ta": "Đồng phục polo cam đen",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1153,
+      "cao": 1600,
+      "ma": "f5157b2c4a1165aa"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-do-1.jpg",
+      "mo_ta": "Đồng phục polo đỏ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1048,
+      "cao": 1306,
+      "ma": "8e4f7c892c261abf"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-do-2.jpg",
+      "mo_ta": "Đồng phục polo đỏ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1179,
+      "cao": 1095,
+      "ma": "dd1b016295eb12ca"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-do-3.jpg",
+      "mo_ta": "Đồng phục polo đỏ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 959,
+      "cao": 1227,
+      "ma": "82dbf1862c74057f"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-do-4.jpg",
+      "mo_ta": "Đồng phục polo đỏ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1179,
+      "cao": 1263,
+      "ma": "e78814866e416411"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-xam-trang-1.jpg",
+      "mo_ta": "Đồng phục polo xám trắng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1600,
+      "cao": 938,
+      "ma": "1288405b76d9a6d5"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-xam-trang-2.jpg",
+      "mo_ta": "Đồng phục polo xám trắng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1273,
+      "cao": 1131,
+      "ma": "bc0308314167ac88"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-xam-trang-3.jpg",
+      "mo_ta": "Đồng phục polo xám trắng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1600,
+      "cao": 938,
+      "ma": "8cd1aec5dd4fe0c0"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-xam-trang-4.jpg",
+      "mo_ta": "Đồng phục polo xám trắng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1229,
+      "cao": 1131,
+      "ma": "f6b7a3e468727fa7"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-xanh-1.jpg",
+      "mo_ta": "Đồng phục polo xanh",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1200,
+      "cao": 1600,
+      "ma": "3be35c52501f251d"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-xanh-2.jpg",
+      "mo_ta": "Đồng phục polo xanh",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1187,
+      "cao": 1600,
+      "ma": "056a2ba6edc89133"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-xanh-3.jpg",
+      "mo_ta": "Đồng phục polo xanh",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1201,
+      "cao": 1600,
+      "ma": "6d65d4c02912b8db"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-xanh-4.jpg",
+      "mo_ta": "Đồng phục polo xanh",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1188,
+      "cao": 1600,
+      "ma": "a538f7a83b524ed1"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-xanh-do-1.jpg",
+      "mo_ta": "Đồng phục polo xanh đỗ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1135,
+      "cao": 1423,
+      "ma": "5a40a1b19e46a261"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-xanh-do-2.jpg",
+      "mo_ta": "Đồng phục polo xanh đỗ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1104,
+      "cao": 1325,
+      "ma": "84c2a5ff53f12c1b"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-xanh-do-3.jpg",
+      "mo_ta": "Đồng phục polo xanh đỗ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1106,
+      "cao": 974,
+      "ma": "b56d66645dce9a2a"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-xanh-do-4.jpg",
+      "mo_ta": "Đồng phục polo xanh đỗ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1179,
+      "cao": 1360,
+      "ma": "34cb5c1507658a28"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-xanh-doan-1.jpg",
+      "mo_ta": "Đồng phục polo xanh đoàn",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1389,
+      "cao": 1200,
+      "ma": "518e3a7757aee9b4"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-xanh-doan-2.jpg",
+      "mo_ta": "Đồng phục polo xanh đoàn",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 722,
+      "cao": 720,
+      "ma": "7fa6c7c5810d0dac"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-xanh-doan-3.jpg",
+      "mo_ta": "Đồng phục polo xanh đoàn",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1600,
+      "cao": 806,
+      "ma": "8b068533f84d41a7"
+    },
+    {
+      "anh": "/img/kho/cong-so/polo-xanh-doan-4.jpg",
+      "mo_ta": "Đồng phục polo xanh đoàn",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1401,
+      "cao": 1400,
+      "ma": "629e721c929b9a76"
+    },
+    {
+      "anh": "/img/kho/cong-so/poly-khong-co-mau-xanh-ket-1.jpg",
+      "mo_ta": "Đồng phục poly không cổ màu xanh két",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1122,
+      "cao": 1600,
+      "ma": "bfe2981840817401"
+    },
+    {
+      "anh": "/img/kho/cong-so/poly-khong-co-mau-xanh-ket-2.jpg",
+      "mo_ta": "Đồng phục poly không cổ màu xanh két",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1020,
+      "cao": 1600,
+      "ma": "fe3cf367492f5a9e"
+    },
+    {
+      "anh": "/img/kho/cong-so/poly-khong-co-mau-xanh-ket-3.jpg",
+      "mo_ta": "Đồng phục poly không cổ màu xanh két",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1175,
+      "cao": 1600,
+      "ma": "25f153a3d6665cbe"
+    },
+    {
+      "anh": "/img/kho/cong-so/poly-khong-co-mau-xanh-ket-4.jpg",
+      "mo_ta": "Đồng phục poly không cổ màu xanh két",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1257,
+      "cao": 1600,
+      "ma": "39e07d8614f9a309"
+    },
+    {
+      "anh": "/img/kho/cong-so/poly-mau-be-phoi-co-tru-va-tay-may-rac-lang-mau-na-1.jpg",
+      "mo_ta": "Đồng phục poly màu BE phối cổ, trụ và tay may rắc lăng màu nâu đậm",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1116,
+      "cao": 1479,
+      "ma": "798b65dc646a3943"
+    },
+    {
+      "anh": "/img/kho/cong-so/poly-mau-be-phoi-co-tru-va-tay-may-rac-lang-mau-na-2.jpg",
+      "mo_ta": "Đồng phục poly màu BE phối cổ, trụ và tay may rắc lăng màu nâu đậm",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 980,
+      "cao": 1468,
+      "ma": "ab92d3954c46efc4"
+    },
+    {
+      "anh": "/img/kho/cong-so/poly-mau-be-phoi-co-tru-va-tay-may-rac-lang-mau-na-3.jpg",
+      "mo_ta": "Đồng phục poly màu BE phối cổ, trụ và tay may rắc lăng màu nâu đậm",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 952,
+      "cao": 1378,
+      "ma": "e930f16efc841173"
+    },
+    {
+      "anh": "/img/kho/cong-so/poly-mau-be-phoi-co-tru-va-tay-may-rac-lang-mau-na-4.jpg",
+      "mo_ta": "Đồng phục poly màu BE phối cổ, trụ và tay may rắc lăng màu nâu đậm",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 983,
+      "cao": 1312,
+      "ma": "f5ba619bdfb8828a"
+    },
+    {
+      "anh": "/img/kho/cong-so/poly-trang-phoi-anh-doan-co-va-bo-tay-1-vien-trang-1.jpg",
+      "mo_ta": "Đồng phục poly trắng phối anh đoàn,Cổ và bo tay 1 viền trắng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 976,
+      "cao": 1455,
+      "ma": "401a7bfb8aab93eb"
+    },
+    {
+      "anh": "/img/kho/cong-so/poly-trang-phoi-anh-doan-co-va-bo-tay-1-vien-trang-2.jpg",
+      "mo_ta": "Đồng phục poly trắng phối anh đoàn,Cổ và bo tay 1 viền trắng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1054,
+      "cao": 1134,
+      "ma": "525f93716fa8063a"
+    },
+    {
+      "anh": "/img/kho/cong-so/poly-trang-phoi-anh-doan-co-va-bo-tay-1-vien-trang-3.jpg",
+      "mo_ta": "Đồng phục poly trắng phối anh đoàn,Cổ và bo tay 1 viền trắng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1058,
+      "cao": 1226,
+      "ma": "48f8d973c27dd59f"
+    },
+    {
+      "anh": "/img/kho/cong-so/poly-trang-phoi-anh-doan-co-va-bo-tay-1-vien-trang-4.jpg",
+      "mo_ta": "Đồng phục poly trắng phối anh đoàn,Cổ và bo tay 1 viền trắng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1075,
+      "cao": 1525,
+      "ma": "b7f3a02dee118094"
+    },
+    {
+      "anh": "/img/kho/cong-so/poly-trang-phoi-co-va-bo-tay-mau-trang-1-vien-mau-1.jpg",
+      "mo_ta": "Đồng phục poly trắng phối cổ và bo tay màu trắng 1 viền màu cổ vịt",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1091,
+      "cao": 1399,
+      "ma": "63077e958d77ed74"
+    },
+    {
+      "anh": "/img/kho/cong-so/poly-trang-phoi-co-va-bo-tay-mau-trang-1-vien-mau-2.jpg",
+      "mo_ta": "Đồng phục poly trắng phối cổ và bo tay màu trắng 1 viền màu cổ vịt",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 782,
+      "cao": 1299,
+      "ma": "05f736441e8492d2"
+    },
+    {
+      "anh": "/img/kho/cong-so/poly-trang-phoi-co-va-bo-tay-mau-trang-1-vien-mau-3.jpg",
+      "mo_ta": "Đồng phục poly trắng phối cổ và bo tay màu trắng 1 viền màu cổ vịt",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1054,
+      "cao": 1342,
+      "ma": "7987e779362d9059"
+    },
+    {
+      "anh": "/img/kho/cong-so/poly-trang-phoi-co-va-bo-tay-mau-trang-1-vien-mau-4.jpg",
+      "mo_ta": "Đồng phục poly trắng phối cổ và bo tay màu trắng 1 viền màu cổ vịt",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1069,
+      "cao": 1419,
+      "ma": "c2aee6497cd5884d"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-ngan-tay-mau-xanh-1.jpg",
+      "mo_ta": "Sơ mi ngắn tay màu xanh",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1208,
+      "cao": 1340,
+      "ma": "f313e5c666c60262"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-ngan-tay-mau-xanh-2.jpg",
+      "mo_ta": "Sơ mi ngắn tay màu xanh",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1208,
+      "cao": 1340,
+      "ma": "d120501a21701a9d"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-ngan-tay-mau-xanh-3.jpg",
+      "mo_ta": "Sơ mi ngắn tay màu xanh",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1208,
+      "cao": 1340,
+      "ma": "193cba036fb8490c"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-ngan-tay-mau-xanh-4.jpg",
+      "mo_ta": "Sơ mi ngắn tay màu xanh",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1208,
+      "cao": 1340,
+      "ma": "f77c9b88285779d0"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-theu-1.jpg",
+      "mo_ta": "Sơ mi thêu",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1072,
+      "cao": 1285,
+      "ma": "e45565151ed13668"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-theu-2.jpg",
+      "mo_ta": "Sơ mi thêu",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1125,
+      "cao": 1345,
+      "ma": "d26c666365dd3f1a"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-theu-3.jpg",
+      "mo_ta": "Sơ mi thêu",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1125,
+      "cao": 1345,
+      "ma": "58c6b351a903ac03"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-theu-4.jpg",
+      "mo_ta": "Sơ mi thêu",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1065,
+      "cao": 1420,
+      "ma": "d573caf004bad80f"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-trang-phoi-caravat-1.jpg",
+      "mo_ta": "Sơ mi trắng phối caravat",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1007,
+      "cao": 1308,
+      "ma": "d4b730d4d9930a2b"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-trang-phoi-caravat-2.jpg",
+      "mo_ta": "Sơ mi trắng phối caravat",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1050,
+      "cao": 1302,
+      "ma": "8164a7ad20aa05e2"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-trang-phoi-caravat-3.jpg",
+      "mo_ta": "Sơ mi trắng phối caravat",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1056,
+      "cao": 1182,
+      "ma": "c9c34653e2390d2b"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-trang-phoi-caravat-4.jpg",
+      "mo_ta": "Sơ mi trắng phối caravat",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1062,
+      "cao": 1330,
+      "ma": "758452a00c02c552"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-trang-vai-han-theu-logo-nguc-1.jpg",
+      "mo_ta": "Sơ mi trắng vải hàn thêu logo ngực",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 897,
+      "cao": 1304,
+      "ma": "a53d96d06c0ed6f8"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-trang-vai-han-theu-logo-nguc-2.jpg",
+      "mo_ta": "Sơ mi trắng vải hàn thêu logo ngực",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1055,
+      "cao": 1374,
+      "ma": "d3b075fcf43a278e"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-trang-vai-han-theu-logo-nguc-3.jpg",
+      "mo_ta": "Sơ mi trắng vải hàn thêu logo ngực",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1062,
+      "cao": 1447,
+      "ma": "1102501f825ef981"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-trang-vai-han-theu-logo-nguc-4.jpg",
+      "mo_ta": "Sơ mi trắng vải hàn thêu logo ngực",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1042,
+      "cao": 1449,
+      "ma": "56272e05653eceba"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-xanh-ke-1.jpg",
+      "mo_ta": "Sơ mi xanh kẻ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1037,
+      "cao": 1396,
+      "ma": "b0e5fb7f1a656278"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-xanh-ke-2.jpg",
+      "mo_ta": "Sơ mi xanh kẻ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1084,
+      "cao": 1453,
+      "ma": "73da1bbcf8b1d791"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-xanh-ke-3.jpg",
+      "mo_ta": "Sơ mi xanh kẻ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1033,
+      "cao": 1412,
+      "ma": "2c76f26171d69f40"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-xanh-ke-4.jpg",
+      "mo_ta": "Sơ mi xanh kẻ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1050,
+      "cao": 1397,
+      "ma": "392056d3d5bd7323"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-xanh-ngan-tay-kem-no-do-1.jpg",
+      "mo_ta": "Sơ mi xanh ngắn tay kèm nơ đỏ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1080,
+      "cao": 1563,
+      "ma": "589d6fd284c8f0d2"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-xanh-ngan-tay-kem-no-do-2.jpg",
+      "mo_ta": "Sơ mi xanh ngắn tay kèm nơ đỏ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 979,
+      "cao": 1600,
+      "ma": "202a5fda23b6167a"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-xanh-ngan-tay-kem-no-do-3.jpg",
+      "mo_ta": "Sơ mi xanh ngắn tay kèm nơ đỏ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1019,
+      "cao": 1600,
+      "ma": "b0eb8572c61350b5"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-xanh-ngan-tay-kem-no-do-4.jpg",
+      "mo_ta": "Sơ mi xanh ngắn tay kèm nơ đỏ",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 999,
+      "cao": 1569,
+      "ma": "c759a99cf96649f2"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-xanh-tay-dai-phoi-co-va-bo-tay-trang-1.jpg",
+      "mo_ta": "Sơ mi xanh tay dài phối cổ và bo tay trắng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1063,
+      "cao": 1450,
+      "ma": "c6d9a8611a1a8597"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-xanh-tay-dai-phoi-co-va-bo-tay-trang-2.jpg",
+      "mo_ta": "Sơ mi xanh tay dài phối cổ và bo tay trắng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1056,
+      "cao": 1430,
+      "ma": "762e378861ce8abc"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-xanh-tay-dai-phoi-co-va-bo-tay-trang-3.jpg",
+      "mo_ta": "Sơ mi xanh tay dài phối cổ và bo tay trắng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1043,
+      "cao": 1459,
+      "ma": "661459eaa0f597d7"
+    },
+    {
+      "anh": "/img/kho/cong-so/so-mi-xanh-tay-dai-phoi-co-va-bo-tay-trang-4.jpg",
+      "mo_ta": "Sơ mi xanh tay dài phối cổ và bo tay trắng",
+      "nganh": "cong-so-doanh-nghiep",
+      "rong": 1040,
+      "cao": 1443,
+      "ma": "e475acf9fbf61921"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-cam-oversize-1.jpg",
+      "mo_ta": "Áo lớp cam oversize",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1463,
+      "cao": 1600,
+      "ma": "6c64fbb0cbb1f1b1"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-cam-oversize-2.jpg",
+      "mo_ta": "Áo lớp cam oversize",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1600,
+      "cao": 1554,
+      "ma": "8b58d53058012e72"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-cam-oversize-3.jpg",
+      "mo_ta": "Áo lớp cam oversize",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1406,
+      "cao": 1600,
+      "ma": "4611a799725bf1fd"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-cam-oversize-4.jpg",
+      "mo_ta": "Áo lớp cam oversize",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1558,
+      "cao": 1600,
+      "ma": "fea71e9ee5ec66fd"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-freesize-xanh-ve-chai-phoi-trang-1.jpg",
+      "mo_ta": "Áo lớp freesize xanh ve chai phối trắng",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 998,
+      "cao": 1547,
+      "ma": "c6a7ae94f235c61d"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-freesize-xanh-ve-chai-phoi-trang-2.jpg",
+      "mo_ta": "Áo lớp freesize xanh ve chai phối trắng",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1046,
+      "cao": 1576,
+      "ma": "a0ef46e8d12d1bcc"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-freesize-xanh-ve-chai-phoi-trang-3.jpg",
+      "mo_ta": "Áo lớp freesize xanh ve chai phối trắng",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1046,
+      "cao": 1551,
+      "ma": "556a8426ab22d7d5"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-freesize-xanh-ve-chai-phoi-trang-4.jpg",
+      "mo_ta": "Áo lớp freesize xanh ve chai phối trắng",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 955,
+      "cao": 1393,
+      "ma": "2c37aac5ddc9b1b1"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-poly-do-do-phoi-co-va-bo-tay-1-vien-trang-1.jpg",
+      "mo_ta": "Áo lớp poly đỏ đô phối cổ và bo tay 1 viền trắng",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1000,
+      "cao": 1433,
+      "ma": "ff15c7b89223e153"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-poly-do-do-phoi-co-va-bo-tay-1-vien-trang-2.jpg",
+      "mo_ta": "Áo lớp poly đỏ đô phối cổ và bo tay 1 viền trắng",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 872,
+      "cao": 1392,
+      "ma": "b8b4f88dfa8bf084"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-poly-do-do-phoi-co-va-bo-tay-1-vien-trang-3.jpg",
+      "mo_ta": "Áo lớp poly đỏ đô phối cổ và bo tay 1 viền trắng",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1047,
+      "cao": 1415,
+      "ma": "99af9e6d582a9bb5"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-poly-do-do-phoi-co-va-bo-tay-1-vien-trang-4.jpg",
+      "mo_ta": "Áo lớp poly đỏ đô phối cổ và bo tay 1 viền trắng",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 954,
+      "cao": 1398,
+      "ma": "f8b800afef251a83"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-tim-oversize-1.jpg",
+      "mo_ta": "Áo lớp tím oversize",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1434,
+      "cao": 1600,
+      "ma": "14873859dc13ec9a"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-tim-oversize-2.jpg",
+      "mo_ta": "Áo lớp tím oversize",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1600,
+      "cao": 1552,
+      "ma": "1b0c3ef73fcc614a"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-tim-oversize-3.jpg",
+      "mo_ta": "Áo lớp tím oversize",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1441,
+      "cao": 1600,
+      "ma": "402e83c6736aab1c"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-tim-oversize-4.jpg",
+      "mo_ta": "Áo lớp tím oversize",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1600,
+      "cao": 1542,
+      "ma": "18c9bc0fe9e562ef"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-trang-oversize-1.jpg",
+      "mo_ta": "Áo lớp trắng oversize",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1569,
+      "cao": 1600,
+      "ma": "0f3f88f1205d65be"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-trang-oversize-2.jpg",
+      "mo_ta": "Áo lớp trắng oversize",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1359,
+      "cao": 1600,
+      "ma": "ced0f2e3eae88350"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-trang-oversize-3.jpg",
+      "mo_ta": "Áo lớp trắng oversize",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1600,
+      "cao": 1594,
+      "ma": "85ecb4e6d288ffa9"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-trang-oversize-4.jpg",
+      "mo_ta": "Áo lớp trắng oversize",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1462,
+      "cao": 1600,
+      "ma": "5fea36e14c8a7297"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-vang-oversize-1.jpg",
+      "mo_ta": "Áo lớp vàng oversize",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1600,
+      "cao": 1576,
+      "ma": "1172ac8b66993a0c"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-vang-oversize-2.jpg",
+      "mo_ta": "Áo lớp vàng oversize",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1298,
+      "cao": 1600,
+      "ma": "fa9a8bb1919a9b50"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-vang-oversize-3.jpg",
+      "mo_ta": "Áo lớp vàng oversize",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1249,
+      "cao": 1600,
+      "ma": "b7033ee5a8e9ef63"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-vang-oversize-4.jpg",
+      "mo_ta": "Áo lớp vàng oversize",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1290,
+      "cao": 1600,
+      "ma": "4fc506fc0a4763f2"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-xanh-la-cay-oversize-1.jpg",
+      "mo_ta": "Áo lớp xanh lá cây oversize",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1400,
+      "cao": 1600,
+      "ma": "a58792a522412352"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-xanh-la-cay-oversize-2.jpg",
+      "mo_ta": "Áo lớp xanh lá cây oversize",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1438,
+      "cao": 1600,
+      "ma": "155342ec3550644a"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-xanh-la-cay-oversize-3.jpg",
+      "mo_ta": "Áo lớp xanh lá cây oversize",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1281,
+      "cao": 1600,
+      "ma": "bcb51ed62a805211"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-lop-xanh-la-cay-oversize-4.jpg",
+      "mo_ta": "Áo lớp xanh lá cây oversize",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1375,
+      "cao": 1600,
+      "ma": "bf81856c0b3a0829"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-polo-hop-lop-trang-phoi-vien-do-ke-1.jpg",
+      "mo_ta": "Áo polo họp lớp trắng phối viền đỏ kẻ",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1262,
+      "cao": 1600,
+      "ma": "140207d03f856b0d"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-polo-hop-lop-trang-phoi-vien-do-ke-2.jpg",
+      "mo_ta": "Áo polo họp lớp trắng phối viền đỏ kẻ",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1058,
+      "cao": 1600,
+      "ma": "442a0df3e09d891d"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-polo-hop-lop-trang-phoi-vien-do-ke-3.jpg",
+      "mo_ta": "Áo polo họp lớp trắng phối viền đỏ kẻ",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1134,
+      "cao": 1600,
+      "ma": "101f2c2d5f3415d7"
+    },
+    {
+      "anh": "/img/kho/hoc-sinh/ao-polo-hop-lop-trang-phoi-vien-do-ke-4.jpg",
+      "mo_ta": "Áo polo họp lớp trắng phối viền đỏ kẻ",
+      "nganh": "hoc-sinh-mam-non",
+      "rong": 1170,
+      "cao": 1600,
+      "ma": "e7da90d42a267d83"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-bep-coc-tay-vai-kaki-thun-mau-xanh-den-1.jpg",
+      "mo_ta": "Áo bếp cộc tay vải Kaki Thun màu xanh đen",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1114,
+      "cao": 1356,
+      "ma": "e1a8352c36f8b5be"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-bep-coc-tay-vai-kaki-thun-mau-xanh-den-2.jpg",
+      "mo_ta": "Áo bếp cộc tay vải Kaki Thun màu xanh đen",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1077,
+      "cao": 1528,
+      "ma": "bc368f9c2ea047b3"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-bep-coc-tay-vai-kaki-thun-mau-xanh-den-3.jpg",
+      "mo_ta": "Áo bếp cộc tay vải Kaki Thun màu xanh đen",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1078,
+      "cao": 1420,
+      "ma": "96fb60f857227ada"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-bep-coc-tay-vai-kaki-thun-mau-xanh-den-4.jpg",
+      "mo_ta": "Áo bếp cộc tay vải Kaki Thun màu xanh đen",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1085,
+      "cao": 1451,
+      "ma": "4ce8ae15e04a6f1a"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-bep-do-do-coc-tay-phoi-co-vang-bo-tay-ne-vang-v-1.jpg",
+      "mo_ta": "Áo bếp đỏ đô cộc tay phối cổ vàng, bo tay né vàng, viền cài cúc né vàng",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 961,
+      "cao": 1397,
+      "ma": "8f3c69165e2a7e2e"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-bep-do-do-coc-tay-phoi-co-vang-bo-tay-ne-vang-v-2.jpg",
+      "mo_ta": "Áo bếp đỏ đô cộc tay phối cổ vàng, bo tay né vàng, viền cài cúc né vàng",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 929,
+      "cao": 1430,
+      "ma": "e8b02171f5290f72"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-bep-do-do-coc-tay-phoi-co-vang-bo-tay-ne-vang-v-3.jpg",
+      "mo_ta": "Áo bếp đỏ đô cộc tay phối cổ vàng, bo tay né vàng, viền cài cúc né vàng",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1010,
+      "cao": 1365,
+      "ma": "7d6ba5d2b3b870fd"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-bep-do-do-coc-tay-phoi-co-vang-bo-tay-ne-vang-v-4.jpg",
+      "mo_ta": "Áo bếp đỏ đô cộc tay phối cổ vàng, bo tay né vàng, viền cài cúc né vàng",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1031,
+      "cao": 1474,
+      "ma": "748008f8f2976555"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-bep-do-phoi-den-coc-tay-1.jpg",
+      "mo_ta": "Áo bếp đỏ phối đen cộc tay",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1083,
+      "cao": 1447,
+      "ma": "1e01d8e64ab92578"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-bep-do-phoi-den-coc-tay-2.jpg",
+      "mo_ta": "Áo bếp đỏ phối đen cộc tay",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 979,
+      "cao": 1465,
+      "ma": "758206f188543a17"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-bep-do-phoi-den-coc-tay-3.jpg",
+      "mo_ta": "Áo bếp đỏ phối đen cộc tay",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1046,
+      "cao": 1459,
+      "ma": "bd982b173d3f367d"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-bep-do-phoi-den-coc-tay-4.jpg",
+      "mo_ta": "Áo bếp đỏ phối đen cộc tay",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 983,
+      "cao": 1467,
+      "ma": "04e56f1e1480d09c"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-bep-vai-kaki-mau-den-coc-tay-1.jpg",
+      "mo_ta": "Áo bếp vải kaki màu đen cọc tay",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 941,
+      "cao": 1581,
+      "ma": "f82c8730c8bff9ca"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-bep-vai-kaki-mau-den-coc-tay-2.jpg",
+      "mo_ta": "Áo bếp vải kaki màu đen cọc tay",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1059,
+      "cao": 1573,
+      "ma": "6481db98ad7686b3"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-bep-vai-kaki-mau-den-coc-tay-3.jpg",
+      "mo_ta": "Áo bếp vải kaki màu đen cọc tay",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1037,
+      "cao": 1600,
+      "ma": "70a674857308fa46"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-bep-vai-kaki-mau-den-coc-tay-4.jpg",
+      "mo_ta": "Áo bếp vải kaki màu đen cọc tay",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1000,
+      "cao": 1600,
+      "ma": "168feb5c0ddef4e2"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-blue-dang-dai-vai-kate-mau-den-1.jpg",
+      "mo_ta": "Áo Blue dáng dài vải KAte màu đen",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 894,
+      "cao": 1488,
+      "ma": "c43186408b204f18"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-blue-dang-dai-vai-kate-mau-den-2.jpg",
+      "mo_ta": "Áo Blue dáng dài vải KAte màu đen",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1063,
+      "cao": 1432,
+      "ma": "25847e402dfec20f"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-blue-dang-dai-vai-kate-mau-den-3.jpg",
+      "mo_ta": "Áo Blue dáng dài vải KAte màu đen",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1075,
+      "cao": 1452,
+      "ma": "4e12de329f80e56e"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-blue-dang-dai-vai-kate-mau-den-4.jpg",
+      "mo_ta": "Áo Blue dáng dài vải KAte màu đen",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1080,
+      "cao": 1453,
+      "ma": "ebf123ae7c6e22ce"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-gile-2-lop-mau-trang-dong-phuc-le-tan-1.jpg",
+      "mo_ta": "Áo gile 2 lớp màu trắng đồng phục lễ tân",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1179,
+      "cao": 1381,
+      "ma": "62f2b296c7beeb7a"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-gile-2-lop-mau-trang-dong-phuc-le-tan-2.jpg",
+      "mo_ta": "Áo gile 2 lớp màu trắng đồng phục lễ tân",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1179,
+      "cao": 1143,
+      "ma": "b1dfb030908ff99b"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-gile-2-lop-mau-trang-dong-phuc-le-tan-3.jpg",
+      "mo_ta": "Áo gile 2 lớp màu trắng đồng phục lễ tân",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1147,
+      "cao": 1422,
+      "ma": "a190542ed9203377"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-gile-2-lop-mau-trang-dong-phuc-le-tan-4.jpg",
+      "mo_ta": "Áo gile 2 lớp màu trắng đồng phục lễ tân",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1179,
+      "cao": 1415,
+      "ma": "5a1e2708d2eafa13"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-gile-den-vien-vang-ao-2-lop-ao-co-may-ly-1.jpg",
+      "mo_ta": "Áo gile đen viền vàng áo 2 lớp, áo có may ly",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1083,
+      "cao": 1445,
+      "ma": "515baa714e298afe"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-gile-den-vien-vang-ao-2-lop-ao-co-may-ly-2.jpg",
+      "mo_ta": "Áo gile đen viền vàng áo 2 lớp, áo có may ly",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1119,
+      "cao": 1454,
+      "ma": "598ed1edc1819f55"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-gile-den-vien-vang-ao-2-lop-ao-co-may-ly-3.jpg",
+      "mo_ta": "Áo gile đen viền vàng áo 2 lớp, áo có may ly",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1123,
+      "cao": 1519,
+      "ma": "63562f08739439ee"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-gile-den-vien-vang-ao-2-lop-ao-co-may-ly-4.jpg",
+      "mo_ta": "Áo gile đen viền vàng áo 2 lớp, áo có may ly",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 988,
+      "cao": 1325,
+      "ma": "39865604e2d762ba"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-le-tan-1.jpg",
+      "mo_ta": "Áo lễ tân",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 906,
+      "cao": 841,
+      "ma": "fcbfe9ccad501fbb"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-le-tan-2.jpg",
+      "mo_ta": "Áo lễ tân",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 906,
+      "cao": 502,
+      "ma": "0fa249afd91475ee"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-le-tan-3.jpg",
+      "mo_ta": "Áo lễ tân",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1220,
+      "cao": 1107,
+      "ma": "9cee4159a12af2fd"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-nv-tap-vu-vai-kate-coc-tay-mau-be-phoi-mau-nau-1.jpg",
+      "mo_ta": "Áo nhân viên tạp vụ vải kate cộc tay màu be phối màu nâu ÁO CÓ MAY LY 2 BÊN",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1021,
+      "cao": 1405,
+      "ma": "d905e6c17441ad95"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-nv-tap-vu-vai-kate-coc-tay-mau-be-phoi-mau-nau-2.jpg",
+      "mo_ta": "Áo nhân viên tạp vụ vải kate cộc tay màu be phối màu nâu ÁO CÓ MAY LY 2 BÊN",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1017,
+      "cao": 1427,
+      "ma": "db12740838480670"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-nv-tap-vu-vai-kate-coc-tay-mau-be-phoi-mau-nau-3.jpg",
+      "mo_ta": "Áo nhân viên tạp vụ vải kate cộc tay màu be phối màu nâu ÁO CÓ MAY LY 2 BÊN",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1009,
+      "cao": 1436,
+      "ma": "989e19580f6798c0"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-nv-tap-vu-vai-kate-coc-tay-mau-be-phoi-mau-nau-4.jpg",
+      "mo_ta": "Áo nhân viên tạp vụ vải kate cộc tay màu be phối màu nâu ÁO CÓ MAY LY 2 BÊN",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1072,
+      "cao": 1437,
+      "ma": "db5391555616c0c2"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-phong-den-freesize-tap-de-1.jpg",
+      "mo_ta": "Áo phông đen freesize + tạp dề",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1179,
+      "cao": 1290,
+      "ma": "b57e9545dd938027"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-phong-den-freesize-tap-de-2.jpg",
+      "mo_ta": "Áo phông đen freesize + tạp dề",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1179,
+      "cao": 1172,
+      "ma": "b3eb8ebcf0e7807c"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-phong-den-freesize-tap-de-3.jpg",
+      "mo_ta": "Áo phông đen freesize + tạp dề",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1179,
+      "cao": 1183,
+      "ma": "4a08c8f883e835cd"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-phong-den-freesize-tap-de-4.jpg",
+      "mo_ta": "Áo phông đen freesize + tạp dề",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1179,
+      "cao": 1199,
+      "ma": "c6bcc733a5c88188"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-phong-vai-cotton-tap-de-ngan-mau-vang-vai-gio-1.jpg",
+      "mo_ta": "Áo phông vải Cotton + tạp dề ngắn màu vàng vải gió",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1051,
+      "cao": 1424,
+      "ma": "4f5c25c120273f20"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-phong-vai-cotton-tap-de-ngan-mau-vang-vai-gio-2.jpg",
+      "mo_ta": "Áo phông vải Cotton + tạp dề ngắn màu vàng vải gió",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1026,
+      "cao": 1385,
+      "ma": "3abd5675f9d470ea"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-phong-vai-cotton-tap-de-ngan-mau-vang-vai-gio-3.jpg",
+      "mo_ta": "Áo phông vải Cotton + tạp dề ngắn màu vàng vải gió",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1048,
+      "cao": 1422,
+      "ma": "5e43bb81d1c67b95"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/ao-phong-vai-cotton-tap-de-ngan-mau-vang-vai-gio-4.jpg",
+      "mo_ta": "Áo phông vải Cotton + tạp dề ngắn màu vàng vải gió",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 973,
+      "cao": 1425,
+      "ma": "fa9ed581224be01b"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-ba-ba-may-vai-kate-1.jpg",
+      "mo_ta": "Bộ bà ba may vải Kate",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1022,
+      "cao": 1392,
+      "ma": "84baeef5a8d1e772"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-ba-ba-may-vai-kate-2.jpg",
+      "mo_ta": "Bộ bà ba may vải Kate",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 971,
+      "cao": 1423,
+      "ma": "be4f35cfc448b3cf"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-ba-ba-may-vai-kate-3.jpg",
+      "mo_ta": "Bộ bà ba may vải Kate",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1018,
+      "cao": 1448,
+      "ma": "b8e574eb70fc7595"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-ba-ba-may-vai-kate-4.jpg",
+      "mo_ta": "Bộ bà ba may vải Kate",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1077,
+      "cao": 1333,
+      "ma": "80bf67c30242474b"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-nu-vai-kaki-mau-cam-ao-so-mi-dai-tay-kaki-co-2-1.jpg",
+      "mo_ta": "Bộ nữ vải kaki màu cam áo sơ mi dài tay kaki có 2 túi hộp, áo có nẹp che cúc, chân váy ngắn có quần bên trong màu cam có 2 túi hộp và có 1 kẻ đen",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1046,
+      "cao": 1386,
+      "ma": "0e7040f19f69d988"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-nu-vai-kaki-mau-cam-ao-so-mi-dai-tay-kaki-co-2-2.jpg",
+      "mo_ta": "Bộ nữ vải kaki màu cam áo sơ mi dài tay kaki có 2 túi hộp, áo có nẹp che cúc, chân váy ngắn có quần bên trong màu cam có 2 túi hộp và có 1 kẻ đen",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1101,
+      "cao": 1425,
+      "ma": "7101a8a955b92e82"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-nu-vai-kaki-mau-cam-ao-so-mi-dai-tay-kaki-co-2-3.jpg",
+      "mo_ta": "Bộ nữ vải kaki màu cam áo sơ mi dài tay kaki có 2 túi hộp, áo có nẹp che cúc, chân váy ngắn có quần bên trong màu cam có 2 túi hộp và có 1 kẻ đen",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1031,
+      "cao": 1481,
+      "ma": "a10963b5d1f9bdcf"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-nu-vai-kaki-mau-cam-ao-so-mi-dai-tay-kaki-co-2-4.jpg",
+      "mo_ta": "Bộ nữ vải kaki màu cam áo sơ mi dài tay kaki có 2 túi hộp, áo có nẹp che cúc, chân váy ngắn có quần bên trong màu cam có 2 túi hộp và có 1 kẻ đen",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1031,
+      "cao": 1425,
+      "ma": "65afa8ad9e286e63"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-phong-mo-vai-cotton-lanh-han-mau-xanh-ve-chai-t-1.jpg",
+      "mo_ta": "Bộ phòng mổ vải cotton Lạnh Hàn màu xanh ve chai thêu logo ngực",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1600,
+      "cao": 1200,
+      "ma": "c73190f154803e9d"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-phong-mo-vai-cotton-lanh-han-mau-xanh-ve-chai-t-2.jpg",
+      "mo_ta": "Bộ phòng mổ vải cotton Lạnh Hàn màu xanh ve chai thêu logo ngực",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1288,
+      "cao": 1600,
+      "ma": "d5c129f05fcd3d7c"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-phong-mo-vai-cotton-lanh-han-mau-xanh-ve-chai-t-3.jpg",
+      "mo_ta": "Bộ phòng mổ vải cotton Lạnh Hàn màu xanh ve chai thêu logo ngực",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1460,
+      "cao": 1600,
+      "ma": "d8bab8c49bdf6fa0"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-phong-mo-vai-cotton-lanh-han-mau-xanh-ve-chai-t-4.jpg",
+      "mo_ta": "Bộ phòng mổ vải cotton Lạnh Hàn màu xanh ve chai thêu logo ngực",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1194,
+      "cao": 1600,
+      "ma": "db0f3bdd0bd51972"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-spa-vai-cotton-lanh-han-cuc-bam-1.jpg",
+      "mo_ta": "Bộ spa vải Cotton lạnh Hàn, cúc bấm",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 964,
+      "cao": 1437,
+      "ma": "5cba1ad9db40ea8e"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-spa-vai-cotton-lanh-han-cuc-bam-2.jpg",
+      "mo_ta": "Bộ spa vải Cotton lạnh Hàn, cúc bấm",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 962,
+      "cao": 1586,
+      "ma": "60b4764839e9f244"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-spa-vai-cotton-lanh-han-cuc-bam-3.jpg",
+      "mo_ta": "Bộ spa vải Cotton lạnh Hàn, cúc bấm",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1008,
+      "cao": 1412,
+      "ma": "b8177b2915fd9984"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-spa-vai-cotton-lanh-han-cuc-bam-4.jpg",
+      "mo_ta": "Bộ spa vải Cotton lạnh Hàn, cúc bấm",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 967,
+      "cao": 1364,
+      "ma": "01cdc9f96d230405"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-spa-vai-cotton-lanh-han-mau-so-7-theu-logo-1.jpg",
+      "mo_ta": "Bộ spa vải Cotton lạnh Hàn màu số 7 thêu logo",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 992,
+      "cao": 1446,
+      "ma": "43127d2ec1108665"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-spa-vai-cotton-lanh-han-mau-so-7-theu-logo-2.jpg",
+      "mo_ta": "Bộ spa vải Cotton lạnh Hàn màu số 7 thêu logo",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 986,
+      "cao": 1405,
+      "ma": "56e994d1d4362fbf"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-spa-vai-cotton-lanh-han-mau-so-7-theu-logo-3.jpg",
+      "mo_ta": "Bộ spa vải Cotton lạnh Hàn màu số 7 thêu logo",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1003,
+      "cao": 1427,
+      "ma": "064bc4e124c43578"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-spa-vai-cotton-lanh-han-mau-so-7-theu-logo-4.jpg",
+      "mo_ta": "Bộ spa vải Cotton lạnh Hàn màu số 7 thêu logo",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1031,
+      "cao": 1441,
+      "ma": "6f505e19b91d1643"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-spa-vai-cotton-lanh-han-mau-tim-than-phoi-mau-x-1.jpg",
+      "mo_ta": "Bộ spa vải Cotton lạnh Hàn màu tím than phối màu xanh",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 940,
+      "cao": 1418,
+      "ma": "e405b81e6330e448"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-spa-vai-cotton-lanh-han-mau-tim-than-phoi-mau-x-2.jpg",
+      "mo_ta": "Bộ spa vải Cotton lạnh Hàn màu tím than phối màu xanh",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 951,
+      "cao": 1453,
+      "ma": "61ace7ddd85d7574"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-spa-vai-cotton-lanh-han-mau-tim-than-phoi-mau-x-3.jpg",
+      "mo_ta": "Bộ spa vải Cotton lạnh Hàn màu tím than phối màu xanh",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 920,
+      "cao": 1438,
+      "ma": "1ea5e3c28905f315"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-spa-vai-cotton-lanh-han-mau-tim-than-phoi-mau-x-4.jpg",
+      "mo_ta": "Bộ spa vải Cotton lạnh Hàn màu tím than phối màu xanh",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 940,
+      "cao": 1394,
+      "ma": "84a127144d33f5d4"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-spa-vai-cotton-lanh-han-mau-xanh-la-1.jpg",
+      "mo_ta": "Bộ spa vải Cotton lạnh Hàn màu xanh lá",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1079,
+      "cao": 1483,
+      "ma": "4f7491c2f08ea553"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-spa-vai-cotton-lanh-han-mau-xanh-la-2.jpg",
+      "mo_ta": "Bộ spa vải Cotton lạnh Hàn màu xanh lá",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1084,
+      "cao": 1447,
+      "ma": "e701e3b5570eb1cb"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-spa-vai-cotton-lanh-han-mau-xanh-la-3.jpg",
+      "mo_ta": "Bộ spa vải Cotton lạnh Hàn màu xanh lá",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1050,
+      "cao": 1482,
+      "ma": "1e85ff94879e0ba1"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-spa-vai-cotton-lanh-han-mau-xanh-la-4.jpg",
+      "mo_ta": "Bộ spa vải Cotton lạnh Hàn màu xanh lá",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1073,
+      "cao": 1531,
+      "ma": "b67a555af2f19825"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-vay-nu-den-dang-truoc-co-4-cai-no-1.jpg",
+      "mo_ta": "Bộ váy nữ đen đằng trước có 4 cái nơ",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1440,
+      "cao": 1600,
+      "ma": "618b71bbd04ddd5f"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-vay-nu-den-dang-truoc-co-4-cai-no-2.jpg",
+      "mo_ta": "Bộ váy nữ đen đằng trước có 4 cái nơ",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1503,
+      "cao": 1600,
+      "ma": "aad6b572411af635"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-vay-nu-den-dang-truoc-co-4-cai-no-3.jpg",
+      "mo_ta": "Bộ váy nữ đen đằng trước có 4 cái nơ",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1473,
+      "cao": 1600,
+      "ma": "253f208a9f35a502"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/bo-vay-nu-den-dang-truoc-co-4-cai-no-4.jpg",
+      "mo_ta": "Bộ váy nữ đen đằng trước có 4 cái nơ",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1215,
+      "cao": 1600,
+      "ma": "d8c796272c183274"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-ao-bep-may-theo-thiet-ke-1.jpg",
+      "mo_ta": "Đồng phục áo bếp may theo thiết kế",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1087,
+      "cao": 1475,
+      "ma": "e200348ae0a0497e"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-ao-bep-may-theo-thiet-ke-2.jpg",
+      "mo_ta": "Đồng phục áo bếp may theo thiết kế",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1056,
+      "cao": 1471,
+      "ma": "4494e28cdb2c37ca"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-ao-bep-may-theo-thiet-ke-3.jpg",
+      "mo_ta": "Đồng phục áo bếp may theo thiết kế",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1047,
+      "cao": 1370,
+      "ma": "a35403923f64f722"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-ao-bep-may-theo-thiet-ke-4.jpg",
+      "mo_ta": "Đồng phục áo bếp may theo thiết kế",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 993,
+      "cao": 1598,
+      "ma": "ed0a151ac702324d"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-ao-bep-tap-de-nha-hang-1.jpg",
+      "mo_ta": "Đồng phục áo bếp + tạp dề nhà hàng",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1120,
+      "cao": 1572,
+      "ma": "ecab2c6eb643cac0"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-ao-bep-tap-de-nha-hang-2.jpg",
+      "mo_ta": "Đồng phục áo bếp + tạp dề nhà hàng",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1179,
+      "cao": 1315,
+      "ma": "6ef99b8dfdc677d2"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-ao-bep-tap-de-nha-hang-3.jpg",
+      "mo_ta": "Đồng phục áo bếp + tạp dề nhà hàng",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1179,
+      "cao": 1318,
+      "ma": "ab543897b994f123"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-ao-bep-tap-de-nha-hang-4.jpg",
+      "mo_ta": "Đồng phục áo bếp + tạp dề nhà hàng",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1139,
+      "cao": 1573,
+      "ma": "f50641670fd78451"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-gile-nha-hang-1.jpg",
+      "mo_ta": "Đồng phục gile nhà hàng",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1059,
+      "cao": 1217,
+      "ma": "6703de39b7924afc"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-gile-nha-hang-2.jpg",
+      "mo_ta": "Đồng phục gile nhà hàng",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 945,
+      "cao": 1376,
+      "ma": "03aa9dd297c90ca2"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-gile-nha-hang-3.jpg",
+      "mo_ta": "Đồng phục gile nhà hàng",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1125,
+      "cao": 1324,
+      "ma": "6e46418efac1bda0"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-gile-nha-hang-4.jpg",
+      "mo_ta": "Đồng phục gile nhà hàng",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1075,
+      "cao": 1478,
+      "ma": "87aa760ef6ef2376"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-gile-nha-hang-nau-1.jpg",
+      "mo_ta": "Đồng phục gile nhà hàng nâu",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1179,
+      "cao": 1153,
+      "ma": "718e6a049efe6b67"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-gile-nha-hang-nau-2.jpg",
+      "mo_ta": "Đồng phục gile nhà hàng nâu",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1119,
+      "cao": 1238,
+      "ma": "1bcea7c611179d99"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-gile-nha-hang-nau-3.jpg",
+      "mo_ta": "Đồng phục gile nhà hàng nâu",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1179,
+      "cao": 1257,
+      "ma": "cf3a40a9bdf6853d"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-gile-nha-hang-nau-4.jpg",
+      "mo_ta": "Đồng phục gile nhà hàng nâu",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1179,
+      "cao": 1410,
+      "ma": "6ed8ab90003960a7"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-goi-dau-duong-sinh-1.jpg",
+      "mo_ta": "Đồng phục gội đầu dưỡng sinh",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 920,
+      "cao": 1416,
+      "ma": "c55cdcb46a779750"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-goi-dau-duong-sinh-2.jpg",
+      "mo_ta": "Đồng phục gội đầu dưỡng sinh",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 987,
+      "cao": 1380,
+      "ma": "3b2dd0392a95ec8a"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-goi-dau-duong-sinh-3.jpg",
+      "mo_ta": "Đồng phục gội đầu dưỡng sinh",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1039,
+      "cao": 1510,
+      "ma": "c817054d8532f234"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-goi-dau-duong-sinh-4.jpg",
+      "mo_ta": "Đồng phục gội đầu dưỡng sinh",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1004,
+      "cao": 1600,
+      "ma": "2d32c62fd3cfa536"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-mau-be-tap-de-nau-1.jpg",
+      "mo_ta": "Đồng phục màu be + tạp dề nâu",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1024,
+      "cao": 1520,
+      "ma": "1e2d624176a35245"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-mau-be-tap-de-nau-2.jpg",
+      "mo_ta": "Đồng phục màu be + tạp dề nâu",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1065,
+      "cao": 1444,
+      "ma": "83189955b80b2701"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-mau-be-tap-de-nau-3.jpg",
+      "mo_ta": "Đồng phục màu be + tạp dề nâu",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1042,
+      "cao": 1499,
+      "ma": "d2a4a74b4ca7bf1f"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-mau-be-tap-de-nau-4.jpg",
+      "mo_ta": "Đồng phục màu be + tạp dề nâu",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1026,
+      "cao": 1600,
+      "ma": "965b9d5efb0ea77a"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-nha-hang-ao-phong-den-tap-de-kaki-do-nga-1.jpg",
+      "mo_ta": "Đồng phục nhà hàng áo phông đen + tạp dề kaki đỏ ngắn",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1179,
+      "cao": 1078,
+      "ma": "3ac42deba6425c14"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-nha-hang-ao-phong-den-tap-de-kaki-do-nga-2.jpg",
+      "mo_ta": "Đồng phục nhà hàng áo phông đen + tạp dề kaki đỏ ngắn",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1128,
+      "cao": 1354,
+      "ma": "7552e6a03d63d666"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-nha-hang-ao-phong-den-tap-de-kaki-do-nga-3.jpg",
+      "mo_ta": "Đồng phục nhà hàng áo phông đen + tạp dề kaki đỏ ngắn",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1111,
+      "cao": 1600,
+      "ma": "ee314d3a78e6abaa"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-nha-hang-ao-phong-den-tap-de-kaki-do-nga-4.jpg",
+      "mo_ta": "Đồng phục nhà hàng áo phông đen + tạp dề kaki đỏ ngắn",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1131,
+      "cao": 1259,
+      "ma": "be8648f4104d5911"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-nha-hang-co-tau-1.jpg",
+      "mo_ta": "Đồng phục nhà hàng cổ tàu",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 979,
+      "cao": 1456,
+      "ma": "4cefaa29c6e7f9a3"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-nha-hang-co-tau-2.jpg",
+      "mo_ta": "Đồng phục nhà hàng cổ tàu",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1063,
+      "cao": 1393,
+      "ma": "3d3152af6183f9d8"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-nha-hang-co-tau-3.jpg",
+      "mo_ta": "Đồng phục nhà hàng cổ tàu",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 993,
+      "cao": 1450,
+      "ma": "e9bf88645d4559df"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-nha-hang-co-tau-4.jpg",
+      "mo_ta": "Đồng phục nhà hàng cổ tàu",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 861,
+      "cao": 1416,
+      "ma": "d4bb1e651c3d537b"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-nha-hang-gile-1.jpg",
+      "mo_ta": "Đồng phục nhà hàng gile",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1104,
+      "cao": 1414,
+      "ma": "d83664ce201f7ecb"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-nha-hang-gile-2.jpg",
+      "mo_ta": "Đồng phục nhà hàng gile",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1054,
+      "cao": 1468,
+      "ma": "795066027a7f4d92"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-nha-hang-gile-3.jpg",
+      "mo_ta": "Đồng phục nhà hàng gile",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 983,
+      "cao": 1447,
+      "ma": "685265a28aed5126"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/dong-phuc-nha-hang-gile-4.jpg",
+      "mo_ta": "Đồng phục nhà hàng gile",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1039,
+      "cao": 1418,
+      "ma": "fcdbab61d4e80776"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/gile-1.jpg",
+      "mo_ta": "Đồng phục gile",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1179,
+      "cao": 1143,
+      "ma": "84666d71435d128e"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/gile-2.jpg",
+      "mo_ta": "Đồng phục gile",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1147,
+      "cao": 1422,
+      "ma": "4afed87297975ad0"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/gile-3.jpg",
+      "mo_ta": "Đồng phục gile",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1179,
+      "cao": 1049,
+      "ma": "1f1e4cbcb471d8ae"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/gile-4.jpg",
+      "mo_ta": "Đồng phục gile",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1179,
+      "cao": 1171,
+      "ma": "0c207838279ada6a"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/tap-de-1.jpg",
+      "mo_ta": "Tạp dề",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1057,
+      "cao": 1285,
+      "ma": "e647d9679d8b80f6"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/tap-de-2.jpg",
+      "mo_ta": "Tạp dề",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1104,
+      "cao": 1382,
+      "ma": "43497ad15923cfec"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/tap-de-3.jpg",
+      "mo_ta": "Tạp dề",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1179,
+      "cao": 1419,
+      "ma": "5668d2fb4fc09bb2"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/tap-de-4.jpg",
+      "mo_ta": "Tạp dề",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1179,
+      "cao": 1529,
+      "ma": "c42f5aaf78c5ba59"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/tap-de-nau-day-cheo-in-hinh-1.jpg",
+      "mo_ta": "Tạp dề nâu dây chéo in hình",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1070,
+      "cao": 1445,
+      "ma": "d9db1304dc10a0d9"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/tap-de-nau-day-cheo-in-hinh-2.jpg",
+      "mo_ta": "Tạp dề nâu dây chéo in hình",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1078,
+      "cao": 1443,
+      "ma": "7409c581edd8b6e5"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/tap-de-nau-day-cheo-in-hinh-3.jpg",
+      "mo_ta": "Tạp dề nâu dây chéo in hình",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1008,
+      "cao": 1449,
+      "ma": "caae9ea5467b1fb3"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/tap-de-nau-day-cheo-in-hinh-4.jpg",
+      "mo_ta": "Tạp dề nâu dây chéo in hình",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1025,
+      "cao": 1459,
+      "ma": "69e76c5072a24bf4"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/tap-de-tra-dau-1.jpg",
+      "mo_ta": "Tạp dề trà dâu",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1049,
+      "cao": 1299,
+      "ma": "816cd124d0d112f2"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/tap-de-tra-dau-2.jpg",
+      "mo_ta": "Tạp dề trà dâu",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1072,
+      "cao": 1477,
+      "ma": "23774927d0a97f23"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/tap-de-tra-dau-3.jpg",
+      "mo_ta": "Tạp dề trà dâu",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 989,
+      "cao": 1321,
+      "ma": "e227dc008ca82f65"
+    },
+    {
+      "anh": "/img/kho/nha-hang-y-te/tap-de-tra-dau-4.jpg",
+      "mo_ta": "Tạp dề trà dâu",
+      "nganh": "nha-hang-khach-san-y-te",
+      "rong": 1009,
+      "cao": 1426,
+      "ma": "658dcfa6a4d93420"
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   '@type': 'BlogPosting',
   headline: post.title,
   description: post.description,
-  image: img(post.image, 1200, 630),
+  image: (post.image.startsWith('/') ? site.url : '') + img(post.image, 1200, 630),
   datePublished: post.date,
   dateModified: post.date,
   inLanguage: 'vi',
