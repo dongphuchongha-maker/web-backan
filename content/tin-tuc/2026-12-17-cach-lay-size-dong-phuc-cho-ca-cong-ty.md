@@ -60,7 +60,7 @@ Một bảng tính tốt giúp bạn rà soát nhanh và tránh sót người. N
 
 Nên giao một người duy nhất quản lý bảng, các bộ phận chỉ gửi số liệu cho người đó.
 
-![Ba người mặc áo polo xanh dương cùng kiểu nhưng dáng người khác nhau](/img/kho/cong-so/dong-phuc-polo-xanh-doan-1.jpg "Cùng một mẫu áo polo, mỗi người có dáng người và cách mặc khác nhau")
+![Nam nhân viên mặc sơ mi xanh dài tay, khoanh tay trước ngực](/img/kho/cong-so/ao-so-mi-vai-kate-ao-may-tui-nguc-va-theu-logo-va-1.jpg "Khi thử áo mẫu, hãy xem vai áo, độ dài tay và tà áo")
 
 ## Bước 5: Thử áo mẫu theo từng nhóm dáng người
 
