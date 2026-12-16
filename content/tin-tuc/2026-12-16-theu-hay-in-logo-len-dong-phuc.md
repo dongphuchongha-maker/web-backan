@@ -3,8 +3,8 @@ tieu_de: Thêu hay in logo lên đồng phục: nên chọn cách nào?
 ngay: 2026-12-16
 mo_ta: So sánh thêu, in lụa, in chuyển nhiệt và in decal khi làm logo đồng phục, giúp bạn chọn cách phù hợp với loại vải, logo và cách giặt hằng ngày.
 nganh: cong-so-doanh-nghiep
-anh: 1620799139507-2a76f79a2f4d
-anh_mo_ta: Áo thun trắng cổ tròn
+anh: /img/kho/cong-so/so-mi-trang-vai-han-theu-logo-nguc-1.jpg
+anh_mo_ta: Nữ nhân viên mặc sơ mi trắng thêu logo ở ngực
 ---
 
 Logo là phần nhìn thấy đầu tiên trên một bộ đồng phục. Cùng một mẫu logo, làm bằng cách thêu hay in sẽ cho cảm giác rất khác nhau, và độ bền sau nhiều lần giặt cũng khác. Bài này giúp bạn so sánh các cách làm phổ biến để chọn đúng cho từng loại áo.

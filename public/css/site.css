@@ -513,3 +513,6 @@ p { margin: 0 0 var(--sp-2); max-width: var(--measure); text-wrap: pretty; }
 .article-cover img, .post-card-img img { object-position: 50% 22%; }
 .article-body figure img { height: auto; }
 .article-body figure.doc { max-width: 26rem; margin-inline: auto; }
+
+/* Ảnh tự chụp (v2.4): giữ phần đầu và thân người mẫu khi cắt khung */
+img[src^="/img/kho/"] { object-position: 50% 25%; }

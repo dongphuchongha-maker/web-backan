@@ -117,7 +117,7 @@ function loadOne(file) {
     date,
     description: data.mo_ta || text.slice(0, 160),
     cat,
-    image: data.anh || (cat ? cat.cover : '1673201229733-69d19c5c4a87'),
+    image: data.anh || (cat ? cat.cover : '/img/kho/cong-so/dong-phuc-polo-xanh-doan-1.jpg'),
     imageAlt: data.anh_mo_ta || (cat ? cat.coverAlt : ''),
     draft: data.nhap === true,
     html,

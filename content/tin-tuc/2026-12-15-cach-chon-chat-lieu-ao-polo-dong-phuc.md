@@ -3,8 +3,8 @@ tieu_de: Cách chọn chất liệu áo polo đồng phục: cotton, CVC hay pol
 ngay: 2026-12-15
 mo_ta: So sánh vải cotton, CVC, TC và poly cho áo polo đồng phục, giúp bạn chọn đúng loại vải theo môi trường làm việc, cách in logo và cách giặt.
 nganh: cong-so-doanh-nghiep
-anh: 1720514496268-44bb31c03815
-anh_mo_ta: Ba áo polo đồng phục xếp cạnh nhau
+anh: /img/kho/cong-so/ao-polo-den-1.jpg
+anh_mo_ta: Hai nhân viên nữ mặc áo polo đồng phục màu đen
 chu_de: Cách chọn chất liệu áo polo đồng phục: cotton, CVC hay poly
 ---
 

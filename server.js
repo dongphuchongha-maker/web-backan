@@ -63,7 +63,7 @@ app.use((req, res, next) => {
   res.locals.year = new Date().getFullYear();
   res.locals.currentPath = req.path;
   res.locals.canonical = site.url + (req.path === '/' ? '/' : req.path.replace(/\/+$/, ''));
-  res.locals.meta = { title: '', description: '', image: img('1673201229733-69d19c5c4a87', 1200, 630), type: 'website' };
+  res.locals.meta = { title: '', description: '', image: img('/img/kho/cong-so/dong-phuc-polo-xanh-doan-1.jpg', 1200, 630), type: 'website' };
   res.locals.formatDate = posts.formatDate;
   next();
 });
@@ -114,7 +114,7 @@ app.get('/gioi-thieu', (req, res) => {
   page(res, 'about', {
     title: `Về chúng tôi | ${site.name}`,
     description: `${site.name} cung cấp giải pháp đồng phục trọn gói: tư vấn, thiết kế, chọn chất liệu, sản xuất và giao hàng toàn quốc.`,
-    image: img('1770196009760-bead9eb10514', 1200, 630),
+    image: img('/img/kho/bao-ho/ao-bao-ho-lao-dong-xanh-ya-phoi-xam-2.jpg', 1200, 630),
   });
 });
 
