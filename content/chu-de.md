@@ -1,7 +1,7 @@
 # Danh sách chủ đề bài viết
 
-AI viết bài lấy chủ đề đầu tiên chưa đánh dấu `[ ]`, viết xong thì đổi thành `[x]` và ghi tên file.
-Bạn có thể thêm, xóa hoặc đổi thứ tự chủ đề bất cứ lúc nào.
+AI viết bài lấy chủ đề `[ ]` đầu tiên chưa có bài (kể cả bài đang chờ duyệt), xem mục 4 của HUONG-DAN-VIET-BAI.md.
+Bạn có thể thêm, xóa hoặc đổi thứ tự chủ đề bất cứ lúc nào. Đánh dấu `[x]` để AI bỏ qua một chủ đề.
 
 ## Công sở và doanh nghiệp
 - [x] Cách chọn chất liệu áo polo đồng phục: cotton, CVC hay poly (2026-12-15-cach-chon-chat-lieu-ao-polo-dong-phuc.md)

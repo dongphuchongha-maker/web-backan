@@ -30,6 +30,7 @@ anh_mo_ta: Ba áo polo đồng phục xếp cạnh nhau
 | `anh` | Không | Ảnh bìa: mã ảnh có sẵn trong `src/catalog.js` (giá trị `image` hoặc `cover`), hoặc ảnh thật `/img/ten-anh.jpg` trong `public/img`. Bỏ trống thì dùng ảnh bìa của ngành |
 | `anh_mo_ta` | Nên có | Mô tả ngắn nội dung ảnh |
 | `nhap` | Không | Ghi `nhap: true` để ẩn bài |
+| `chu_de` | Có với bài AI viết | Nguyên văn chủ đề lấy từ `content/chu-de.md` |
 
 - Nội dung bài viết bằng Markdown: `## Tiêu đề mục`, `### Tiêu đề nhỏ`, `**chữ đậm**`, danh sách `- `, bảng, `> trích dẫn`.
 - Không dùng HTML trong bài. Website sẽ hiện HTML thành chữ thường.
@@ -63,9 +64,15 @@ Thông tin công ty chỉ lấy từ `src/site.js`: tên, hotline, Zalo, email, 
 
 ## 4. Chọn chủ đề
 
-- Lấy chủ đề đầu tiên chưa đánh dấu trong `content/chu-de.md`, rồi đổi `- [ ]` thành `- [x]` và ghi tên file bài ở cuối dòng.
-- Trước khi viết, đọc tiêu đề các bài đã có trong `content/tin-tuc/` để không viết trùng ý.
+- Chủ đề **đã dùng** gồm:
+  - các dòng đã đánh dấu `- [x]` trong `content/chu-de.md` trên nhánh `main` và trên mọi nhánh `bai-viet/*`;
+  - giá trị `chu_de:` của mọi bài trong `content/tin-tuc/` trên nhánh `main`;
+  - giá trị `chu_de:` của mọi bài trên các nhánh `bai-viet/*` còn trên GitHub (bài đang chờ duyệt).
+- Lấy dòng `- [ ]` đầu tiên trong `content/chu-de.md` mà chưa dùng. Ghi nguyên văn chữ của dòng đó (bỏ `- [ ] `) vào khóa `chu_de:` ở đầu bài.
+- **Không sửa `content/chu-de.md`** trong bài gửi duyệt, để các bài chờ duyệt không đụng nhau khi Merge. Việc đánh dấu `[x]` do người làm khi rảnh, không bắt buộc.
+- Trước khi viết, đọc tiêu đề các bài đã có (và đang chờ duyệt) để không viết trùng ý.
 - Nếu hết chủ đề, không tự viết bài. Thay vào đó, đề xuất 20 chủ đề mới trong phần mô tả yêu cầu duyệt.
+- Bỏ một bài chờ duyệt mà muốn AI viết lại chủ đề đó: bấm **Close pull request**, rồi bấm **Delete branch**.
 
 ## 5. Kiểm tra trước khi gửi duyệt
 
