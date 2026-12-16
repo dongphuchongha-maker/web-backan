@@ -5,6 +5,8 @@
 feedback
 
 # Thương hiệu, doanh nghiệp
+# (16/12/2026: 10 thư mục áo khoác mang tên hãng đã được nhập riêng, đặt tên theo màu,
+#  bỏ ảnh in tên hãng to sau lưng. Giữ các chữ dưới đây để không bị nhập trùng.)
 khoác aha
 l&t
 grap
