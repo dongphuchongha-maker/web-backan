@@ -1,0 +1,37 @@
+# Thư mục ảnh có tên chứa một trong các chữ dưới đây sẽ KHÔNG được đưa vào kho ảnh.
+# Mỗi dòng một chữ, không phân biệt hoa thường. Dòng bắt đầu bằng # là ghi chú.
+# Lý do: ảnh chụp tin nhắn khách hàng, áo in logo thương hiệu/tổ chức khác hoặc hình người thật.
+
+feedback
+
+# Thương hiệu, doanh nghiệp
+khoác aha
+l&t
+grap
+kangaroo
+kfc
+mixue
+tp bank
+vib
+vinanphone
+điện máy xanh
+wisecom
+antan
+vitatree
+fpt
+huyndai
+mộc châu milk
+nous
+ocean bank
+thế giới di động
+vinfast
+mek-tex
+măm my
+nano life
+lòng chất
+đen hd
+
+# Tổ chức, hình người thật
+chữ thập đỏ
+công đoàn
+minh tuệ

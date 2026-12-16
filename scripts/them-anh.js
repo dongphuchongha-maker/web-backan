@@ -3,7 +3,9 @@
  * Thêm ảnh vào kho ảnh của website (dùng cho bài Tin tức).
  *
  *   npm run anh -- "C:\đường\dẫn\thư mục ảnh"
- *   npm run anh -- "C:\...\thư mục" --toi-da 4 --bo-qua "feedback,KFC"
+ *   npm run anh -- "C:\...\thư mục" --toi-da 3 --bo-qua "chữ1,chữ2"
+ *
+ * Thư mục có tên chứa một chữ trong content/kho-anh-bo-qua.txt sẽ bị bỏ qua.
  *
  * - Mỗi thư mục con chứa ảnh là một mẫu. Tên thư mục chính là mô tả ảnh,
  *   nên hãy đặt tên thư mục theo mẫu, ví dụ "áo bếp đỏ phối đen cộc tay".
@@ -26,8 +28,11 @@ const KHO_DIR = path.join(ROOT, 'public', 'img', 'kho');
 const KHO_JSON = path.join(ROOT, 'content', 'kho-anh.json');
 const IMG_RE = /\.(jpe?g|png)$/i;
 
-// Thư mục có tên chứa các chữ này sẽ bị bỏ qua (không phân biệt hoa thường).
-const BO_QUA_MAC_DINH = ['feedback'];
+// Thư mục có tên chứa các chữ trong file này sẽ bị bỏ qua (không phân biệt hoa thường).
+const BO_QUA_FILE = path.join(ROOT, 'content', 'kho-anh-bo-qua.txt');
+const BO_QUA_MAC_DINH = fs.existsSync(BO_QUA_FILE)
+  ? fs.readFileSync(BO_QUA_FILE, 'utf8').split(/\r?\n/).map((l) => l.trim()).filter((l) => l && !l.startsWith('#'))
+  : ['feedback'];
 
 const NGANH_THEO_TU = [
   ['bao-ho-lao-dong', /bảo hộ|phản quang|công nhân|kỹ sư/],
@@ -49,7 +54,7 @@ function parseArgs(argv) {
     else if (a === '--bo-qua') out.boQua.push(...String(argv[++i] || '').split(',').map((s) => s.trim()).filter(Boolean));
     else out.dirs.push(a);
   }
-  out.boQua = out.boQua.map((s) => s.toLowerCase());
+  out.boQua = out.boQua.map((s) => s.normalize('NFC').toLowerCase());
   return out;
 }
 
@@ -143,7 +148,7 @@ function main() {
       const rel = path.relative(goc, dir);
       const parts = rel.split(path.sep);
       const leaf = parts[parts.length - 1];
-      if (opt.boQua.some((w) => rel.toLowerCase().includes(w))) { boQua.push(rel); continue; }
+      if (opt.boQua.some((w) => rel.normalize('NFC').toLowerCase().includes(w))) { boQua.push(rel); continue; }
       const nganh = nganhCho(leaf, parts[0]);
       const mo = moTa(leaf);
       const slug = slugify(leaf) || 'anh';

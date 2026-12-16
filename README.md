@@ -63,11 +63,11 @@ Thêm ảnh mới (chỉ chạy trên máy Windows):
 2. Chạy lệnh:
 
    ```powershell
-   npm run anh -- "C:\Users\ADMIN\Downloads\TỔNG HỢP CÁC LOẠI ĐỒNG PHỤC TỰ CHỤP" --bo-qua "khoác aha,l&t,grap,kangaroo,kfc,mixue,tp bank,vib,vinanphone,điện máy xanh,wisecom,antan,vitatree"
+   npm run anh -- "C:\Users\ADMIN\Downloads\TỔNG HỢP CÁC LOẠI ĐỒNG PHỤC TỰ CHỤP" --toi-da 3
    ```
 
-   - Mỗi mẫu lấy tối đa 4 ảnh (đổi bằng `--toi-da 6`). Ảnh được xoay đúng chiều, thu nhỏ còn cạnh dài 1600 px và xóa thông tin GPS trong ảnh.
-   - Thư mục `feedback` luôn bị bỏ qua. `--bo-qua` bỏ thêm các thư mục có tên chứa những chữ đó (ở đây là áo in logo thương hiệu lớn hoặc tên khách hàng).
+   - Mỗi mẫu lấy tối đa 3 ảnh khi có `--toi-da 3` (mặc định 4). Ảnh được xoay đúng chiều, thu nhỏ còn cạnh dài 1600 px và xóa thông tin GPS trong ảnh.
+   - Thư mục có tên chứa một chữ trong `content/kho-anh-bo-qua.txt` sẽ bị bỏ qua (ảnh feedback, áo in logo thương hiệu hoặc tổ chức khác). Muốn bỏ thêm mẫu nào thì thêm một dòng vào file đó.
    - Ảnh đã có trong kho thì không thêm lại, nên chạy lại nhiều lần vẫn an toàn.
 3. Chạy `npm run check`, rồi commit và push để đưa ảnh lên GitHub.
 
