@@ -29,6 +29,25 @@
     </div>
   </section>
 
+  <section class="section section-tint" id="mau-tieu-bieu" aria-labelledby="tb-title">
+    <div class="wrap">
+      <div class="section-head section-head-center">
+        <div class="lede">
+          <h2 id="tb-title">Những mẫu đồng phục tiêu biểu</h2>
+          <p>Ảnh chụp thật sản phẩm xưởng đã may. Bấm vào mẫu để xem chất liệu và mẫu cùng loại.</p>
+        </div>
+      </div>
+      <ul class="tb-grid">
+        <% tieuBieu.forEach(t => { %>
+        <li><a class="tb" href="<%= t.href %>">
+          <img src="<%= img(t.image, 600, 800) %>" alt="<%= t.alt %>" width="600" height="800" loading="lazy" decoding="async">
+          <span class="tb-name"><%= t.name %></span>
+        </a></li>
+        <% }) %>
+      </ul>
+    </div>
+  </section>
+
   <section class="section" id="san-pham" aria-labelledby="sp-title">
     <div class="wrap">
       <div class="section-head">

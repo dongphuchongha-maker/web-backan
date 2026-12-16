@@ -8,7 +8,7 @@ const compression = require('compression');
 const { rateLimit } = require('express-rate-limit');
 
 const { site, img, quoteOptions } = require('./src/site');
-const { categories, bySlug, featured } = require('./src/catalog');
+const { categories, bySlug, featured, tieuBieu } = require('./src/catalog');
 const leads = require('./src/leads');
 const posts = require('./src/posts');
 const pkg = require('./package.json');
@@ -78,7 +78,7 @@ app.get('/', (req, res) => {
   page(res, 'home', {
     title: `${site.name}: may đồng phục công sở, học sinh, bảo hộ, nhà hàng`,
     description: 'Tư vấn, thiết kế và may đồng phục cho doanh nghiệp, trường học, nhà máy, nhà hàng, khách sạn và cơ sở y tế. Nhận báo giá qua Zalo 0968 947 251.',
-  }, { featured: featured(), latestPosts: posts.published().slice(0, 3) });
+  }, { featured: featured(), tieuBieu, latestPosts: posts.published().slice(0, 3) });
 });
 
 app.get('/san-pham', (req, res) => {

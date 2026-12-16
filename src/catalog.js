@@ -94,4 +94,16 @@ function featured() {
   });
 }
 
-module.exports = { categories, bySlug, featured };
+/** Mẫu đồng phục tiêu biểu ở trang chủ: tên, đường dẫn, ảnh trong kho ảnh tự chụp */
+const tieuBieu = [
+  { name: 'Áo polo đồng phục công ty', href: '/san-pham/cong-so-doanh-nghiep/ao-polo-dong-phuc', image: '/img/kho/cong-so/polo-xanh-3.jpg', alt: 'Hai nhân viên nữ mặc áo polo xanh dương, giơ ngón tay cái' },
+  { name: 'Sơ mi đồng phục công sở', href: '/san-pham/cong-so-doanh-nghiep/so-mi-cong-so-nu', image: '/img/kho/cong-so/ao-so-mi-vai-kate-mau-xanh-3.jpg', alt: 'Hai nữ nhân viên mặc sơ mi xanh vải kate với chân váy đen' },
+  { name: 'Áo khoác đồng phục', href: '/san-pham/cong-so-doanh-nghiep/ao-khoac-dong-phuc', image: '/img/kho/cong-so/dong-phuc-ao-khoac-xanh-ya-phoi-xanh-doan-2.jpg', alt: 'Một nam một nữ mặc áo khoác gió xanh phối xanh đậm' },
+  { name: 'Áo lớp, áo họp lớp', href: '/san-pham/hoc-sinh-mam-non/ao-lop-hop-lop', image: '/img/kho/hoc-sinh/ao-hop-lop-do-phoi-co-trang-in-hinh-1.jpg', alt: 'Đôi bạn mặc áo lớp đỏ in chữ sau lưng, cổ trắng' },
+  { name: 'Đồng phục học sinh, mầm non', href: '/san-pham/hoc-sinh-mam-non', image: '/img/kho/hoc-sinh/dong-phuc-truong-mau-giao-trang-cotton-phoi-vang-1.jpg', alt: 'Hai cô giáo mặc áo polo trắng phối cổ vàng cạnh cây thông' },
+  { name: 'Đồng phục bảo hộ lao động', href: '/san-pham/bao-ho-lao-dong', image: '/img/kho/bao-ho/dong-phuc-bao-ho-xanh-doan-phoi-ghi-xam-4.jpg', alt: 'Thợ mặc áo bảo hộ xanh phối ghi xám có dải phản quang tại xưởng' },
+  { name: 'Đồng phục nhà hàng, khách sạn', href: '/san-pham/nha-hang-khach-san-y-te', image: '/img/kho/nha-hang-y-te/tap-de-dai-vai-kaki-den-phoi-do-2.jpg', alt: 'Hai nhân viên phục vụ mặc áo đen phối đỏ với tạp dề dài' },
+  { name: 'Đồng phục spa, y tế', href: '/san-pham/nha-hang-khach-san-y-te/dong-phuc-spa', image: '/img/kho/nha-hang-y-te/bo-spa-vai-cotton-lanh-han-mau-tim-than-phoi-mau-x-2.jpg', alt: 'Nhân viên spa mặc bộ cotton lạnh tím than phối xanh' },
+];
+
+module.exports = { categories, bySlug, featured, tieuBieu };

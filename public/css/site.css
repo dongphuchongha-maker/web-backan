@@ -516,3 +516,17 @@ p { margin: 0 0 var(--sp-2); max-width: var(--measure); text-wrap: pretty; }
 
 /* Ảnh tự chụp (v2.4): giữ phần đầu và thân người mẫu khi cắt khung */
 img[src^="/img/kho/"] { object-position: 50% 25%; }
+
+/* v2.5 mẫu tiêu biểu */
+.section-head-center { justify-content: center; text-align: center; }
+.section-head-center .lede { margin-inline: auto; max-width: 46rem; }
+.section-head-center .lede h2 { text-wrap: balance; }
+.section-head-center .lede p { max-width: 34rem; margin-inline: auto; }
+.tb-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--sp-2); }
+.tb { position: relative; display: block; aspect-ratio: 3 / 4; border-radius: var(--r-lg); overflow: hidden; background: var(--cotton); text-decoration: none; box-shadow: var(--shadow); }
+.tb img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; transition: transform .6s var(--ease); }
+.tb-name { position: absolute; inset: auto 0 0 0; min-height: 3.5rem; display: flex; align-items: center; justify-content: center; padding: .625rem .75rem; background: rgba(20,34,74,.9); color: #fff; font-weight: 600; font-size: 1rem; line-height: 1.3; text-align: center; transition: background-color .25s var(--ease), color .25s var(--ease); }
+.tb:hover img { transform: scale(1.05); }
+.tb:hover .tb-name, .tb:focus-visible .tb-name { background: var(--mint); color: var(--cham); }
+@media (max-width: 1024px) { .tb-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .tb-grid { gap: .75rem; } .tb { border-radius: var(--r-sm); } .tb-name { min-height: 3rem; font-size: .875rem; padding: .5rem; } }
