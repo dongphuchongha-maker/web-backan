@@ -6,6 +6,7 @@
 <title><%= meta.title || site.name %></title>
 <% if (meta.description) { %><meta name="description" content="<%= meta.description %>"><% } %>
 <% if (meta.noindex) { %><meta name="robots" content="noindex, nofollow"><% } %>
+<% if (site.googleVerification && currentPath === '/') { %><meta name="google-site-verification" content="<%= site.googleVerification %>"><% } %>
 <link rel="canonical" href="<%= canonical %>">
 <meta property="og:type" content="<%= meta.type || 'website' %>">
 <meta property="og:locale" content="vi_VN">

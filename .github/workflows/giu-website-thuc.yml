@@ -1,0 +1,19 @@
+# Gói Render miễn phí cho website "ngủ" sau 15 phút không có người vào,
+# lần mở sau phải chờ khoảng 50 giây (Google cũng có thể bỏ qua trang).
+# Việc này gọi website mỗi 10 phút để website luôn thức. Repo công khai nên GitHub không tính phí.
+name: Giữ website luôn thức
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Gọi website
+        run: curl -fsS -m 120 -o /dev/null -w "%{http_code} %{time_total}s\n" https://dongphuc-backan.onrender.com/healthz
