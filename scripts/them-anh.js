@@ -193,6 +193,8 @@ function main() {
   ghiKho(kho);
   const mb = kho.reduce((s, k) => s + fs.statSync(path.join(ROOT, 'public', k.anh)).size, 0) / 1048576;
   console.log(`Đã thêm ${them} ảnh. Kho hiện có ${kho.length} ảnh, ${mb.toFixed(1)} MB.`);
+  // Tạo ảnh nhỏ cho mẫu mới (trang "Mẫu đồng phục").
+  spawnSync(process.execPath, [path.join(__dirname, "anh-nho.js")], { stdio: "inherit" });
 }
 
 main();

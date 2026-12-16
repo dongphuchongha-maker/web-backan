@@ -136,3 +136,12 @@
     });
   });
 })();
+
+// Trang "Mẫu đã may" trên điện thoại: cuộn hàng danh mục tới mục đang chọn.
+(function () {
+  var cur = document.querySelector('.mau-cats a[aria-current]');
+  var row = cur && cur.closest('.mau-cats');
+  if (!row || row.scrollWidth <= row.clientWidth) return;
+  var c = cur.getBoundingClientRect(), r = row.getBoundingClientRect();
+  row.scrollLeft += (c.left - r.left) - (r.width - c.width) / 2;
+})();

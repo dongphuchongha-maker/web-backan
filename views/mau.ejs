@@ -1,0 +1,66 @@
+<%- include('partials/head') %>
+<%
+  const trangUrl = (n) => goc + (n > 1 ? '?trang=' + n : '');
+  const soTrang = [];
+  for (let i = 1; i <= p.tong; i++) {
+    if (i === 1 || i === p.tong || Math.abs(i - p.trang) <= 1) soTrang.push(i);
+    else if (soTrang[soTrang.length - 1] !== '…') soTrang.push('…');
+  }
+%>
+<main id="noi-dung">
+  <section class="section mau-page">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><% if (dm) { %><a href="/mau-dong-phuc">Mẫu đã may</a><span aria-hidden="true">/</span><span aria-current="page"><%= dm.name %></span><% } else { %><span aria-current="page">Mẫu đã may</span><% } %></nav>
+
+      <div class="mau-layout">
+        <aside class="mau-side" aria-labelledby="dm-title">
+          <h2 id="dm-title" class="mau-side-title">Danh mục mẫu</h2>
+          <ul class="mau-cats">
+            <li><a href="/mau-dong-phuc"<% if (!dm) { %> aria-current="page"<% } %>><span>Tất cả mẫu</span><span class="mau-count"><%= tong %></span></a></li>
+            <% danhMuc.forEach(d => { %>
+            <li><a href="/mau-dong-phuc/<%= d.slug %>"<% if (dm && dm.slug === d.slug) { %> aria-current="page"<% } %>><span><%= d.name %></span><span class="mau-count"><%= d.mau.length %></span></a></li>
+            <% }) %>
+          </ul>
+          <div class="mau-side-cta">
+            <p>Chưa thấy mẫu ưng ý? Gửi ảnh mẫu bạn có, xưởng may theo.</p>
+            <a class="btn btn-mint" href="<%= site.zalo.link %>" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>Gửi mẫu qua Zalo</a>
+          </div>
+        </aside>
+
+        <div class="mau-main">
+          <header class="mau-head">
+            <h1><%= dm ? dm.name : 'Mẫu đồng phục đã may' %></h1>
+            <p class="page-lead"><%= dm ? dm.intro : 'Ảnh chụp thật các mẫu xưởng đã may cho khách. Mẫu nào cũng đổi được màu vải, kiểu cổ và logo theo đơn vị của bạn.' %></p>
+            <p class="mau-result" aria-live="polite">Hiển thị <%= p.tu %>–<%= p.den %> của <%= p.dem %> mẫu</p>
+          </header>
+
+          <ul class="mau-grid">
+            <% p.items.forEach((m, i) => { %>
+            <li class="mau-card">
+              <a href="<%= m.href %>">
+                <div class="mau-card-img">
+                  <img src="<%= m.thumb %>" alt="<%= m.name %>" width="600" height="800" <%- i < 3 ? 'fetchpriority="high"' : 'loading="lazy"' %> decoding="async">
+                  <% if (m.anh.length > 1) { %><span class="mau-badge"><%= m.anh.length %> ảnh</span><% } %>
+                </div>
+                <% if (!dm) { %><span class="mau-card-cat"><%= m.danhMuc.name %></span><% } %>
+                <h3><%= m.name %></h3>
+              </a>
+            </li>
+            <% }) %>
+          </ul>
+
+          <% if (p.tong > 1) { %>
+          <nav class="pager" aria-label="Phân trang">
+            <% if (p.trang > 1) { %><a class="pager-step" href="<%= trangUrl(p.trang - 1) %>" rel="prev">← Trước</a><% } %>
+            <% soTrang.forEach(n => { if (n === '…') { %><span class="pager-gap" aria-hidden="true">…</span><% } else if (n === p.trang) { %><span class="pager-num" aria-current="page"><%= n %></span><% } else { %><a class="pager-num" href="<%= trangUrl(n) %>" aria-label="Trang <%= n %>"><%= n %></a><% } }) %>
+            <% if (p.trang < p.tong) { %><a class="pager-step" href="<%= trangUrl(p.trang + 1) %>" rel="next">Sau →</a><% } %>
+          </nav>
+          <% } %>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <%- include('partials/quote-section', { form: { loai: dm ? dm.loai : '' } }) %>
+</main>
+<%- include('partials/footer') %>

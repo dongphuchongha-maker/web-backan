@@ -29,6 +29,9 @@ function checkKhoAnh() {
   try { list = JSON.parse(fs.readFileSync(posts.KHO_JSON, 'utf8')).anh; } catch (e) { return ok(false, 'content/kho-anh.json không đọc được: ' + e.message); }
   const bad = list.filter((a) => !a.anh || !a.anh.startsWith('/img/kho/') || !fs.existsSync(path.join(__dirname, '..', 'public', a.anh)) || !a.mo_ta || !bySlug.get(a.nganh) || !(a.rong > 0 && a.cao > 0));
   ok(!bad.length, `${list.length} ảnh đều có file, mô tả, ngành và kích thước` + (bad.length ? ': lỗi ' + bad.slice(0, 5).map((a) => a.anh).join(', ') : ''));
+  const tatCa = require('../src/mau').build().tatCa;
+  const thieu = tatCa.filter((m) => m.thumb === m.cover);
+  ok(!thieu.length, `${tatCa.length} mẫu đều có ảnh nhỏ` + (thieu.length ? `: thiếu ${thieu.length}, hãy chạy npm run anh-nho` : ''));
 }
 
 function checkPostFiles() {
@@ -40,6 +43,8 @@ function checkPostFiles() {
   const validPaths = new Set(['/', '/san-pham', '/tin-tuc', '/gioi-thieu', '/ho-tro', '/lien-he', '/bao-gia']);
   categories.forEach((c) => { validPaths.add('/san-pham/' + c.slug); c.products.forEach((p) => validPaths.add(`/san-pham/${c.slug}/${p.slug}`)); });
   files.forEach((f) => validPaths.add('/tin-tuc/' + (f.match(posts.FILE_RE) || [])[2]));
+  validPaths.add('/mau-dong-phuc');
+  require('../src/mau').build().danhMuc.forEach((d) => { validPaths.add('/mau-dong-phuc/' + d.slug); d.mau.forEach((m) => validPaths.add(m.href)); });
   const slugs = new Set();
   const imgOk = (v) => (v.startsWith('/img/') ? fs.existsSync(path.join(__dirname, '..', 'public', v)) : knownImages.has(v));
   const PRICE = /\d[\d.,]*\s*(đ(?![\p{L}])|đồng|vnđ|vnd|k(?![\p{L}])|nghìn|ngàn|triệu)|giá (chỉ|từ|rẻ nhất|ưu đãi)/iu;
@@ -83,6 +88,8 @@ const server = app.listen(0, async () => {
       pages.push(`/san-pham/${c.slug}`);
       c.products.forEach((p) => pages.push(`/san-pham/${c.slug}/${p.slug}`));
     });
+    pages.push('/mau-dong-phuc', '/mau-dong-phuc?trang=2');
+    require('../src/mau').build().danhMuc.forEach((d) => pages.push('/mau-dong-phuc/' + d.slug, d.mau[0].href));
     for (const p of pages) {
       const r = await fetch(base + p);
       const body = await r.text();

@@ -1,0 +1,51 @@
+<%- include('partials/head') %>
+<main id="noi-dung">
+  <section class="section product-page">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="/mau-dong-phuc">Mẫu đã may</a><span aria-hidden="true">/</span><a href="/mau-dong-phuc/<%= dm.slug %>"><%= dm.name %></a><span aria-hidden="true">/</span><span aria-current="page"><%= m.name %></span></nav>
+      <div class="pd-grid">
+        <div class="mau-gallery<%= m.anh.length === 1 ? ' mot-anh' : '' %>">
+          <% m.anh.forEach((a, i) => { %>
+          <figure class="<%= i === 0 ? 'mau-gallery-main' : '' %>">
+            <img src="<%= a.anh %>" alt="<%= m.name %>, ảnh <%= i + 1 %>" width="<%= a.rong %>" height="<%= a.cao %>" <%- i === 0 ? 'fetchpriority="high"' : 'loading="lazy"' %> decoding="async">
+          </figure>
+          <% }) %>
+        </div>
+        <div class="pd-info">
+          <a class="pd-cat" href="/mau-dong-phuc/<%= dm.slug %>"><%= dm.name %></a>
+          <h1 class="mau-title"><%= m.name %></h1>
+          <p class="page-lead">Mẫu xưởng đã may cho khách, ảnh chụp thật. Bạn có thể giữ nguyên mẫu hoặc đổi màu, kiểu cổ và logo theo đơn vị.</p>
+          <dl class="pd-specs">
+            <div><dt>Danh mục</dt><dd><%= dm.name %></dd></div>
+            <div><dt>Màu sắc</dt><dd>Giữ như ảnh hoặc đổi theo màu nhận diện của đơn vị</dd></div>
+            <div><dt>Logo</dt><dd>Thêu vi tính, in chuyển nhiệt hoặc in lụa</dd></div>
+            <div><dt>Size</dt><dd>Đủ size nam, nữ; nhận may theo số đo</dd></div>
+            <div><dt>Giá</dt><dd>Báo giá theo chất liệu và số lượng</dd></div>
+          </dl>
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="/bao-gia?loai=<%= encodeURIComponent(dm.loai) %>&amp;mau=<%= encodeURIComponent(m.name) %>">Nhận báo giá mẫu này</a>
+            <a class="btn btn-line" href="<%= site.zalo.link %>" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>Hỏi qua Zalo</a>
+          </div>
+          <p class="pd-note">Khi nhắn Zalo, bạn gửi kèm tên mẫu “<%= m.name %>” để được tư vấn nhanh.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <% if (lienQuan.length) { %>
+  <section class="section section-tint" aria-labelledby="lq-title">
+    <div class="wrap">
+      <div class="section-head"><div class="lede"><h2 id="lq-title">Mẫu cùng danh mục</h2></div><a class="btn btn-line" href="/mau-dong-phuc/<%= dm.slug %>">Xem tất cả <%= dm.mau.length %> mẫu</a></div>
+      <ul class="mau-grid mau-grid-4">
+        <% lienQuan.forEach(x => { %>
+        <li class="mau-card"><a href="<%= x.href %>">
+          <div class="mau-card-img"><img src="<%= x.thumb %>" alt="<%= x.name %>" width="600" height="800" loading="lazy" decoding="async"><% if (x.anh.length > 1) { %><span class="mau-badge"><%= x.anh.length %> ảnh</span><% } %></div>
+          <h3><%= x.name %></h3>
+        </a></li>
+        <% }) %>
+      </ul>
+    </div>
+  </section>
+  <% } %>
+</main>
+<%- include('partials/footer') %>

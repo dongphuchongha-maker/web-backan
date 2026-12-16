@@ -53,6 +53,16 @@ Viết trên GitHub: vào thư mục `content/tin-tuc`, bấm **Add file > Creat
 
 **AI viết bài hằng ngày:** một tác vụ hẹn giờ của Claude Code đọc `content/chu-de.md`, viết bài theo hướng dẫn trên và gửi lên GitHub thành yêu cầu duyệt (Pull Request). Bạn đọc rồi bấm **Merge** để đăng, hoặc **Close** để bỏ. Thêm, bớt chủ đề trong `content/chu-de.md`.
 
+### Trang "Mẫu đã may" (/mau-dong-phuc)
+
+Trang này tự dựng từ kho ảnh tự chụp: mỗi thư mục mẫu là một sản phẩm, ảnh trong thư mục là bộ ảnh của mẫu đó.
+Mẫu được xếp vào danh mục (polo, áo phông, sơ mi, áo khoác, áo lớp, bảo hộ, nhà hàng, áo bếp, tạp dề, spa)
+theo từ khoá trong tên thư mục; luật xếp nằm ở `src/mau.js` (mảng `DANH_MUC`).
+
+- Thêm ảnh bằng `npm run anh` như bên dưới: mẫu mới tự hiện, ảnh nhỏ cho thẻ mẫu cũng tự tạo.
+- Nếu chỉ sửa `content/kho-anh.json` bằng tay, chạy thêm `npm run anh-nho` để tạo hoặc dọn ảnh nhỏ.
+- Muốn một mẫu về đúng danh mục, đặt tên thư mục có từ khoá của danh mục đó (ví dụ "tạp dề", "áo bếp", "sơ mi").
+
 ### Kho ảnh tự chụp cho bài viết
 
 AI viết bài lấy ảnh bìa và ảnh trong bài từ kho ảnh `public/img/kho/`, danh sách nằm ở `content/kho-anh.json`.

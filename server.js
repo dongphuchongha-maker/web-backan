@@ -9,6 +9,7 @@ const { rateLimit } = require('express-rate-limit');
 
 const { site, img, quoteOptions } = require('./src/site');
 const { categories, bySlug, featured, tieuBieu } = require('./src/catalog');
+const mau = require('./src/mau');
 const leads = require('./src/leads');
 const posts = require('./src/posts');
 const pkg = require('./package.json');
@@ -108,6 +109,40 @@ app.get('/san-pham/:cat/:product', (req, res, next) => {
     description: `${product.name}: ${product.desc}. Chất liệu ${product.materials}. Thêu, in logo theo yêu cầu, nhận báo giá qua Zalo.`,
     image: img(product.image, 1200, 630),
   }, { cat, product, related });
+});
+
+// ---------- Mẫu đồng phục (từ kho ảnh tự chụp) ----------
+function trangMau(req, res, next, dm) {
+  const kho = mau.build();
+  const list = dm ? dm.mau : kho.tatCa;
+  const p = mau.phanTrang(list, req.query.trang);
+  if (!p) return next();
+  const goc = dm ? `/mau-dong-phuc/${dm.slug}` : '/mau-dong-phuc';
+  res.locals.canonical = site.url + goc + (p.trang > 1 ? `?trang=${p.trang}` : '');
+  const ten = dm ? dm.name : 'Mẫu đồng phục';
+  page(res, 'mau', {
+    title: `${ten}: ${list.length} mẫu chụp thật${p.trang > 1 ? ` (trang ${p.trang})` : ''} | ${site.name}`,
+    description: dm ? dm.intro : `${list.length} mẫu đồng phục xưởng đã may: polo, áo phông, sơ mi, áo khoác, áo lớp, bảo hộ, nhà hàng, spa. Đổi được màu và logo, nhận báo giá qua Zalo.`,
+    image: (p.items[0] && p.items[0].cover) || res.locals.meta.image,
+  }, { dm, danhMuc: kho.danhMuc, tong: kho.tatCa.length, p, goc });
+}
+app.get('/mau-dong-phuc', (req, res, next) => trangMau(req, res, next, null));
+app.get('/mau-dong-phuc/:dm', (req, res, next) => {
+  const dm = mau.build().bySlug.get(req.params.dm);
+  if (!dm || !dm.mau.length) return next();
+  trangMau(req, res, next, dm);
+});
+app.get('/mau-dong-phuc/:dm/:mau', (req, res, next) => {
+  const dm = mau.build().bySlug.get(req.params.dm);
+  const m = dm && dm.mau.find((x) => x.slug === req.params.mau);
+  if (!m) return next();
+  const i = dm.mau.indexOf(m);
+  const lienQuan = [...dm.mau.slice(i + 1), ...dm.mau.slice(0, i)].slice(0, 4);
+  page(res, 'mau-chi-tiet', {
+    title: `${m.name} | ${site.name}`,
+    description: `${m.name}: mẫu ${dm.name.toLowerCase()} xưởng đã may, ${m.anh.length} ảnh chụp thật. Đổi được màu vải, kiểu cổ, vị trí logo. Nhận báo giá qua Zalo.`,
+    image: m.cover,
+  }, { dm, m, lienQuan });
 });
 
 app.get('/gioi-thieu', (req, res) => {
@@ -267,10 +302,14 @@ app.get('/robots.txt', (req, res) => {
 });
 
 app.get('/sitemap.xml', (req, res) => {
-  const urls = ['/', '/san-pham', '/tin-tuc', '/gioi-thieu', '/ho-tro', '/lien-he', '/bao-gia'];
+  const urls = ['/', '/san-pham', '/mau-dong-phuc', '/tin-tuc', '/gioi-thieu', '/ho-tro', '/lien-he', '/bao-gia'];
   categories.forEach((c) => {
     urls.push(`/san-pham/${c.slug}`);
     c.products.forEach((p) => urls.push(`/san-pham/${c.slug}/${p.slug}`));
+  });
+  mau.build().danhMuc.forEach((d) => {
+    urls.push(`/mau-dong-phuc/${d.slug}`);
+    d.mau.forEach((m) => urls.push(m.href));
   });
   let body = urls.map((u) => `  <url><loc>${site.url}${u}</loc></url>`).join('\n');
   posts.published().forEach((p) => {
