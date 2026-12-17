@@ -51,7 +51,7 @@ Viết trên GitHub: vào thư mục `content/tin-tuc`, bấm **Add file > Creat
 - Hẹn ngày đăng: ghi `ngay:` là một ngày ở tương lai. Bài tự hiện từ ngày đó.
 - `npm run check` kiểm tra từng bài: thiếu thông tin, liên kết hỏng, ảnh không có, lỡ ghi giá tiền.
 
-**AI viết bài hằng ngày:** một tác vụ hẹn giờ của Claude Code đọc `content/chu-de.md`, viết bài theo hướng dẫn trên và gửi lên GitHub thành yêu cầu duyệt (Pull Request). Bạn đọc rồi bấm **Merge** để đăng, hoặc **Close** để bỏ. Thêm, bớt chủ đề trong `content/chu-de.md`.
+**AI viết bài hằng ngày:** 6:00 sáng mỗi ngày, một tác vụ hẹn giờ của Claude Code đọc `content/chu-de.md`, viết bài theo hướng dẫn trên, chạy `npm run check` và **tự đăng thẳng lên website** (đẩy lên nhánh `main`). Nếu bài không qua kiểm tra, nó không đăng mà để bài ở nhánh `bai-viet/<ngày>` cho bạn xem. Muốn gỡ một bài, xoá file của bài đó trong `content/tin-tuc/`. Thêm, bớt chủ đề trong `content/chu-de.md`.
 
 ### Trang "Mẫu đã may" (/mau-dong-phuc)
 
